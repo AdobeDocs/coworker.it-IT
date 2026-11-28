@@ -48,7 +48,7 @@ Collaboratore verifica che le dimensioni e le metriche del progetto siano mappat
 
 ## Iniziare con un piano dettagliato da AA a CJA
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508683/?captions=ita&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
