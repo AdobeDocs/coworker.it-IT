@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 3%
 ---
 # Introduzione alla chat con i collaboratori {#ui-guide}
@@ -25,6 +25,7 @@ La tabella seguente mostra dove è disponibile ogni esperienza.
 | Real-Time CDP | Disponibile ora | Disponibile a breve |
 | Adobe Journey Optimizer | Disponibile ora | Disponibile a breve |
 | Adobe Journey Optimizer B2B Edition | Disponibile ora | Disponibile a breve |
+| Adobe Campaign v8 | Disponibile ora | Disponibile ora |
 | Customer Journey Analytics | Disponibile ora | Disponibile ora |
 | Customer Journey Analytics B2B edition | Disponibile ora | Disponibile ora |
 | Content Analytics | Disponibile ora | Disponibile ora |
@@ -40,7 +41,7 @@ La tabella seguente mostra dove è disponibile ogni esperienza.
 
 Accedi a [!DNL Coworker] utilizzando le tue credenziali Adobe.
 
-1. [Accedi](https://experienceleague.adobe.com/it/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) a CX Enterprise utilizzando il tuo Adobe ID.
+1. [Accedi](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) a CX Enterprise utilizzando il tuo Adobe ID.
 
    Dopo aver effettuato l&#39;accesso, è possibile aprire [!DNL Coworker] dal menu dell&#39;applicazione [!DNL CX Enterprise] o utilizzando un collegamento diretto:
 
@@ -52,7 +53,7 @@ Accedi a [!DNL Coworker] utilizzando le tue credenziali Adobe.
 
 ## Scopri le nozioni di base di Chat con i collaboratori
 
->[!VIDEO](https://video.tv.adobe.com/v/3498573?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## Specificare le preferenze del collaboratore {#preferences}
 
@@ -63,7 +64,7 @@ In basso a sinistra nell’interfaccia, puoi specificare opzioni e preferenze ch
 | Impostazione/opzione | Utilizzala per |
 | --- | --- |
 | Nome e indirizzo e-mail dell’account | Conferma l’account Adobe con cui hai effettuato l’accesso. |
-| **[!UICONTROL Notifiche]** (icona a forma di campana) | Visualizza le [notifiche](https://experienceleague.adobe.com/it/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
+| **[!UICONTROL Notifiche]** (icona a forma di campana) | Visualizza le [notifiche](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
 | **[!UICONTROL Tema]** | Passa dai temi Chiaro a Scuro. |
 | **[!UICONTROL Impostazioni app]** | Visualizza i dettagli dell’account e le impostazioni dell’area di lavoro. |
 | **[!UICONTROL Preferenze]** | Apri il tuo account [preferenze](https://experienceleague.adobe.com/it/docs/core-services/interface/features/account-preferences). La freccia indica che la pagina si apre all’esterno di Collaboratore. |
@@ -155,7 +156,7 @@ La vista Trascrizione controlla la quantità di ragionamento e di attività degl
 1. Nella barra degli strumenti di input fare clic sul controllo della visualizzazione Trascrizione. Mostra la visualizzazione corrente, ad esempio **[!UICONTROL Normal]**.
 1. Fare clic su una visualizzazione:
 
-   | Visualizza | Cosa vedi |
+   | Vista | Cosa vedi |
    | --- | --- |
    | **[!UICONTROL Normale]** | Riepilogo dei passaggi di pensiero chiave e dell’attività dello strumento. |
    | **[!UICONTROL Attiva]** | Principalmente la risposta. Chat con i collaboratori nasconde la maggior parte dei passaggi intermedi. |
@@ -226,7 +227,7 @@ Utilizza l’interruttore di visualizzazione per passare da un layout a griglia 
 
 ### Connetti un server {#server}
 
-L’integrazione Server a collega Chat con Coworker a strumenti e servizi esterni, come Adobe Journey Optimizer, Real-Time CDP, Target e Workfront.
+L’integrazione Server a collega Chat con Coworker a strumenti e servizi esterni, come Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target e Workfront.
 
 1. Passa a **[!UICONTROL Personalizzazioni]** > **[!UICONTROL Utente]** > **[!UICONTROL Integrazioni]**
 
