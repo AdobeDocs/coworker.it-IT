@@ -4,9 +4,9 @@ title: Note sulla versione di CX Enterprise Coworker for teams
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: bb309a69ffd855e0b7ac4d6a722a2ddf8850c9d8
+source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
 workflow-type: tm+mt
-source-wordcount: '4892'
+source-wordcount: '6232'
 ht-degree: 0%
 ---
 # Note sulla versione di Adobe CX Enterprise Coworker for teams {#release-notes}
@@ -14,6 +14,167 @@ ht-degree: 0%
 I rilasci di Coworker for teams funzionano secondo un modello di distribuzione continua che consente un approccio più scalabile e graduale alla distribuzione delle funzioni.
 
 ## Novembre 2026 {#nov-2026}
+
+**Data di rilascio: 25 novembre 2026**
+
+* Segui l’avanzamento dell’assistente direttamente nella tua conversazione
+* Esamina la cronologia di avanzamento completa mentre l’assistente è ancora in funzione
+* Aprire le anteprime delle conversazioni direttamente sulla bacheca della campagna
+* Le conversazioni mantengono la posizione di lettura quando le anteprime vengono ridimensionate
+* Gli aggiornamenti di avanzamento corrispondono alle dimensioni del testo della conversazione
+* Carica documenti di grandi dimensioni senza incorporarli nei messaggi
+* Consulta l’avanzamento del caricamento e annulla il caricamento dei file prima che venga completato
+* Scegli i file di sostituzione quando non è possibile completare un caricamento
+* Continua i caricamenti di file richiesti senza perdere il posto della conversazione
+* Scarica i file caricati in precedenza direttamente dalla cronologia delle conversazioni
+* Anteprima di documenti e fogli di calcolo caricati dalla bacheca della campagna
+* Rimuovere i file da una bacheca senza eliminare gli originali archiviati
+* Aggiungete le immagini al vostro kit del marchio e visualizzatele in anteprima a dimensione intera
+* Le nuove immagini salvate rimangono visibili durante l&#39;aggiornamento dei dettagli
+* Elimina i logo del brand indesiderati dopo aver confermato la scelta
+* Se disponibili, le descrizioni delle immagini social vengono salvate con la bozza
+* Spostare le sezioni e-mail tra layout con un feedback più chiaro sulla posizione di rilascio
+* L’e-mail annullata trascina e ripristina i controlli di modifica senza spostare il contenuto
+* I suggerimenti di prompt specifici dell’evento vengono visualizzati prima delle idee di tendenza
+* Le risposte a scelta multipla sono più facili da leggere in entrambi i temi
+* I titoli e le descrizioni delle idee per la campagna seguono la lingua selezionata
+* La configurazione del mittente suggerisce di rispondere ai dettagli mantenendo le modifiche
+* Ottieni aiuto accessibile da tastiera accanto ai campi di configurazione del mittente
+* Gli errori di impostazione del mittente indicano se è necessario prestare attenzione al salvataggio o all&#39;attivazione
+* I passaggi di configurazione del mittente si adattano più comodamente agli schermi più piccoli
+
+**Data di rilascio: 19 novembre 2026**
+
+* Visualizza l’anteprima dei modelli di campagna comodamente e crea campagne dal telefono
+* Pizzica per ingrandire le e-mail su dispositivi mobili mantenendo il ridimensionamento del tocco
+* I nomi dei file allegati rimangono leggibili senza traboccare nelle schermate strette
+* Le conversazioni seguono le nuove risposte senza interrompere la lettura dei messaggi precedenti
+* L’avanzamento della campagna rimane visibile mentre il contenuto social termina la generazione
+* Le anteprime del pubblico social mostrano l’avanzamento del caricamento fino all’arrivo dei dettagli
+* La revisione del lancio mostra le ultime modifiche salvate per i post social
+* Le etichette dei flussi di lavoro social sono racchiuse in modo chiaro accanto alle icone dei rispettivi canali
+* Le impostazioni e i flussi di lavoro di Campaign utilizzano icone coerenti e riconoscibili
+* La pulizia del pubblico di esempio evita ripetuti tentativi e mantiene modifiche non correlate
+* I download di Campaign utilizzano il nome della tua brand identity
+* Le schede marchio danno priorità ai loghi e recuperano quando le immagini non possono essere caricate
+* La modifica delle immagini si interrompe quando l&#39;editor originale viene chiuso
+* Se disponibile, modifica le descrizioni delle immagini e-mail o contrassegna le immagini come decorative
+* Se disponibile, prova le descrizioni delle immagini social senza salvare o pubblicare
+* La configurazione aziendale riempie i suggerimenti del sito web anche quando i dettagli dell’account arrivano in un secondo momento
+* La guida del profilo di business determina la disponibilità o meno di un kit del brand
+* Gli account personali non visualizzano più le opzioni di cambio organizzazione non disponibili
+* Guida apre la documentazione corrente di Collaboratore per team
+* I suggerimenti per campagne Adobe MAX obsoleti sono stati rimossi
+
+**Data di rilascio: 11 novembre 2026**
+
+* Modificare il brand kit di una campagna direttamente nelle impostazioni della campagna
+* Conferma le modifiche del brand prima di applicarle al contenuto appena generato
+* Rivedi i dettagli del pubblico social senza uscire dalla conversazione
+* Le versioni precedenti dei post social rimangono compatte fino a quando non li espandi
+* Le anteprime delle campagne mostrano in modo coerente il nome della tua brand identity
+* Il cambio di organizzazione consente di utilizzare sempre la stessa versione dell&#39;applicazione
+
+**Data di rilascio: 10 novembre 2026**
+
+* Ottimizza gli oggetti e-mail suggeriti, le intestazioni preliminari e il corpo del testo prima di applicare
+* Passare da un suggerimento all’altro senza perdere le modifiche alla bozza
+* I suggerimenti vuoti non possono sostituire il contenuto e-mail esistente
+* I soggetti e le intestazioni consigliati rimangono su un&#39;unica riga
+* I suggerimenti sul corpo dell’e-mail mantengono le interruzioni di riga e il testo letterale
+* I controlli di modifica delle e-mail rimangono allineati quando le anteprime vengono ridimensionate o riaperte
+* I menu di azione dell’e-mail si aprono senza spostare o riportare a capo in modo imprevisto
+* Le nuove bacheche delle campagne introducono le risorse esistenti prima di evidenziare gli aggiornamenti in arrivo
+* Le conversazioni mobili continuano a seguire le nuove risposte fino a quando non scorri via
+* Torna all&#39;ultimo messaggio della cronologia conversazioni precedente
+* I messaggi vengono ritentati una volta quando l’elaborazione non è riuscita a causa di un timeout di consegna
+* Apri i modelli e-mail direttamente dalle righe della tabella o per nome su dispositivi mobili
+* Le tabelle di modelli si adattano allo schermo mantenendo le azioni a portata di mano
+* Errori di caricamento del modello per spiegare il problema e riprovare l’offerta
+* I modelli eliminati mostrano un avviso di cancellazione invece di anteprime vuote
+* Le anteprime delle bozze social mostrano i nomi dei marchi salvati e i logo non ritagliati
+* Le scelte della lingua di Campaign riconoscono le impostazioni salvate e la lingua dell’applicazione
+* La configurazione dell’azienda suggerisce il tuo sito web tramite l’e-mail di lavoro
+* Le anteprime delle immagini preparate localmente possono essere visualizzate nel browser
+
+**Data di rilascio: 9 novembre 2026**
+
+* Modifica i post social accanto alla conversazione con un&#39;azione Chiudi deselezionata
+* Modificare le bozze social collegate a una campagna prima del suo avvio
+* Sfogliare le varianti dei post senza modificare la selezione di pubblicazione
+* Termina il salvataggio delle modifiche social prima di cambiare chat o chiudere le anteprime
+* Salvataggi non riusciti Mantieni le modifiche disponibili da riprovare
+* Chiudi l’editor social network con Esc su schermi più piccoli
+* Le singole bozze social si adattano più comodamente nelle conversazioni
+* Le indicazioni di Launch seguono la lingua selezionata in modo più coerente
+* I controlli della campagna mobile rimangono fuori controllo durante la revisione del lancio
+* Torna dalle bacheche delle campagne alla pagina e alla scheda originali
+* I riepiloghi delle campagne mostrano il pubblico senza un’etichetta di esempio ridondante
+
+**Data di rilascio: 8 novembre 2026**
+
+* Modificare le bozze social non collegate direttamente dalle conversazioni e dalle risorse della campagna
+* La modifica tramite social network si apre accanto alle conversazioni e cancella l&#39;azione Chiudi
+* I sottotitoli e gli hashtag di social network vengono salvati quando esci dal campo
+* Sfoglia le varianti social senza modificare quella selezionata per la pubblicazione
+* Le modifiche social network in sospeso terminano il salvataggio prima di uscire dall&#39;editor
+* Modificare le bozze social collegate a un flusso di lavoro prima dell’avvio della campagna
+* Le anteprime delle campagne mantengono le varianti social selezionate per la pubblicazione
+* Le anteprime delle immagini social si adattano più comodamente allo spazio disponibile
+* Le singole bozze social utilizzano un’anteprima più piccola nelle conversazioni
+* Annullare il caricamento di Adobe Express senza perdere il luogo
+* Le varianti social per piattaforma singola non mostrano più schede di canale non necessarie
+* Vedi i dettagli del follower social raggruppati per account e piattaforma
+* Gli aggiornamenti successivi del pubblico social rimangono insieme nella tua conversazione
+* Le anteprime di caricamento social network vengono visualizzate solo durante la generazione del contenuto
+* Le anteprime di caricamento social rimangono su una riga su schermi più piccoli
+* Connetti gli account social mancanti direttamente dalla conversazione
+* Collegare gli account Instagram idonei tramite l’accesso a Facebook
+* Autorizzazioni Instagram mancanti spiegano cosa consentire quando si riconnette
+* Torna alla conversazione giusta dopo aver connesso gli account social
+* Rivedi contenuti social, account e pianificazioni insieme prima del lancio
+* Scegli l’avvio immediato o pianifica campagne social per un momento successivo
+* L’annullamento delle modifiche alla pianificazione mantiene le impostazioni salvate in precedenza
+* Gli account social connessi ti portano direttamente alla revisione dell’avvio
+* Viene visualizzata la finestra di revisione del lancio senza che venga visualizzata brevemente la schermata di impostazione della connessione
+* Gli avvisi di avvio mostrano motivi chiari senza ripetere lo stesso messaggio
+* Una campagna di successo avvia automaticamente Approfondimenti aperti
+* Apri la bacheca della campagna direttamente dalle conversazioni mobili
+* La disponibilità di Launch utilizza la posizione di connessione corrente
+* Scegli date, ore e fusi orari direttamente nelle conversazioni
+* Le richieste di pianificazione spiegano quando è necessaria una data futura
+* Se disponibile, interrompi una risposta e visualizzane lo stato di arresto
+* Le conversazioni riaperte mantengono gli avvisi per le risposte interrotte
+* Le chat recenti rimangono invariate quando si passa da una conversazione all&#39;altra
+* Quando si apre una conversazione, viene visualizzato il messaggio più recente
+* Punti salienti della bacheca della campagna introducono nuove campagne senza riprodurre il vecchio lavoro
+* La bacheca evidenzia una pausa mentre la chat mobile copre la bacheca
+* La navigazione mobile mostra la sezione effettivamente selezionata
+* Se lasci una bacheca delle campagne, torni al punto in cui hai iniziato
+* L’intestazione delle idee della campagna si adatta più comodamente ai telefoni
+* Allega file fino a 12 MB alle conversazioni della campagna
+* Le anteprime e le progettazioni salvate nelle e-mail conservano gli sfondi originali
+* I controlli di formattazione delle e-mail rimangono allineati durante lo scorrimento e il ridimensionamento
+* Continua a lavorare durante l’elaborazione delle importazioni dei contatti di eliminazione
+* Le importazioni di contatti di dimensioni eccessive richiedono prima di caricare le prime 3.000 righe
+* Aggiorna i contatti soppressi senza inviare nuovamente un&#39;importazione incerta
+* La configurazione del dominio si ricorda quando si conferma l’aggiunta di record DNS
+* Scaricare i record DNS come file di testo descrittivo per il registrar
+* La configurazione del mittente impedisce la duplicazione degli indirizzi e-mail tra domini
+* Cambiare organizzazione dal profilo in modalità autonoma
+* Assegnare un nome alle nuove aree di lavoro e rinominarle quando i piani cambiano
+* La creazione di Workspace mostra lo stato di avanzamento e invia una notifica quando è pronto
+* Trovare i membri dell’organizzazione idonei quando si aggiungono i colleghi alle aree di lavoro
+* Gestione team visualizza i nomi dei membri anziché gli identificatori dell&#39;account
+* Invio di Workspace Form con Invio e visualizzazione di risultati vuoti più chiari
+* Scegli solo le lingue supportate dall&#39;applicazione
+* Le date e le ore di Insights seguono la lingua selezionata
+* I grafici Approfondimenti hanno etichette, descrizioni e stati delle campagne più chiari
+* Gli indicatori di utilizzo vengono visualizzati in modo coerente nelle chat, nelle impostazioni e nella revisione dell’avvio
+* Gli errori spiegano cosa è successo e offrono azioni di ripristino più chiare
+* Ripristinare una sessione scaduta senza perdere la pagina originale
+* L’amministrazione di prova mostra quando gli utenti hanno accettato il consenso
+* Gli stati vuoti delle abilità utilizzano il testo corrente di Collaboratore per i team
 
 **Data di rilascio: 3 novembre 2026**
 
