@@ -308,8 +308,8 @@ Utilizza Chat con collaboratori per trovare e aggiornare le consegne, gestire le
 **Informazioni correlate**
 
 * [Introduzione ad Adobe Campaign](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/new/get-started){target="_blank"} fornisce una panoramica di Adobe Campaign v8.
-* [Utilizzare l&#39;intelligenza artificiale](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornisce una panoramica di Coworker e delle competenze disponibili in Adobe Campaign v8.
-* [Utilizzare l&#39;intelligenza artificiale in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} spiega come aprire Collaboratore da Campaign Web ed elenca i prompt suggeriti.
+* [Utilizzare l&#39;intelligenza artificiale](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornisce una panoramica di Coworker e delle competenze disponibili in Adobe Campaign v8.
+* [Utilizzare l&#39;intelligenza artificiale in Campaign Web](https://experienceleague.adobe.com/it/docs/campaign-web/v8/start/ai-features){target="_blank"} spiega come aprire Collaboratore da Campaign Web ed elenca i prompt suggeriti.
 
 ## Ottimizzazione
 
