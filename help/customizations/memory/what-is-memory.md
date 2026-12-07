@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Dichiara la preferenza che desideri che sia mantenuta da Collaboratore, anziché
 1. Rivedi la scheda di conferma o la notifica in chat quando Collaboratore salva, aggiorna o rimuove una memoria.
 
 Il collaboratore valuta se una preferenza richiesta è valida prima di salvarla.
-
-## Contenuto di memoria non supportato {#unsupported-memory-content}
-
-Una richiesta esplicita non espande ciò che la memoria supporta. Il seguente contenuto esula dall’ambito di memoria di questa versione:
-
-| Contenuti | Esempio |
-| --- | --- |
-| Regole di business o logica | Una definizione aziendale di abbandono consiste in 90 giorni di inattività. |
-| Mappature di glossario o terminologia | Mappatura da ordini online a una particolare metrica di analisi. |
-| Flussi di lavoro o procedure riutilizzabili | Procedura permanente per la preparazione e la pubblicazione di un rapporto di campagna. |
-
-Mantenere i valori predefiniti operativi separati dal significato aziendale. Una visualizzazione dati predefinita identifica la posizione in cui si lavora abitualmente. Non definisce una metrica, un calcolo o una mappatura terminologica.
 
 ## Preferenze salvate nelle conversazioni {#saved-preferences-in-conversations}
 
