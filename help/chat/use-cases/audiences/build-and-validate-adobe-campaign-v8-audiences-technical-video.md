@@ -23,4 +23,4 @@ ht-degree: 0%
 
 Scopri come utilizzare CX Enterprise Coworker per trasformare un resoconto di una campagna in un pubblico abbandonato in Adobe Campaign v8 tramite una conversazione naturale. In questo video, perfeziona le regole di targeting, convalida i risultati con esempi di profilo e raggruppamenti di condizioni, quindi approva la creazione di tipi di pubblico e rivedi il flusso di lavoro generato in Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509280/?captions=ita&learn=on)
