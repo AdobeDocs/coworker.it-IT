@@ -4,14 +4,14 @@ description: Configura Adobe CX Enterprise Coworker Chat per analizzare i dati d
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # Introduzione all’analisi dei dati con Chat per collaboratori
 
-Configura Adobe CX Enterprise Coworker Chat per analizzare le visualizzazioni dati di Customer Journey Analytics o le suite di rapporti di Adobe Analytics, quindi segui un esempio funzionante. Per una panoramica delle operazioni che è possibile eseguire con Chat con Coworker, inclusi casi d&#39;uso, competenze e best practice, consulta [Analizzare i dati con Chat con Coworker](/help/chat/use-cases/data-insights/analytics-overview.md). Per utilizzare Coworker in un pannello di chat in Customer Journey Analytics Analysis Workspace, consulta [Utilizzare l&#39;esperienza interna al prodotto per Coworker](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/coworker) nella guida di Customer Journey Analytics.
+Configura Adobe CX Enterprise Coworker Chat per analizzare le visualizzazioni dati di Customer Journey Analytics o le suite di rapporti di Adobe Analytics, quindi segui un esempio funzionante. Per una panoramica delle operazioni che è possibile eseguire con Chat con Coworker, inclusi casi d&#39;uso, competenze e best practice, consulta [Analizzare i dati con Chat con Coworker](/help/chat/use-cases/data-insights/analytics-overview.md). Per utilizzare Coworker in un pannello di chat in Customer Journey Analytics Analysis Workspace, consulta [Utilizzare l&#39;esperienza interna al prodotto per Coworker](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker) nella guida di Customer Journey Analytics.
 
 Prima di iniziare, scopri l’interfaccia e le opzioni di personalizzazione di Chat con Collaboratore, quindi assicurati che sia connesso a Customer Journey Analytics o Adobe Analytics e alle relative visualizzazioni dati o suite di rapporti.
 
@@ -42,7 +42,7 @@ Chat con collaboratori si connette a Customer Journey Analytics e Adobe Analytic
 
 1. In Coworker, seleziona [!UICONTROL **Personalizzazioni**] nella barra a sinistra.
 
-1. Seleziona la scheda [!UICONTROL **Integrazioni**], quindi assicurati che [!UICONTROL **cja-mcp**] e [!UICONTROL **aa-mcp**] siano disponibili nell&#39;elenco dei server connessi.
+1. Select la scheda [!UICONTROL **Integrazioni**], quindi assicurati che [!UICONTROL **cja-mcp**] e [!UICONTROL **aa-mcp**] siano disponibili nell&#39;elenco dei server connessi.
 
    Utilizza il campo di ricerca per filtrare rapidamente l’elenco delle integrazioni disponibili.
 
@@ -60,7 +60,7 @@ Potresti avere accesso a varie visualizzazioni dati in Customer Journey Analytic
 
 ### Decidere quali visualizzazioni dati o suite di rapporti utilizzare
 
-Comunica al collega i tipi di domande a cui desideri rispondere e chiedi a quali visualizzazioni di dati o suite di rapporti hai accesso e a quali forniscano tali informazioni. Puoi anche [impostare la visualizzazione dati o la suite di rapporti come preferenza in memoria](#add-a-data-view-or-report-suite-preference-in-memory).
+Comunica al collega i tipi di domande a cui desideri rispondere e chiedi a quali visualizzazioni di dati o suite di rapporti hai accesso e a quali forniscano tali informazioni. È inoltre possibile [salvare le impostazioni predefinite di generazione rapporti in memoria](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **Utente:**
 
@@ -94,15 +94,15 @@ Ok, utilizzerò la visualizzazione dati `Customer lifecycle` per rispondere a do
 
 >[!ENDSHADEBOX]
 
-### Aggiungere una visualizzazione dati o una preferenza della suite di rapporti in memoria
+### Salva valori predefiniti di reporting {#add-a-data-view-or-report-suite-preference-in-memory}
 
-La chat di Coworker contiene una funzione di memoria che ti consente di fornire accesso a informazioni che si estendono su tutte le chat. È buona prassi aggiungere le visualizzazioni dati o le suite di rapporti preferite come preferenze nella memoria di Coworker.
+Chiedi esplicitamente a Chat con il collaboratore di ricordare la tua visualizzazione dati o suite di rapporti predefinita. Chiedere ad esempio di ricordare che la visualizzazione dati predefinita è `Customer lifecycle`.
 
-1. In Chat con collaboratori, nella barra di navigazione a sinistra, seleziona l’icona Memoria.
+Puoi anche richiedere preferenze per set di dati, dimensioni e filtri. Il collaboratore valuta se ogni preferenza richiesta è valida.
 
-1. Nella sezione [!UICONTROL **Preferenze memorizzate**] della pagina Memoria specificare una o più visualizzazioni dati o suite di rapporti che si desidera utilizzare nelle chat di Coworker Chat.
+Rivedi la scheda di conferma o la notifica in chat quando Collaboratore salva la preferenza. Il collaboratore applica l’impostazione predefinita salvata se rilevante nelle conversazioni successive.
 
-   ![Sezione memoria nella barra a sinistra](../../assets/coworker-memory.png)
+Una preferenza salvata non consente l&#39;accesso ai dati né definisce metriche. Per informazioni sulle preferenze ed esclusioni supportate, vedere [Memoria in Coworker](/help/customizations/memory/what-is-memory.md).
 
 ## Esempio: individuare il punto di partenza dei clienti
 
@@ -335,7 +335,7 @@ Per aprire una visualizzazione in un nuovo progetto Analysis Workspace:
 
 1. (Facoltativo) Condividi il tuo progetto Workspace con chiunque tu voglia.
 
-   Per ulteriori informazioni su Analysis Workspace, consulta [Panoramica di Analysis Workspace](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/home) nella documentazione di Customer Journey Analytics o [Panoramica di Analysis Workspace](https://experienceleague.adobe.com/it/docs/analytics/analyze/analysis-workspace/home) nella documentazione di Adobe Analytics.
+   Per ulteriori informazioni su Analysis Workspace, consulta [Panoramica di Analysis Workspace](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/home) nella documentazione di Customer Journey Analytics o [Panoramica di Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/home) nella documentazione di Adobe Analytics.
 
 ## Passaggi successivi
 

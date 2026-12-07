@@ -4,9 +4,9 @@ description: Chiedi a Coworker Chat i tuoi contenuti in linguaggio semplice, da 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -30,13 +30,13 @@ Per porre domande sul contenuto, è necessario:
 
 * Chat con il collaboratore connessa alle visualizzazioni dati di Customer Journey Analytics. Vedi [Introduzione all&#39;analisi dei dati con Chat di Coworker](/help/chat/use-cases/data-insights/analytics-chat.md).
 * Accesso alle visualizzazioni dati che desideri analizzare. La chat per collaboratori eredita le autorizzazioni da Customer Journey Analytics.
-* Una visualizzazione dati configurata per Content Analytics. Vedere [Configurare Content Analytics](https://experienceleague.adobe.com/it/docs/analytics-platform/using/content-analytics/configuration/configuration) nella guida di Customer Journey Analytics.
+* Una visualizzazione dati configurata per Content Analytics. Vedere [Configurare Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/configuration) nella guida di Customer Journey Analytics.
 
 ## Fai una domanda sui contenuti
 
 1. Accedi a Collaboratore.
 
-1. Seleziona **[!UICONTROL Nuova chat]**.
+1. **[!UICONTROL Nuova chat]** di Select.
 
 1. Nel campo di testo, fai una domanda sul contenuto. Ad esempio:
 
@@ -93,11 +93,11 @@ L’abilità comprende come sono strutturati i dati di Content Analytics. Ad ese
 * **ID esperienza:** quando chiedi informazioni su una pagina specifica, l&#39;abilità filtra in base al Content Experience ID che identifica tale pagina.
 * **Attributi generati dall&#39;intelligenza artificiale:** ogni risorsa ed esperienza è descritta da attributi quali lo stile della fotografia, i colori, il tono e la strategia di persuasione. L’abilità utilizza questi attributi per spiegare perché il contenuto funziona bene, non solo quale contenuto funziona bene.
 
-Per l&#39;elenco completo dei componenti, vedere [Componenti Content Analytics](https://experienceleague.adobe.com/it/docs/analytics-platform/using/content-analytics/report/components) nella guida di Customer Journey Analytics.
+Per l&#39;elenco completo dei componenti, vedere [Componenti Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/components) nella guida di Customer Journey Analytics.
 
 ### Attribuzione
 
-L’abilità sceglie il modello di attribuzione adatto alla tua domanda. Ad esempio, a una domanda sui clic su un’immagine viene risposto in modo diverso rispetto a una domanda sulla quantità di ricavi a cui ha contribuito quell’immagine. Per ulteriori informazioni, vedere [Modelli di attribuzione](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) nella guida di Customer Journey Analytics.
+L’abilità sceglie il modello di attribuzione adatto alla tua domanda. Ad esempio, a una domanda sui clic su un’immagine viene risposto in modo diverso rispetto a una domanda sulla quantità di ricavi a cui ha contribuito quell’immagine. Per ulteriori informazioni, vedere [Modelli di attribuzione](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) nella guida di Customer Journey Analytics.
 
 ### Analisi e flussi di lavoro comuni
 
@@ -121,7 +121,7 @@ L’abilità seleziona visualizzazioni che corrispondono alla domanda e ai dati,
 * Denomina la metrica e l’intervallo di date che desideri analizzare, ad esempio i ricavi dell’ultimo trimestre.
 * Specifica i segmenti, i tipi di pubblico o i canali da confrontare.
 * Chiedi informazioni sugli attributi del contenuto, ad esempio immagini, temi o messaggi, anziché sui singoli file quando desideri sapere perché il contenuto funziona bene.
-* Aggiungi la tua visualizzazione dati preferita alla memoria di Chat con collaboratori se analizzi sempre la stessa. Consulta [Aggiungere una visualizzazione dati o una preferenza della suite di rapporti in memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Chiedi esplicitamente a Chat collaboratore di ricordare la visualizzazione dati predefinita. Consulta [Salva valori predefiniti per la generazione di rapporti](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Passaggi successivi
 

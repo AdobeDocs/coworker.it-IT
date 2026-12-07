@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # Introduzione alla chat con i collaboratori {#ui-guide}
@@ -41,7 +41,7 @@ La tabella seguente mostra dove è disponibile ogni esperienza.
 
 Accedi a [!DNL Coworker] utilizzando le tue credenziali Adobe.
 
-1. [Accedi](https://experienceleague.adobe.com/it/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) a CX Enterprise utilizzando il tuo Adobe ID.
+1. [Accedi](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) a CX Enterprise utilizzando il tuo Adobe ID.
 
    Dopo aver effettuato l&#39;accesso, è possibile aprire [!DNL Coworker] dal menu dell&#39;applicazione [!DNL CX Enterprise] o utilizzando un collegamento diretto:
 
@@ -53,7 +53,7 @@ Accedi a [!DNL Coworker] utilizzando le tue credenziali Adobe.
 
 ## Scopri le nozioni di base di Chat con i collaboratori
 
->[!VIDEO](https://video.tv.adobe.com/v/3498573?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## Specificare le preferenze del collaboratore {#preferences}
 
@@ -64,7 +64,7 @@ In basso a sinistra nell’interfaccia, puoi specificare opzioni e preferenze ch
 | Impostazione/opzione | Utilizzala per |
 | --- | --- |
 | Nome e indirizzo e-mail dell’account | Conferma l’account Adobe con cui hai effettuato l’accesso. |
-| **[!UICONTROL Notifiche]** (icona a forma di campana) | Visualizza le [notifiche](https://experienceleague.adobe.com/it/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
+| **[!UICONTROL Notifiche]** (icona a forma di campana) | Visualizza le [notifiche](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
 | **[!UICONTROL Tema]** | Passa dai temi Chiaro a Scuro. |
 | **[!UICONTROL Impostazioni app]** | Visualizza i dettagli dell’account e le impostazioni dell’area di lavoro. |
 | **[!UICONTROL Preferenze]** | Apri il tuo account [preferenze](https://experienceleague.adobe.com/it/docs/core-services/interface/features/account-preferences). La freccia indica che la pagina si apre all’esterno di Collaboratore. |
@@ -221,7 +221,7 @@ Le abilità sono funzionalità specializzate utilizzate automaticamente da Chat 
 1. Nella scheda **[!UICONTROL Abilità]**, fai clic su **[!UICONTROL Aggiungi abilità]** per installare le abilità da una nuova origine.
 1. Immetti un nome in **[!UICONTROL Ricerca]** per trovare un&#39;abilità.
 Utilizza l’interruttore di visualizzazione per passare da un layout a griglia a uno a elenco e viceversa.
-1. Seleziona un’abilità per visualizzare il plug-in a cui appartiene, quando viene utilizzato da Chat con i colleghi, e i file che include.
+1. Select possiede l’abilità di visualizzare il plug-in a cui appartiene, quando lo utilizza Chat con collaboratori, e i file che include.
 
 1. (Facoltativo) Fai clic su **[!UICONTROL Visualizza abilità.md]** per leggere la definizione di abilità completa, oppure fai clic su **[!UICONTROL Rimuovi Source]** per disinstallare l&#39;abilità.
 
@@ -243,9 +243,9 @@ L’integrazione Server a collega Chat con Coworker a strumenti e servizi estern
 
    * **[!UICONTROL Nome server]** (obbligatorio): immettere un nome che identifichi il server nell&#39;elenco delle integrazioni, ad esempio `github` o `slack`.
    * **[!UICONTROL URL Source o comando]** (obbligatorio): immettere l&#39;indirizzo a cui si connette Chat collaboratore, ad esempio `https://mcp.example.com/sse`.
-   * **[!UICONTROL Tipo di connessione]**: selezionare il protocollo utilizzato dal server per comunicare con Chat di Coworker, **[!UICONTROL SSE]** (eventi inviati dal server) o **[!UICONTROL HTTP]**. Il valore predefinito è **[!UICONTROL SSE]**.
+   * **[!UICONTROL Tipo di connessione]**: Select il protocollo utilizzato dal server per comunicare con Chat di Coworker, **[!UICONTROL SSE]** (eventi inviati dal server) o **[!UICONTROL HTTP]**. Il valore predefinito è **[!UICONTROL SSE]**.
    * **[!UICONTROL Timeout strumento (secondi)]**: impostare il tempo di attesa della risposta di uno strumento sul server prima che venga interrotta la richiesta. Il valore predefinito è 60 secondi.
-   * **[!UICONTROL Autenticazione]**: selezionare il modo in cui Chat di Coworker dimostra la propria identità al server. Il valore predefinito è **[!UICONTROL None]**, che non invia credenziali. Selezionare un altro metodo se il server richiede le credenziali.
+   * **[!UICONTROL Autenticazione]**: Select mostra in che modo la chat di Coworker dimostra la propria identità al server. Il valore predefinito è **[!UICONTROL None]**, che non invia credenziali. Select è un altro metodo se il server richiede le credenziali.
    * **[!UICONTROL Intestazioni]**: fai clic su **[!UICONTROL Aggiungi intestazione]** per inviare al server intestazioni HTTP aggiuntive, ad esempio una chiave API. Questa opzione è facoltativa.
 
 1. Fai clic su **[!UICONTROL Aggiungi]**.
@@ -264,10 +264,12 @@ Un plug-in riunisce competenze e server per consentirti di installarli e gestirl
 
 ### Gestione della memoria
 
-La memoria consente a Chat collaboratore di ricordare le tue preferenze nelle conversazioni, in modo che le risposte rimangano pertinenti nel tempo. Utilizza la scheda **[!UICONTROL Memoria]** per controllare ciò che contiene.
+Chiedi esplicitamente a Chat collaboratore di ricordare le preferenze professionali supportate e i valori predefiniti di lavoro. Il collaboratore applica automaticamente le preferenze salvate, se pertinenti, nelle conversazioni successive.
 
-1. Fare clic su **[!UICONTROL Memoria]** nella pagina Personalizzazioni.
-1. Attiva **[!UICONTROL Attiva memoria]**. Disattivala per impedire a Chat collaboratore di ricordare tra sessioni diverse.
-1. In **[!UICONTROL Preferenze memorizzate]**, controlla cosa ha salvato la chat di Coworker. È possibile modificare, eliminare o controllare ogni voce e filtrare le voci per categoria.
-1. Utilizza **[!UICONTROL Cronologia memorie salvate]** per visualizzare una sequenza temporale delle modifiche apportate ai tuoi ricordi.
+Vai a **[!UICONTROL Personalizzazioni]** > **[!UICONTROL Memoria]** per visualizzare le memorie salvate, eliminarle o disabilitare la memoria a livello di utente.
 
+Per modificare una preferenza, chiedi a Chat collaboratore di aggiornarla in chat.
+
+Per esempi supportati e limiti dell&#39;ambito, vedere [Memoria in Coworker](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

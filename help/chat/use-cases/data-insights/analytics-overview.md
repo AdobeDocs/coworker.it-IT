@@ -4,9 +4,9 @@ description: Utilizza Adobe CX Enterprise Coworker Chat per analizzare i dati di
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -24,7 +24,7 @@ La chat per collaboratori eredita le autorizzazioni da Customer Journey Analytic
 
 Quando crei una visualizzazione nella chat di Coworker, puoi aprirla in Analysis Workspace in qualsiasi momento per un controllo più manuale. Vedi [Aprire una visualizzazione in Analysis Workspace](/help/chat/use-cases/data-insights/analytics-chat.md#open-a-visualization-in-analysis-workspace).
 
-In Customer Journey Analytics, puoi anche utilizzare Coworker in un pannello di chat di Analysis Workspace. In questo caso, Collaboratore utilizza il progetto aperto come contesto e può aggiungere pannelli, tabelle e componenti direttamente al progetto. Per decidere quale utilizzare, vedere [Scegliere tra Coworker in Workspace e l&#39;applicazione Coworker](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application) nella guida di Customer Journey Analytics.
+In Customer Journey Analytics, puoi anche utilizzare Coworker in un pannello di chat di Analysis Workspace. In questo caso, Collaboratore utilizza il progetto aperto come contesto e può aggiungere pannelli, tabelle e componenti direttamente al progetto. Per decidere quale utilizzare, vedere [Scegliere tra Coworker in Workspace e l&#39;applicazione Coworker](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker#choose-between-coworker-in-workspace-and-the-coworker-application) nella guida di Customer Journey Analytics.
 
 ## Risposte rapide e un lavoro approfondito
 
@@ -93,7 +93,7 @@ Per l’analisi dei dati Customer Journey Analytics o Adobe Analytics sono dispo
   * Denomina la suite di rapporti e la visualizzazione dati specifiche che desideri confrontare durante la convalida dei dati.
   * Completa prima un’analisi, quindi chiedi a Chat collaboratore di salvarla come abilità, assegnandogli un nome chiaro e descrittivo e annotando con quale frequenza intendi riutilizzarla.
 
-* Aggiungere le indicazioni standard alla memoria Chat di Collaborator. Ad esempio, se utilizzi sempre dati provenienti dalle stesse visualizzazioni di dati o suite di rapporti, aggiungilo alla memoria. Per ulteriori informazioni, consulta [Aggiungere una visualizzazione dati o una preferenza per la suite di rapporti in memoria](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory) in Introduzione all&#39;analisi dei dati con Chat con collaboratori.
+* Chiedi esplicitamente a Chat collaboratore di ricordare la visualizzazione dati o la suite di rapporti predefinita per le conversazioni future rilevanti. Consulta [Salva valori predefiniti per la generazione di rapporti](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Passaggi successivi
 

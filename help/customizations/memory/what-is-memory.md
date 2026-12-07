@@ -1,145 +1,94 @@
 ---
-title: Memoria del collaboratore - Personalizzazione dell’intelligenza artificiale per flussi di lavoro più produttivi
-description: Scopri in che modo la memoria CX di Coworker consente di personalizzare le interazioni basate sull’intelligenza artificiale memorizzando preferenze, stili di lavoro e valori predefiniti di reporting per le diverse conversazioni.
+title: Memoria del collaboratore
+description: Scopri le preferenze supportate nella memoria del collaboratore e il loro utilizzo nelle conversazioni. Esplora i valori predefiniti di lavoro, gli stili di risposta e i limiti dell’ambito della memoria.
 role: User, Developer
 level: Beginner, Intermediate
-doc-type: Feature Video
-duration: 201
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: dbee38135a5491fd21b65fdbb70ba60d949d7560
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 1%
+source-wordcount: '677'
+ht-degree: 0%
 ---
 
-# [!DNL Coworker] Memoria: personalizzazione dell&#39;intelligenza artificiale per flussi di lavoro più produttivi
+# Memoria in Collaboratore
 
-[!DNL Coworker] La memoria consente di creare interazioni più coerenti, efficienti e personalizzate ricordando le preferenze, le correzioni e gli stili di lavoro più importanti per il tuo lavoro.
+Utilizza la memoria in Adobe CX Enterprise Coworker per salvare le preferenze professionali supportate e i valori predefiniti di lavoro nelle conversazioni. Chiedi esplicitamente al collega di ricordare una preferenza in modo da non doverla ripetere.
 
-Invece di ripetere le stesse istruzioni ogni volta che si avvia una nuova conversazione, la memoria consente al collaboratore di portare avanti informazioni selezionate attraverso le sessioni, contribuendo a fornire risposte più veloci e rilevanti.
+Il collaboratore applica automaticamente le preferenze salvate quando sono rilevanti per una conversazione successiva. Non crea automaticamente i ricordi dalle abitudini dedotte o dalle conversazioni ordinarie.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503672/?captions=ita&learn=on&enablevpops)
+<!-- Publication review: Target release is December 16, 2026, for all Coworker customers. Coordinate publication with the release. Capacity limits remain unconfirmed. -->
 
-## Informazioni sulla memoria
+## Preferenze supportate {#understanding-memory}
 
-La memoria è progettata per conservare informazioni utili durante le conversazioni, tra cui:
+Salva le preferenze in questi quattro gruppi. Ogni esempio richiede esplicitamente una preferenza per un utilizzo futuro.
 
-- Formati di risposta preferiti
-- Stili di lavoro e preferenze di comunicazione
-- Terminologia aziendale
-- Contesto professionale
-- Valori predefiniti per la generazione di rapporti e preferenze analitiche
-- Impostazioni del fuso orario
+| Gruppo di preferenze | Contenuto supportato | Richiesta di esempio |
+| --- | --- | --- |
+| Ruolo e identità | Ruolo professionale, qualifica, team o nome preferito. | Ricorda che sono uno stratega del marketing. |
+| Contesto di lavoro / Impostazioni predefinite | Area di lavoro, sandbox, set di dati, visualizzazione dati, suite di rapporti, ambiente o fuso orario predefiniti, oltre alle preferenze di reporting. | Ricorda che il mio fuso orario predefinito è America/Denver. |
+| Stile di risposta/interazione | Tono, brevità, dettagli della spiegazione o struttura della risposta. | Fammi sempre una breve panoramica prima della spiegazione dettagliata. |
+| Formattazione di output e artifact | Formato di consegna preferito, ad esempio tabella, grafico o file. | Ricorda che preferisco i risultati in un tavolo. |
 
-Ad esempio, se preferisci costantemente risposte concise basate su punti elenco o utilizzi una terminologia specifica per gli oggetti aziendali, Collaboratore può ricordare tali preferenze e applicarle automaticamente nelle conversazioni future.
+Il ruolo e l’identità si riferiscono al contesto professionale e non alle informazioni personali illimitate.
 
-## Memoria e cronologia conversazioni
+## Salvare una preferenza {#storing-preferences-in-memory}
 
-La memoria e la cronologia delle conversazioni hanno scopi diversi.
+Dichiara la preferenza che desideri che sia mantenuta da Collaboratore, anziché presupporre che possa imparare da un commento di passaggio.
 
-### Cronologia conversazioni
+1. Chiedi a Collaboratore di ricordare una preferenza supportata, ad esempio la sandbox predefinita o il formato di output preferito.
+1. Rivedi la scheda di conferma o la notifica in chat quando Collaboratore salva, aggiorna o rimuove una memoria.
 
-La cronologia delle conversazioni consente di:
+Il collaboratore valuta se una preferenza richiesta è valida prima di salvarla.
 
-- Torna alle chat precedenti
-- Rivedi discussioni precedenti
-- Riferimento a interazioni passate
+## Contenuto di memoria non supportato {#unsupported-memory-content}
 
-### Memoria
+Una richiesta esplicita non espande ciò che la memoria supporta. Il seguente contenuto esula dall’ambito di memoria di questa versione:
 
-La memoria consente a Collaboratore di:
+| Contenuti | Esempio |
+| --- | --- |
+| Regole di business o logica | Una definizione aziendale di abbandono consiste in 90 giorni di inattività. |
+| Mappature di glossario o terminologia | Mappatura da ordini online a una particolare metrica di analisi. |
+| Flussi di lavoro o procedure riutilizzabili | Procedura permanente per la preparazione e la pubblicazione di un rapporto di campagna. |
 
-- Mantieni le preferenze selezionate
-- Applica correzioni salvate
-- Personalizzare le interazioni future
-- Migliorare la coerenza tra le sessioni
+Mantenere i valori predefiniti operativi separati dal significato aziendale. Una visualizzazione dati predefinita identifica la posizione in cui si lavora abitualmente. Non definisce una metrica, un calcolo o una mappatura terminologica.
 
-La memoria è un livello di personalizzazione, non un record di ogni conversazione.
+## Preferenze salvate nelle conversazioni {#saved-preferences-in-conversations}
 
-## Memoria e contesto aziendale
+Il collaboratore applica le preferenze salvate quando sono pertinenti. Non tutte le preferenze influiscono su ogni risposta.
 
-La memoria non deve essere confusa con il contesto aziendale.
+Ad esempio, salvare la visualizzazione dati predefinita e la preferenza per le tabelle. In una successiva conversazione su Analytics, è possibile utilizzare tali preferenze quando si seleziona il contesto di lavoro e si presentano i risultati.
 
-### Contesto di business
+Questo esempio descrive il formato predefinito e di presentazione della visualizzazione dati, non un calcolo aziendale o una definizione di metrica salvata.
 
-Il contesto di business spinge il collaboratore a fornire informazioni organizzative quali:
+Puoi anche richiedere preferenze di reporting per set di dati, suite di rapporti, dimensioni e filtri. Il collaboratore valuta se ogni preferenza richiesta è valida. Queste preferenze non espandono l&#39;ambito della memoria alle regole di business o alle mappature terminologiche.
 
-- Dati aziendali
-- Criteri
-- Framework di governance
-- Sistemi aziendali connessi
+## Gestione dei ricordi {#managing-memory}
 
-### Memoria
+Gestire i ricordi a livello di utente. Vai a **[!UICONTROL Personalizzazioni]** > **[!UICONTROL Memoria]** per visualizzare le memorie salvate, eliminarle o disabilitare la memoria.
 
-La memoria si concentra sul singolo utente e sulle sue preferenze.
+Per modificare una preferenza salvata, chiedi a Collaboratore di aggiornarla in chat. Ad esempio, è consigliabile ricordare che ora si preferisce utilizzare le tabelle anziché i grafici.
 
-Consente di personalizzare le interazioni ma non sostituisce le origini dati organizzative, le autorizzazioni o i controlli di governance.
+Rivedi la scheda di conferma o la notifica in chat quando Collaboratore aggiorna o rimuove una memoria.
 
-## Memorizzazione delle preferenze in memoria
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
 
-Uno dei modi più semplici per salvare le informazioni consiste nel dichiararle chiaramente durante una conversazione.
+## Memoria e cronologia delle conversazioni {#memory-vs-conversation-history}
 
-Gli esempi includono:
+Utilizza la cronologia delle conversazioni per tornare a una chat precedente e rivedere ciò che è successo. Utilizza la memoria per trasferire le preferenze selezionate nelle conversazioni successive.
 
-- Ruolo e responsabilità professionali
-- Stile di comunicazione preferito
-- Preferenze di reporting
-- Informazioni sul fuso orario
-- Terminologia utilizzata di frequente
+La memoria non è un record di ogni conversazione. Il salvataggio di una preferenza non mantiene un intero rapporto, analisi o flusso di lavoro della campagna per un’esecuzione successiva.
 
-Utilizzo di frasi quali &quot;Ricorda...&quot; consente a Collaborator di identificare le preferenze che devono essere mantenute per le sessioni future.
+## Memoria e contesto di business {#memory-vs-business-context}
 
-## Esempio pratico: reporting sulle prestazioni delle campagne
+Utilizza la memoria per le preferenze supportate e i valori predefiniti di lavoro. Il contesto di business riguarda il significato organizzativo condiviso anziché le preferenze di risposta individuale.
 
-Il video illustra come la memoria può semplificare i flussi di lavoro di reporting utilizzando Customer Journey Analytics.
+La memoria non sostituisce le origini dati, le autorizzazioni o i controlli di governance dell’organizzazione. Non utilizzarlo come knowledge base organizzativa.
 
-Nell’esempio:
+## Limiti di memoria {#important-considerations}
 
-1. Un utente richiede un rapporto sulle prestazioni della campagna.
-2. Il collaboratore identifica le origini dati e i componenti di reporting.
-3. L’utente salva le impostazioni di reporting preferite in Memoria.
-4. Cooker applica automaticamente tali preferenze nelle analisi future.
+Considera la memoria come una personalizzazione, non come un sistema di record. Non fare affidamento su di esso come fonte autorevole per i dati dei clienti, le prestazioni della campagna, i requisiti legali o le decisioni sulla sicurezza.
 
-Di conseguenza, i rapporti successivi vengono consegnati utilizzando le dimensioni, le metriche e i presupposti di reporting preferiti dall’utente, senza richiedere istruzioni aggiuntive.
+Le memorie salvate non scadono per impostazione predefinita.
 
-## Gestione della memoria
-
-Gli utenti mantengono il controllo delle informazioni memorizzate.
-
-All&#39;interno di **Personalizzazioni > Memoria**, gli utenti potrebbero essere in grado di:
-
-- Attivare o disattivare la memoria
-- Rivedi preferenze memorizzate
-- Verifica singole voci di memoria
-- Modifica informazioni salvate
-- Eliminare i ricordi non più utili
-
-I controlli disponibili possono variare a seconda delle impostazioni organizzative e dell’esperienza Adobe abilitata dagli amministratori.
-
-## Considerazioni importanti
-
-La memoria è progettata per la personalizzazione, non come sistema di registrazione.
-
-Non fare affidamento sulla memoria come fonte autorevole per:
-
-- Dati dei clienti
-- Dati sulle prestazioni della campagna
-- Requisiti legali
-- Decisioni di conformità
-- Decisioni di sicurezza
-
-La memoria inoltre non:
-
-- Concedere l’accesso ai prodotti Adobe
-- Fornisci autorizzazioni aggiuntive
-- Ignora controlli di governance
-- Sostituire i sistemi di dati organizzativi
-
-Segui sempre i criteri di governance e le indicazioni dell’amministratore della tua organizzazione.
-
-## Conclusioni principali
-
-La memoria collaboratore di Adobe consente di ridurre le istruzioni ripetitive e di creare esperienze di intelligenza artificiale più personalizzate, apportando importanti preferenze e correzioni nelle conversazioni.
-
-Ricordando come ti piace lavorare, Coworking può diventare sempre più utile nel tempo, pur continuando ad operare all’interno dei controlli di governance e sicurezza stabiliti dalla tua organizzazione.
+Un’impostazione predefinita salvata non concede l’accesso a prodotti o dati Adobe, non fornisce autorizzazioni aggiuntive o non sostituisce i controlli di governance. Segui i criteri e le indicazioni dell’amministratore della tua organizzazione.
