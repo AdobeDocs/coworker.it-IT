@@ -3,13 +3,12 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: Scopri Adobe CX Enterprise Coworker, un compagno di squadra basato sull’intelligenza artificiale che automatizza l’esperienza del cliente e i flussi di lavoro di marketing all’interno dell’organizzazione.
 description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. Migliora la tua conoscenza del prodotto e acquisisci informazioni operative utilizzando l’intelligenza artificiale in CX Enterprise.
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
-source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
+autotag-review: '2026-12-07T23:10:33.149Z'
+source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '418'
 ht-degree: 20%
 ---
 
@@ -62,6 +61,7 @@ ht-degree: 20%
       - [Valutare lo stato della piattaforma e creare tipi di pubblico](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [Dall&#39;idea al pubblico pronto per l&#39;attivazione](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [Perché il mio pubblico è salito o sceso?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [Creare e convalidare tipi di pubblico di Adobe Campaign v8](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Percorsi {#journeys}
       - [Creazione di un percorso utilizzando il linguaggio naturale](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [Creare un percorso a partire da un’immagine](./chat/use-cases/journeys/create-journey-from-image.md)
