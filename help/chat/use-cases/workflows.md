@@ -4,9 +4,9 @@ title: Flussi di lavoro per chat del collaboratore
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '9536'
+source-wordcount: '9362'
 ht-degree: 6%
 ---
 # Flussi di lavoro di Chat del collaboratore {#use-cases}
@@ -274,19 +274,17 @@ Utilizza Chat con collaboratori per pianificare, generare, valutare e perfeziona
 
 * [Collaboratore per la gestione dei contenuti](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} fornisce dettagli sugli strumenti di gestione dei contenuti e sulle competenze disponibili in Adobe Journey Optimizer.
 
-## Campagne orchestrate
+## Campagne orchestrate di Journey Optimizer
 
-Utilizza Chat con collaboratori per trovare e ispezionare le campagne orchestrate e per eseguire il rendering dei grafici dei flussi di lavoro in Adobe Journey Optimizer. Queste abilità sono di sola lettura: la creazione o la modifica di campagne orchestrate non è supportata dal set di strumenti corrente e le funzioni di analisi orchestrata delle campagne e reporting delle prestazioni non sono supportate.
+Utilizza Chat con collaboratori per trovare e ispezionare le campagne orchestrate e per disegnare i loro grafici delle attività in Adobe Journey Optimizer. Questa abilità è di sola lettura: la creazione, la modifica, la pubblicazione o l’eliminazione di campagne orchestrate non è supportata e le funzioni di analisi orchestrata delle campagne e reporting delle prestazioni non sono supportate.
 
 | Flusso di lavoro | Descrizione | Competenze | Applicazione | Prompt di esempio |
 | --- | --- | --- | --- | --- |
-| [Trova e sfoglia campagne orchestrate](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-list){target="_blank"} | Elenca, sfoglia, filtra, cerca, conta o ottieni una panoramica delle campagne orchestrate, riprodotte come una dashboard con schede metriche, grafici e una tabella delle campagne | Elenco delle campagne orchestrate | Adobe Journey Optimizer (AJO) | &quot;Elenca tutte le mie campagne orchestrate.&quot; <br> &quot;Visualizza le campagne orchestrate LIVE.&quot; <br> &quot;Quante campagne orchestrate utilizzano la posta elettronica?&quot; <br> &quot;Mostra campagne orchestrate create da Xavier.&quot; <br> &quot;Sfogliare le campagne orchestrate nella sandbox di produzione.&quot; <br> &quot;Filtrare le campagne orchestrate per stato BOZZA&quot; |
-| [Controllare una campagna orchestrata](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-get){target="_blank"} | Ottieni tutto su una singola campagna orchestrata denominata o identificata: dettagli, stato, metadati, cronologia del ciclo di vita ed esecuzione, quindi visualizzane il grafico delle attività | Ricezione campagna orchestrata | Adobe Journey Optimizer (AJO) | &quot;Mostra i dettagli della campagna orchestrata per il ricoinvolgimento estivo.&quot; <br> &quot;Chi ha pubblicato il certificato di benvenuto?&quot; <br> &quot;Mostra la cronologia del ciclo di vita della mia campagna Q3.&quot; <br> &quot;Quante volte è stata eseguita la campagna orchestrata di Holiday Promo?&quot; <br> &quot;Disegnare/visualizzare il grafico per l&#39;onboarding OC.&quot; <br> &quot;La campagna orchestrata per l’abbandono del carrello ha avuto esito negativo?&quot; |
-| [Eseguire il rendering di un grafico del flusso di lavoro](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-workflow-renderer){target="_blank"} | Esegui il rendering di un flusso di lavoro o di un grafico di orchestrazione, fornito come payload JSON con nodi e bordi, come diagramma visivo. <br> Utilizzala solo quando il payload del grafico è già presente nella conversazione. <br> Per disegnare il grafico di una campagna per nome o ID, utilizza il metodo Orchestrated Campaign Get. | Rendering flusso di lavoro campagna orchestrato | Adobe Journey Optimizer (AJO) | &quot;Eseguire il rendering di questo grafico del flusso di lavoro come diagramma.&quot; <br> &quot;Visualizza questo grafico di orchestrazione.&quot; |
+| [Ricerca e verifica delle campagne orchestrate](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-workflow){target="_blank"} | Elenca, filtra per nome di tag, cerca o conta le campagne orchestrate come dashboard, oppure recupera una campagna orchestrata per nome o ID: dettagli, stato, ciclo di vita, cronologia di esecuzione, campagne incorporate, collegamento profondo o grafico dell’attività | Flusso di lavoro della campagna orchestrata | Adobe Journey Optimizer (AJO) | &quot;Elenca tutte le mie campagne orchestrate.&quot; <br> &quot;Mostra OC LIVE tramite e-mail.&quot; <br> &quot;Quante campagne orchestrate sono contrassegnate come fedeltà?&quot; <br> &quot;Visualizza i dettagli del OC di ricoinvolgimento estivo.&quot; <br> &quot;Chi ha pubblicato il certificato di benvenuto?&quot; <br> &quot;L&#39;evento Promo OC delle festività non è riuscito?&quot; <br> &quot;Disegna il grafico per la campagna orchestrata di onboarding.&quot; |
 
 **Informazioni correlate**
 
-* [Collaboratore per campagne orchestrate](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills){target="_blank"} fornisce indicazioni dettagliate, casi d&#39;uso e prompt di esempio per le competenze Renderer flusso di lavoro per campagne orchestrate in Adobe Journey Optimizer, ovvero Elenco campagne orchestrato, Recupero campagna orchestrato e Rendering flusso di lavoro per campagne orchestrate.
+* [Collaboratore per campagne orchestrate](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills){target="_blank"} fornisce indicazioni dettagliate, casi d&#39;uso e prompt di esempio per l&#39;abilità Flusso di lavoro per campagne orchestrate in Adobe Journey Optimizer.
 
 ## Campaign v8
 
