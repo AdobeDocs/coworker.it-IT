@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 # Pianifica il lancio di una campagna digitale con [!DNL Coworker]
 
-Pianificare un lancio digitale per una nuova proprietà di solito significa attrarre il lavoro di analisi, pubblico, creativi e team web che può richiedere settimane. In questo video, scopri come Adobe Enterprise Collaborator pianifica il lancio digitale di una nuova proprietà a Miami da un’unica conversazione. Coworker comprende l’obiettivo e la cronologia dal primo messaggio, fonde i dati di prime parti di Experience Platform con le informazioni live di mercato di Semrush, quindi crea il pubblico, il percorso dei clienti, l’esperimento sui contenuti e la pagina di destinazione, mantenendo al contempo la governance, il consenso e le regole aziendali in vigore con la revisione umana laddove necessario.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503879?captions=ita&learn=on)
+Pianificare un lancio digitale per una nuova proprietà in genere significa coordinare i team di analisi, pubblico, creativi e web. Scopri come Adobe CX Enterprise Coworker pianifica un lancio digitale per una nuova proprietà a Miami da una sola conversazione. Combina i dati di Experience Platform con le informazioni di mercato di [!DNL SEMrush] per creare tipi di pubblico, percorsi, esperimenti di contenuti e pagine di destinazione. Mantenere la governance, il consenso, le regole aziendali e la revisione umana durante tutto il lancio.
 
 ## Dai priorità alla tua giornata e articola un obiettivo
 
@@ -72,13 +69,13 @@ Prima di creare l’e-mail, Collaboratore rivede l’analisi dei contenuti per c
 * Genera consigli e imposta un esperimento con due varianti: la variante A (razionale) e la variante B (emotiva).
 * Configura tutto in Journey Optimizer, quindi crea la pagina di destinazione dell’offerta in Adobe Experience Manager.
 
-## Misurazione dei risultati con memoria a lungo termine
+## Misurare i risultati della campagna {#measure-results-with-long-term-memory}
 
-Poche settimane dopo il lancio, Collaborator utilizza la memoria a lungo termine per controllare come funziona la campagna:
+Poche settimane dopo il lancio, torna alla conversazione della campagna per rivedere le prestazioni della campagna.
 
-* Misura i risultati rispetto alle campagne di benchmark precedenti nella conversazione, non ha mai perso il filo.
-* Consente di eseguire un lancio complesso e multisistema mantenendo in vigore la governance e le regole aziendali.
-* Mantiene la revisione umana disponibile ovunque sia necessaria e contrassegna l’attività come completata in Adobe Workfront.
+Fornisci i dettagli della campagna e del benchmark necessari per l’analisi. Le preferenze di Memoria salvata non mantengono un intero flusso di lavoro della campagna né ne monitorano automaticamente le prestazioni.
+
+Per la distinzione tra preferenze salvate e cronologia delle conversazioni, vedere [Memoria in Coworker](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
 
 ## Perché il collega è importante per il marketing B2C
 
