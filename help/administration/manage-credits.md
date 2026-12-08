@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -73,7 +73,7 @@ Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzaz
 
    ![Pagina Crediti che mostra l&#39;utilizzo del contratto, l&#39;utilizzo per il periodo selezionato e i grafici di utilizzo.](./assets/credits-overview.png)
 
-1. Select la scheda **[!UICONTROL Panoramica]**.
+1. Fare clic su **[!UICONTROL Panoramica]**.
 1. Select un tipo di periodo dal primo menu a discesa, ad esempio **[!UICONTROL Mese]**.
 1. Select un punto utilizzando le frecce o il secondo menu a discesa.
 
@@ -101,12 +101,20 @@ Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzaz
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Select: scheda **[!UICONTROL Utilizzo credito]**.
+1. Fare clic su **[!UICONTROL Utilizzo credito]**.
 1. Rivedi la tabella degli utenti.
 
-   La tabella mostra il numero di crediti utilizzati da ogni utente nel mese corrente, il limite e la percentuale di utilizzo del limite. Puoi cercare, ordinare e filtrare la tabella ed esportarla come file CSV. La tabella mostra quando i dati sono stati aggiornati l’ultima volta.
+   La pagina mostra la data di ripristino dell’utilizzo e la data e l’ora dell’ultimo aggiornamento dei limiti. La tabella contiene le colonne riportate di seguito.
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL Utente]** mostra il nome e l&#39;indirizzo di posta elettronica di ciascun utente. Fare clic sull&#39;intestazione della colonna per ordinare la tabella.
+   * **[!UICONTROL I crediti di questo mese]** mostrano i crediti utilizzati dall&#39;utente questo mese.
+   * **[!UICONTROL Limite mensile]** mostra il limite dell&#39;utente o **[!UICONTROL Nessun limite]** se l&#39;utente è esente.
+   * **[!UICONTROL % del limite]** mostra la percentuale del limite utilizzato dall&#39;utente, con una barra di avanzamento.
+   * **[!UICONTROL Stato]** indica se l&#39;utente è **[!UICONTROL Attivo]**, **[!UICONTROL Inattivo]** o ha raggiunto il limite (**[!UICONTROL Limite raggiunto]**).
+
+   Un contatore sopra la tabella mostra il numero di utenti elencati, ad esempio 50 su 126. Per trovare un utente, immettere un nome o un indirizzo di posta elettronica in **[!UICONTROL Ricerca]**.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ Per passare alle impostazioni del limite, selezionare **[!UICONTROL Gestisci lim
 
 ## Imposta limiti di credito mensili {#set-credit-limits}
 
-Imposta un limite di credito mensile per controllare quanti crediti può spendere ogni utente. Puoi impostare i limiti per un utente, una selezione di utenti o per tutti gli utenti elencati. Limiti ripristinati all’inizio di ogni mese di calendario (UTC), indipendentemente dal periodo contrattuale.
+Imposta un limite di credito mensile per controllare quanti crediti può spendere ogni utente. Puoi impostare i limiti per un utente, una selezione di utenti o tutti gli utenti. Limiti ripristinati all’inizio di ogni mese di calendario (UTC), indipendentemente dal periodo contrattuale. La scheda **[!UICONTROL Utilizzo credito]** mostra la data della reimpostazione successiva.
 
-1. Gestione del credito aperta. Per istruzioni, vedere [Apri Gestione crediti](#open-credit-management).
-1. Apri l’elenco degli utenti.
+1. [Apri Gestione crediti](#open-credit-management).
+1. Fare clic su **[!UICONTROL Utilizzo credito]**.
 
-   L’elenco include gli utenti e gli account tecnici (di servizio) che hanno accesso a Collaboratore. Gli utenti che non possono accedere a Collaboratore non sono idonei e non ricevono crediti.
+   ![Scheda Utilizzo credito che mostra la tabella degli utenti con i relativi limiti mensili e il pulsante Imposta limite per tutti gli utenti.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   Nella tabella sono elencati gli utenti e gli account tecnici (di servizio) che hanno accesso a Collaboratore. Gli utenti che non possono accedere a Collaboratore non sono idonei e non ricevono crediti.
 
-1. Select uno o più utenti.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   Se la tua organizzazione ha molti utenti, utilizza la ricerca o i filtri per trovarli.
+1. Select gli utenti per i quali impostare un limite.
 
-1. Select **[!UICONTROL Imposta limite]**.
+   * Per selezionare un utente, fai clic sull’icona di modifica nella riga dell’utente.
+   * Per selezionare più utenti, selezionare la casella di controllo accanto a ogni utente e quindi fare clic su **[!UICONTROL Imposta limite]**. Per trovare gli utenti, immetti un nome o un indirizzo e-mail in **[!UICONTROL Ricerca]**.
+   * Per selezionare tutti gli utenti, fare clic su **[!UICONTROL Imposta limite per tutti gli utenti]**.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. Scegliete una delle seguenti opzioni.
 
    * **[!UICONTROL Limite consigliato]:** Collaboratore calcola un limite mensile per ogni utente. Per ulteriori dettagli, vedere [Calcolo del limite suggerito](#suggested-limit).
