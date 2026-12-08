@@ -6,15 +6,16 @@ description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. 
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [Guida per i collaboratori](home.md)
+- [Preparazione globale](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker per piattaforme AI](/help/ai-platforms.md)
 - Amministrazione {#administration}
   - [Controllo degli accessi per il collaboratore](./administration/access-control.md)
