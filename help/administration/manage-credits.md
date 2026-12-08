@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1321'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,58 @@ I limiti sono disattivati per impostazione predefinita. Fino a quando non impost
 1. Apri il menu del profilo e seleziona **[!UICONTROL Impostazioni amministratore]**.
 1. Select **[!UICONTROL Crediti]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   La pagina **[!UICONTROL Crediti]** si apre con due schede: **[!UICONTROL Panoramica]** e **[!UICONTROL Utilizzo credito]**.
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## Visualizza utilizzo credito {#view-credit-usage}
 
 Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzazione e per ogni utente. I dati di utilizzo si aggiornano entro quattro ore, pertanto è possibile che l’attività recente non venga ancora visualizzata.
 
-1. Gestione del credito aperta. Per istruzioni, vedere [Apri Gestione crediti](#open-credit-management).
-1. Rivedi il riepilogo dell’organizzazione, che mostra:
+1. [Apri Gestione crediti](#open-credit-management).
 
-   * **[!UICONTROL Concessi in licenza]:** I crediti inclusi nel contratto.
-   * **[!UICONTROL Consumato]:** I crediti collaboratore utilizzati dalla tua organizzazione.
-   * **[!UICONTROL Disponibili]:** crediti rimasti (con licenza meno utilizzati).
-   * **[!UICONTROL Utilizzo %]:** La quota di crediti con licenza utilizzata.
-   * **Periodo di contratto:** le date di inizio e di fine del contratto.
+   ![Pagina Crediti che mostra l&#39;utilizzo del contratto, l&#39;utilizzo per il periodo selezionato e i grafici di utilizzo.](./assets/credits-overview.png)
+
+1. Select la scheda **[!UICONTROL Panoramica]**.
+1. Select un tipo di periodo dal primo menu a discesa, ad esempio **[!UICONTROL Mese]**.
+1. Select un punto utilizzando le frecce o il secondo menu a discesa.
+
+   Tutte le date sono in UTC. La pagina mostra la data di esecuzione dei dati.
+
+1. Rivedi **[!UICONTROL Utilizzo contratto]**, che mostra l&#39;utilizzo per l&#39;intero periodo del contratto.
+
+   * Una barra di avanzamento mostra i crediti utilizzati sul totale dei crediti contrattuali, ad esempio 3.297 su 40.000 crediti utilizzati (8%) e i crediti rimanenti.
+   * Un indicatore di stato indica se sei entro il limite, ad esempio **[!UICONTROL Entro il limite]**.
+   * L&#39;origine dati (**[!UICONTROL Utilizzo licenze]**) e la data e l&#39;ora dell&#39;ultimo aggiornamento vengono visualizzate sotto la barra di avanzamento.
+
+1. Rivedi le schede di riepilogo per il periodo selezionato.
+
+   * **[!UICONTROL I crediti del contratto]** mostrano i crediti inclusi nel contratto, con le date di inizio e di fine del periodo del contratto.
+   * **[!UICONTROL Usato]** mostra i crediti utilizzati nel periodo selezionato, con un confronto con il periodo precedente.
+   * **[!UICONTROL Rimanenti]** mostra i crediti che rimangono nel contratto, con l&#39;utilizzo medio giornaliero per il periodo selezionato.
 
    I crediti consumati vengono reimpostati nel giorno dell’anniversario della data di inizio della licenza. I crediti inutilizzati non vengono riportati.
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. Esaminare i grafici dell&#39;utilizzo.
 
-1. Esaminare l&#39;utilizzo del credito nel tempo. Passa dalla visualizzazione mensile a quella cumulativa e scegli un periodo di 3, 6 o 12 mesi oppure un intervallo personalizzato. La visualizzazione cumulativa mostra una riga di crediti con licenza, in modo da verificare se il contratto è corretto.
+   * **[!UICONTROL Utilizzo cumulativo]** mostra il totale parziale dei crediti utilizzati nel periodo selezionato.
+   * **[!UICONTROL Utilizzo giornaliero]** mostra i crediti utilizzati ogni giorno nel periodo selezionato. Una linea tratteggiata mostra la media giornaliera.
+   * **[!UICONTROL I totali mensili]** mostrano i crediti utilizzati in ogni mese del periodo di contratto. Select un mese per visualizzarlo. Il primo mese può coprire solo una parte del mese se il periodo di contratto inizia in parte attraverso di esso.
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Rivedi la tabella degli utenti per vedere quanti crediti ogni utente ha utilizzato questo mese, il loro limite e la percentuale del loro limite utilizzato. Puoi cercare, ordinare e filtrare la tabella ed esportarla come file CSV. La tabella mostra quando i dati sono stati aggiornati l’ultima volta.
+1. Select: scheda **[!UICONTROL Utilizzo credito]**.
+1. Rivedi la tabella degli utenti.
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   La tabella mostra il numero di crediti utilizzati da ogni utente nel mese corrente, il limite e la percentuale di utilizzo del limite. Puoi cercare, ordinare e filtrare la tabella ed esportarla come file CSV. La tabella mostra quando i dati sono stati aggiornati l’ultima volta.
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+Per passare alle impostazioni del limite, selezionare **[!UICONTROL Gestisci limiti]** nella scheda **[!UICONTROL Panoramica]**.
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -107,8 +129,12 @@ Imposta un limite di credito mensile per controllare quanti crediti può spender
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Select uno o più utenti. Se la tua organizzazione ha molti utenti, utilizza la ricerca o i filtri per trovarli.
-1. Select **[!UICONTROL Imposta limite]**, quindi scegli una delle seguenti opzioni:
+1. Select uno o più utenti.
+
+   Se la tua organizzazione ha molti utenti, utilizza la ricerca o i filtri per trovarli.
+
+1. Select **[!UICONTROL Imposta limite]**.
+1. Scegliete una delle seguenti opzioni.
 
    * **[!UICONTROL Limite consigliato]:** Collaboratore calcola un limite mensile per ogni utente. Per ulteriori dettagli, vedere [Calcolo del limite suggerito](#suggested-limit).
    * **[!UICONTROL Limite personalizzato]:** Immetti il numero di crediti che gli utenti selezionati possono spendere ogni mese. Ad esempio, immettere 100 per limitare il numero di utenti selezionati a 100 crediti al mese ciascuno. Inserisci 0 per consentire a un utente di aprire Collaboratore, ma impedirgli di inviare le richieste.
@@ -119,7 +145,7 @@ Imposta un limite di credito mensile per controllare quanti crediti può spender
 1. Rivedi il riepilogo della selezione.
 1. Seleziona **[!UICONTROL Applica]**.
 
-   L’elenco degli utenti mostra il limite mensile per ogni utente selezionato. I nuovi utenti ricevono il limite predefinito dal primo utilizzo, se lo imposti.
+   L’elenco degli utenti ora mostra il limite mensile per ogni utente selezionato. I nuovi utenti ricevono il limite predefinito dal primo utilizzo, se lo imposti.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
