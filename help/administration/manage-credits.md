@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ I limiti sono disattivati per impostazione predefinita. Fino a quando non impost
 ## Gestione crediti aperta {#open-credit-management}
 
 1. Apri l’esperienza Collaboratore. Per istruzioni, consulta [Accedi a Coworker](/help/chat/ui-guide.md#sign-in).
-1. Apri il menu del profilo e seleziona **[!UICONTROL Impostazioni amministratore]**.
-1. Select **[!UICONTROL Crediti]**.
+1. Apri il menu del profilo e fai clic su **[!UICONTROL Impostazioni amministratore]**.
+1. Fare clic su **[!UICONTROL Crediti]**.
 
    La pagina **[!UICONTROL Crediti]** si apre con due schede: **[!UICONTROL Panoramica]** e **[!UICONTROL Utilizzo credito]**.
 
@@ -118,7 +118,7 @@ Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzaz
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-Per passare alle impostazioni del limite, selezionare **[!UICONTROL Gestisci limiti]** nella scheda **[!UICONTROL Panoramica]**.
+Per passare alle impostazioni del limite, fare clic su **[!UICONTROL Gestisci limiti]** nella scheda **[!UICONTROL Panoramica]**.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Imposta un limite di credito mensile per controllare quanti crediti può spender
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Rivedi il riepilogo della selezione.
-1. Seleziona **[!UICONTROL Applica]**.
+1. Fare clic su **[!UICONTROL Applica]**.
 
    L’elenco degli utenti ora mostra il limite mensile per ogni utente selezionato. I nuovi utenti ricevono il limite predefinito dal primo utilizzo, se lo imposti.
 
