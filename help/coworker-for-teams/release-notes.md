@@ -4,14 +4,40 @@ title: Note sulla versione di CX Enterprise Coworker for teams
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
+source-git-commit: fa8baee2d0623a6370072b2c5a319dba21037832
 workflow-type: tm+mt
-source-wordcount: '6232'
+source-wordcount: '6429'
 ht-degree: 0%
 ---
 # Note sulla versione di Adobe CX Enterprise Coworker for teams {#release-notes}
 
 I rilasci di Coworker for teams funzionano secondo un modello di distribuzione continua che consente un approccio più scalabile e graduale alla distribuzione delle funzioni.
+
+## Dicembre 2026 {#dec-2026}
+
+**Data di rilascio: 4 dicembre 2026**
+
+* Per informazioni sul completamento della configurazione, consulta stati e linee guida più chiari dei sottodomini.
+* Esamina i record DNS e aggiungi i mittenti dai sottodomini verificati.
+* Ordina le tabelle dei sottodomini e dei mittenti in base alle relative intestazioni di colonna.
+* I limiti dei sottodomini e le impostazioni duplicate spiegano i problemi nella tua lingua.
+* Ridimensionare le colonne di amministrazione della versione di valutazione per leggere etichette e date più lunghe.
+* Le etichette per la modifica e l’amministrazione delle e-mail utilizzano maiuscole/minuscole più coerenti.
+* Invia istruzioni personalizzate tramite e-mail direttamente con il tasto Invio.
+* I suggerimenti e-mail rimangono a portata di mano quando si modificano i pannelli di ridimensionamento.
+* Le sezioni e-mail continuano a scorrere senza problemi durante movimenti di trascinamento lenti.
+* Le opzioni di risposta selezionate contengono descrizioni più chiare e di facile lettura.
+* L’avanzamento dell’onboarding e gli annunci seguono la lingua selezionata.
+* Altri stili di scrittura del brand mostrano le etichette nella tua lingua.
+* I campi obbligatori del logo spiegano le informazioni mancanti nella lingua.
+* La convalida dell’e-mail di soppressione segue la lingua dell’applicazione selezionata.
+* Lo stato attivo della tastiera ritorna dopo l’aggiunta del primo contatto soppresso.
+* Le intestazioni dei modelli in italiano utilizzano la formulazione corretta per i creatori.
+* La sostituzione dei loghi mantiene le linee guida sull’utilizzo per la generazione futura di contenuti.
+* Gli errori di sostituzione del logo spiegano il problema e mantengono le modifiche.
+* I siti web dei marchi non raggiungibili mostrano indicazioni utili per riprovare.
+* Gli errori di salvataggio delle abilità rimangono visibili senza perdere la bozza.
+* Invia file allegati in chat senza aggiungere un messaggio.
 
 ## Novembre 2026 {#nov-2026}
 
