@@ -4,15 +4,24 @@ description: Scopri Adobe CX Enterprise Coworker per piattaforme AI. Esplora le 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 86f96b905c83d202ba5adbc0781582e96f61883e
+source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
 workflow-type: tm+mt
-source-wordcount: '2157'
+source-wordcount: '2212'
 ht-degree: 1%
 ---
 
 # Adobe CX Enterprise Coworker per piattaforme AI
 
 Utilizza Adobe CX Enterprise Coworker for AI Platforms per ottenere informazioni di marketing negli strumenti di intelligenza artificiale già in uso. Poni domande in linguaggio naturale senza cambiare strumento. Trova il prodotto elencato come Adobe CX Enterprise Coworker in ogni piattaforma.
+
+>[!IMPORTANT]
+>
+>Il Beta MCP [!DNL Real-Time CDP] termina il 31 gennaio 2027. Dopo questa data, non sarà più possibile connettere i client MCP al server Beta.
+>
+>Per continuare a lavorare con [!DNL Real-Time CDP], utilizzare [!DNL Adobe CX Enterprise Coworker for AI Platforms].
+>Rivedi [prerequisiti](#prerequisites) e [istruzioni di installazione](#set-up-coworker) per [!DNL Claude], [!DNL ChatGPT] o [!DNL Microsoft Copilot].
+>
+>Questo avviso si applica solo a [!DNL Real-Time CDP] MCP Beta, non a [!DNL Adobe CX Enterprise Coworker].
 
 Trova le piattaforme disponibili e le relative istruzioni di installazione in [Configura Coworker](#set-up-coworker).
 
@@ -25,7 +34,7 @@ Non ci sono costi aggiuntivi per utilizzare Coworker nelle piattaforme AI. È in
 Prima di poter utilizzare Coworker in una piattaforma di intelligenza artificiale, verifica di disporre dei seguenti elementi.
 
 * È stato eseguito il provisioning di Adobe CX Enterprise Coworker per la tua organizzazione e il tuo accesso in Adobe.
-* Una delle [applicazioni Adobe CX Enterprise](https://business.adobe.com/it/solutions/customer-experience-orchestration.html).
+* Una delle [applicazioni Adobe CX Enterprise](https://business.adobe.com/solutions/customer-experience-orchestration.html).
 * Accesso a una piattaforma di intelligenza artificiale elencata in [Configura Coworker](#set-up-coworker).
 
 ## Accesso ai dati e autorizzazioni {#data-access-and-permissions}
@@ -50,7 +59,7 @@ Utilizza Coworker nelle piattaforme AI per velocizzare i flussi di lavoro di mar
 
 ## Configurare il collaboratore {#set-up-coworker}
 
-Selezionare una piattaforma disponibile per le istruzioni di configurazione. Dopo l&#39;installazione, provare le [richieste di esempio](#example-prompts).
+Select è una piattaforma disponibile per le istruzioni di configurazione. Dopo l&#39;installazione, provare le [richieste di esempio](#example-prompts).
 
 * [Copilota Microsoft](#microsoft-365-copilot)
 * [ChatGPT](#chatgpt)
@@ -138,11 +147,11 @@ L&#39;amministratore deve approvare Collaboratore prima di aggiungerlo.
 
    ![Navigazione Claude con Personalizzazione evidenziata.](./assets/ai-platforms/claude/claude-customize.png)
 
-1. Seleziona **[!UICONTROL Connettori]**, quindi **[!UICONTROL Individua]** e utilizza **[!UICONTROL Cerca]** per trovare Adobe CX Enterprise Coworker.
+1. Select **[!UICONTROL Connectors]**, quindi **[!UICONTROL Discover]** e **[!UICONTROL Search]** per trovare Adobe CX Enterprise Coworker.
 
    ![Pagina Personalizza con la scheda Connettori evidenziata e il catalogo Discover aperto.](./assets/ai-platforms/claude/claude-connectors.png)
 
-1. Seleziona **[!UICONTROL Adobe CX Enterprise Coworker]**, quindi seleziona **[!UICONTROL Connetti a Claude]**.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**, quindi selezionare **[!UICONTROL Connetti a Claude]**.
 
    ![Dettagli del connettore Adobe CX Enterprise Coworker in Claude con Connect to Claude evidenziato.](./assets/ai-platforms/claude/claude-connect-coworker.png)
 
@@ -182,7 +191,7 @@ Dopo che l&#39;amministratore ti ha pubblicato Collaborator, aprilo in [!DNL Gem
 
 1. In [!DNL Gemini Enterprise], passare al catalogo **[!UICONTROL Agenti]**.
 1. Cerca Adobe CX Enterprise Coworker.
-1. Seleziona **[!UICONTROL Adobe CX Enterprise Coworker]** e immetti un prompt per iniziare.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]** e immetti un prompt per iniziare.
 
 Per idee, esplora i [casi d&#39;uso chiave](#key-use-cases) e [prompt di esempio](#example-prompts).
 
@@ -238,7 +247,7 @@ Connetti Collaboratore utilizzando OAuth, quindi esegui l’autenticazione con i
 
    ![Impostazioni di connessione di IBM watsonx Orchestrate con autenticazione codice di autorizzazione OAuth2 e indirizzo del server di Coworker.](./assets/ai-platforms/ibm/ibm-add-connection.png){width="700"}
 
-1. Seleziona **[!UICONTROL PKCE]** e **[!UICONTROL Credenziali membro]**, quindi seleziona **[!UICONTROL Successivo]**.
+1. Select **[!UICONTROL PKCE]** e **[!UICONTROL Credenziali membro]**, quindi selezionare **[!UICONTROL Next]**.
 1. Completa **[!UICONTROL Configura ambiente live]**, quindi seleziona **[!UICONTROL Fine]** per salvare la connessione.
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
@@ -248,8 +257,8 @@ Connetti Collaboratore utilizzando OAuth, quindi esegui l’autenticazione con i
 Aggiungi le credenziali membro per autenticare la connessione con la tua identità Adobe.
 
 1. Vai a **[!UICONTROL Impostazioni]** > **[!UICONTROL Credenziali membro]**, quindi seleziona **[!UICONTROL Aggiungi credenziali membro]**.
-1. Selezionare la connessione a Coworker e passare a **[!UICONTROL Imposta credenziali]**.
-1. Seleziona **[!UICONTROL Connetti e salva]**, quindi accedi con le credenziali Adobe quando richiesto.
+1. Select la connessione a Coworker e passare a **[!UICONTROL Imposta credenziali]**.
+1. Select **[!UICONTROL Connettiti e salva]**, quindi accedi con le credenziali Adobe quando richiesto.
 1. Torna a [!DNL IBM watsonx Orchestrate] e verifica che le credenziali siano state aggiunte correttamente.
 
 #### Registra il server MCP {#ibm-register-server}
@@ -266,7 +275,7 @@ Registra il collaboratore tramite Model Context Protocol (MCP) per importare i r
    | [!UICONTROL URL server MCP] | `https://mcp.coworker.experience.adobe.io` |
    | [!UICONTROL Connessione] | La connessione a Collaboratore autenticata. |
 
-1. Seleziona **[!UICONTROL Registra]** e attendi il completamento della registrazione del server e dell&#39;importazione dello strumento.
+1. Select **[!UICONTROL Registrati]** e attendi il completamento della registrazione del server e dell&#39;importazione dello strumento.
 
    ![IBM Watsonx Orchestrate registra il server Coworker con il trasporto HTTP ottimizzato e la connessione autenticata.](./assets/ai-platforms/ibm/ibm-register-mcp.png){width="700"}
 
@@ -276,8 +285,8 @@ Aggiungi gli strumenti importati all&#39;agente, quindi verifica la connessione 
 
 1. Vai a **[!UICONTROL Inventario attivo]** > **[!UICONTROL Agenti]** e apri l&#39;agente che desideri configurare.
 1. In **[!UICONTROL Build]**, selezionare **[!UICONTROL Strumenti]**, quindi **[!UICONTROL Aggiungi strumento]**.
-1. Seleziona **[!UICONTROL Server MCP]** e individua gli strumenti dal tuo server Collaboratore registrato.
-1. Seleziona gli strumenti di collaborazione necessari, quindi seleziona **[!UICONTROL Aggiungi all&#39;agente]**.
+1. Select **[!UICONTROL MCP server]** e trova gli strumenti dal tuo server Collaboratore registrato.
+1. Select gli strumenti di lavoro necessari, quindi seleziona **[!UICONTROL Aggiungi all&#39;agente]**.
 1. Immetti un prompt in **[!UICONTROL Anteprima bozza]** e controlla la risposta per confermare che la connessione funziona.
 
 Per idee, esplora i [casi d&#39;uso chiave](#key-use-cases) e [prompt di esempio](#example-prompts).
@@ -295,8 +304,8 @@ Prima della configurazione, conferma le impostazioni client OAuth con il tuo rap
 Installare il servizio MCP di Collaboratore da [!DNL Databricks Marketplace].
 
 1. In [!DNL Databricks], vai a **[!UICONTROL Marketplace]** e cerca Adobe Coworker.
-1. Seleziona **[!UICONTROL Adobe CX Enterprise Coworker]**, quindi seleziona **[!UICONTROL Installa]**.
-1. Seleziona un **[!UICONTROL catalogo]** e uno **[!UICONTROL schema]**, quindi immetti un **[!UICONTROL nome servizio MCP]**.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**, quindi selezionare **[!UICONTROL Installa]**.
+1. Select: **[!UICONTROL Catalogo]** e **[!UICONTROL Schema]**, quindi immettere un nome di servizio **[!UICONTROL MCP]**.
 1. Mantenere le impostazioni di connessione fornite dall&#39;elenco, inclusi i seguenti valori.
 
    | Campo | Valore |
@@ -330,7 +339,7 @@ Verificare che il connettore sia disponibile prima di porre domande in [!DNL Gen
 
    ![Connettore Coworker nel genio 1 dei database che mostra lo stato Connesso, gli strumenti disponibili e le impostazioni di approvazione degli strumenti.](./assets/ai-platforms/databricks/databricks-connectors.png){width="700"}
 
-1. Seleziona **[!UICONTROL Nuova chat]** e immetti un prompt, ad esempio &quot;Utilizzo di Adobe Coworker, elenca i tipi di pubblico pubblicati&quot;.
+1. Select **[!UICONTROL Nuova chat]** e immetti un prompt, ad esempio &quot;Con Adobe Coworker, elenca i tipi di pubblico pubblicati&quot;.
 
 Per idee, esplora i [casi d&#39;uso chiave](#key-use-cases) e [prompt di esempio](#example-prompts).
 
