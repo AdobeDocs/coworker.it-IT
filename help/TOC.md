@@ -6,7 +6,7 @@ description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. 
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
 source-wordcount: '420'
 ht-degree: 20%
@@ -20,7 +20,7 @@ ht-degree: 20%
 - Amministrazione {#administration}
   - [Controllo degli accessi per il collaboratore](./administration/access-control.md)
   - [Controlla eventi di Collaboratore](./administration/audit.md)
-  - {hide-from-toc}[Gestisci crediti collaboratori](./administration/manage-credits.md)
+  - [Gestisci crediti collaboratori](./administration/manage-credits.md)
 - Chat collaboratore {#chat}
   - [Informazioni sulla chat per collaboratori](./chat/overview.md)
   - [Introduzione all’utilizzo di Chat con collaboratori](./chat/ui-guide.md)
