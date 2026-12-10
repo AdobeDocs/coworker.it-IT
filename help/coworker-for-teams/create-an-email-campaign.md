@@ -150,7 +150,7 @@ Utilizza Adobe Express per modificare le immagini in Collaborator for teams. È 
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**Utenti con una licenza**: hai accesso completo all&#39;editor Web di Adobe Express, che ti consente di modificare le impostazioni delle risorse, generare contenuto con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/express/web.html).
+**Utenti con una licenza**: hai accesso completo all&#39;editor Web di Adobe Express, che ti consente di modificare le impostazioni delle risorse, generare contenuto con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/it/express/web.html).
 
 **Utenti senza licenza**: è possibile utilizzare uno dei seguenti strumenti:
 
