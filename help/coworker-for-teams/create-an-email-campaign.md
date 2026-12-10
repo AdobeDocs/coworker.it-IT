@@ -4,9 +4,9 @@ title: Creare una campagna e-mail
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 0%
 ---
 # Creare una campagna e-mail {#create-an-email-campaign}
@@ -122,27 +122,37 @@ Fai clic su **Impostazioni mittente** per utilizzare i pulsanti di intelligenza 
 
 **Vista desktop e mobile**
 
-Select l’icona per dispositivi mobili o desktop per vedere come verrà riprodotto il messaggio e-mail in ogni formato e apportare le modifiche necessarie.
+Select l’icona per dispositivi mobili o desktop per visualizzare il rendering dell’e-mail in ogni formato e apportare le modifiche necessarie.
+
+![](./assets/create-an-email-campaign-5.png)
 
 **Cronologia versioni**
 
 Fai clic sull’icona Cronologia versioni per esaminare tutte le versioni precedenti dell’e-mail e, se necessario, ripristinarne una.
 
+![](./assets/create-an-email-campaign-6.png)
+
 **Genera immagini e testo**
 
 Select un’immagine o un corpo di testo e fai clic sull’icona IA per generare o rigenerare il contenuto.
 
-Immagini: immetti un messaggio per richiedere la creazione o la modifica di un’immagine.
+**Immagini**: immetti un messaggio per richiedere la creazione o la modifica di un&#39;immagine.
 
-Testo: riduci o allunga la lunghezza del testo, aggiorna il tono o riscrivilo completamente. È inoltre possibile immettere istruzioni personalizzate.
+![](./assets/create-an-email-campaign-7.png)
+
+**Testo**: accorcia o allunga il testo, aggiorna il tono o riscrivilo completamente. È inoltre possibile immettere istruzioni personalizzate.
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Modifica immagini in Adobe Express**
 
 Utilizza Adobe Express per modificare le immagini in Collaborator for teams. È possibile utilizzarlo con o senza una licenza.
 
-Utenti con una licenza: hai accesso completo all’editor web di Adobe Express, che ti consente di regolare le impostazioni delle risorse, generare contenuti con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/it/express/web.html).
+![](./assets/create-an-email-campaign-9.png)
 
-Utenti senza una licenza: puoi utilizzare uno qualsiasi dei seguenti strumenti:
+**Utenti con una licenza**: hai accesso completo all&#39;editor Web di Adobe Express, che ti consente di modificare le impostazioni delle risorse, generare contenuto con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/express/web.html).
+
+**Utenti senza licenza**: è possibile utilizzare uno dei seguenti strumenti:
 
 * Ridimensiona immagine
 * Rimuovi sfondo
@@ -157,7 +167,7 @@ Prima del lancio, invia la campagna a te stesso in modo da poterla esaminare in 
 >
 >Al momento, puoi inviare solo un’e-mail di test a te stesso e solo una alla volta.
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## Passaggio 6: avviare la campagna
 
