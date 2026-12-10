@@ -29,5 +29,5 @@ Descrivi il percorso che desideri creare e Cooker lo crea in Adobe Journey Optim
 
 - [Collaboratore per percorsi: creazione di Percorsi](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"}, con casi d&#39;uso chiave, procedure consigliate e competenze al di fuori dell&#39;ambito per la creazione di percorsi in Adobe Journey Optimizer.
 - [Abilità dei collaboratori per Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, panoramica delle competenze dei collaboratori in Journey Optimizer.
-- [Journey Agent](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent#journey-create), la funzionalità di intelligenza artificiale sottostante che attiva la creazione del percorso in Coworker Chat.
+- [Journey Agent](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent#journey-create), la funzionalità di intelligenza artificiale sottostante che attiva la creazione del percorso in Coworker Chat.
 - [Altri flussi di lavoro di chat per collaboratori](../workflows.md#journeys)
