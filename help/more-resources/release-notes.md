@@ -4,14 +4,16 @@ description: Scopri le versioni e gli aggiornamenti delle funzioni di Adobe CX E
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
+source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '223'
 ht-degree: 8%
 ---
 # Note sulla versione {#release-notes}
 
 Scopri le nuove funzioni e gli aggiornamenti di Adobe CX Enterprise Coworker. Rivedi ogni versione per data.
+
+**Correlato:** [[!UICONTROL Collaboratore per team] note sulla versione](../coworker-for-teams/release-notes.md).
 
 ## 10 dicembre 2026 {#december-10-2026}
 
@@ -28,10 +30,6 @@ Utilizza Coworker nella lingua supportata e traduci i contenuti per i mercati di
 | Funzione | Descrizione |
 | --- | --- |
 | Preparazione globale | Utilizza un’esperienza di prodotto localizzata, conversa con Chat con il collega nelle lingue supportate e traduci testo e testo RTF. Le lingue di interfaccia e conversazione includono inglese, spagnolo, francese, tedesco, italiano, portoghese brasiliano, cinese semplificato, cinese tradizionale, giapponese e coreano. L&#39;abilità di localizzazione dei contenuti supporta 21 lingue, elencate in [lingue di traduzione supportate](/help/global-readiness.md#supported-translation-languages). Il collaboratore controlla le coppie di traduzione supportate prima di tradurre. Per informazioni dettagliate sull&#39;accesso, controllare [disponibilità lingua](/help/global-readiness.md#language-availability). Ulteriori informazioni su [preparazione globale](/help/global-readiness.md). |
-
-## Note sulla versione di Collaborator for teams {#coworker-release-notes}
-
-* Per conoscere i miglioramenti e le correzioni delle funzionalità, consulta le [[!UICONTROL Note sulla versione di Collaborator per i team]](../coworker-for-teams/release-notes.md). Le versioni estese vengono distribuite in modo continuo.
 
 ## CX Enterprise - Note centrali sulle versioni {#cx-enterprise-release-notes}
 
