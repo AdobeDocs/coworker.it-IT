@@ -140,7 +140,7 @@ Testo: riduci o allunga la lunghezza del testo, aggiorna il tono o riscrivilo co
 
 Utilizza Adobe Express per modificare le immagini in Collaborator for teams. È possibile utilizzarlo con o senza una licenza.
 
-Utenti con una licenza: hai accesso completo all’editor web di Adobe Express, che ti consente di regolare le impostazioni delle risorse, generare contenuti con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/express/web.html).
+Utenti con una licenza: hai accesso completo all’editor web di Adobe Express, che ti consente di regolare le impostazioni delle risorse, generare contenuti con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/it/express/web.html).
 
 Utenti senza una licenza: puoi utilizzare uno qualsiasi dei seguenti strumenti:
 
