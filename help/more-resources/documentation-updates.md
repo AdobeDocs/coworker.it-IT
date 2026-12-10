@@ -4,9 +4,9 @@ description: Vedi gli articoli e i video nuovi e aggiornati nella documentazione
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # Aggiornamenti alla documentazione {#documentation-updates}
@@ -18,6 +18,7 @@ Utilizza questa pagina per trovare contenuti nuovi e sostanzialmente aggiornati 
 **10 dicembre 2026**
 
 * Nuovo: [Gestione crediti in Collaborator](../administration/manage-credits.md). Gli amministratori possono visualizzare l’utilizzo del credito dell’organizzazione e dell’utente, impostare limiti di credito mensili e comprendere gli avvisi e l’applicazione quando vengono raggiunti i limiti.
+* Aggiornato: [Flussi di lavoro Chat con collaboratori](../chat/use-cases/workflows.md). Nella sezione Campagne orchestrate di Journey Optimizer, ora denominata Campagne Journey Optimizer, è elencata anche l’abilità Gestione campagne, per creare e gestire campagne attivate da azioni e API.
 
 **8 dicembre 2026**
 

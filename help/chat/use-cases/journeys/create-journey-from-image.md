@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: da31900f-0b2e-4267-a5f8-69290b954752
     internal-label: Customer experience management
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '142'
+source-wordcount: '139'
 ht-degree: 5%
 ---
 
@@ -37,6 +37,6 @@ Caricare un&#39;immagine del diagramma di flusso, ad esempio una diapositiva di 
 
 ## Vedi anche
 
-- [Collaboratore per percorsi: creazione di Percorsi](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"}, con casi d&#39;uso chiave, procedure consigliate e competenze al di fuori dell&#39;ambito per la creazione di percorsi in Adobe Journey Optimizer.
-- [Abilità dei collaboratori per Journey Optimizer](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, panoramica delle competenze dei collaboratori in Journey Optimizer.
+- [Collaboratore per percorsi: creazione di Percorsi](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"}, con casi d&#39;uso chiave, procedure consigliate e competenze al di fuori dell&#39;ambito per la creazione di percorsi in Adobe Journey Optimizer.
+- [Abilità dei collaboratori per Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, panoramica delle competenze dei collaboratori in Journey Optimizer.
 - [Altri flussi di lavoro di chat per collaboratori](../workflows.md#journeys)

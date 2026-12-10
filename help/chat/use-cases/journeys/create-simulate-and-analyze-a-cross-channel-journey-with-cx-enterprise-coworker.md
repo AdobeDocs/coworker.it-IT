@@ -12,9 +12,9 @@ product_v2:
     internal-label: Coworker
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
-source-git-commit: cf3c531cc5daacec7b917cad472fe95b08f31b9a
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '202'
+source-wordcount: '197'
 ht-degree: 4%
 ---
 
@@ -26,8 +26,8 @@ Utilizza CX Enterprise Coworker per creare un percorso cross-channel da un promp
 
 ## Vedi anche
 
-- [Collaboratore per percorsi: creazione di Percorsi](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"}, con casi d&#39;uso chiave, procedure consigliate e competenze al di fuori dell&#39;ambito per la creazione di percorsi in Adobe Journey Optimizer.
-- [Collaboratore per percorsi: creazione di contenuti per il canale](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#channel-content-create){target="_blank"}, per la generazione di contenuti di messaggi specifici per il canale in Adobe Journey Optimizer.
-- [Collaboratore per percorsi: simulazione Percorso](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-simulation){target="_blank"}, con casi d&#39;uso chiave e limitazioni della simulazione di percorsi con Collaboratore.
-- [Abilità dei collaboratori per Journey Optimizer](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}, panoramica delle competenze dei collaboratori in Journey Optimizer.
+- [Collaboratore per percorsi: creazione di Percorsi](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-create){target="_blank"}, con casi d&#39;uso chiave, procedure consigliate e competenze al di fuori dell&#39;ambito per la creazione di percorsi in Adobe Journey Optimizer.
+- [Collaboratore per percorsi: creazione di contenuti per il canale](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#channel-content-create){target="_blank"}, per la generazione di contenuti di messaggi specifici per il canale in Adobe Journey Optimizer.
+- [Collaboratore per percorsi: simulazione Percorso](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/journeys-coworker-skills#journey-simulation){target="_blank"}, con casi d&#39;uso chiave e limitazioni della simulazione di percorsi con Collaboratore.
+- [Abilità dei collaboratori per Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, panoramica delle competenze dei collaboratori in Journey Optimizer.
 - [Altri flussi di lavoro di chat per collaboratori](../workflows.md#journeys)
