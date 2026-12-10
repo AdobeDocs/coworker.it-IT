@@ -4,9 +4,9 @@ title: Creare una campagna e-mail
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
 workflow-type: tm+mt
-source-wordcount: '933'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Creare una campagna e-mail {#create-an-email-campaign}
@@ -110,13 +110,44 @@ Esistono due modi per aggiornare il contenuto.
   * &quot;Abbrevia la copia del corpo.&quot;
   * &quot;Rendi il call to action più forte&quot;.
 
-Puoi anche utilizzare i pulsanti AI per perfezionare l’Oggetto o il Preheader.
+Fai clic su **Impostazioni mittente** per utilizzare i pulsanti di intelligenza artificiale per perfezionare l&#39;oggetto o il preheader dell&#39;e-mail.
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Premi il tasto Esc ogni volta che ti trovi in un editor o in una finestra di dialogo di Campaigns Collaborator (campagne, percorso, ecc.) per uscire rapidamente.
+>Premi il tasto Esc ogni volta che ti trovi in un editor o in una finestra di dialogo di Collaboratore per team (campagne, percorso, ecc.) per uscire rapidamente.
+
+### Azioni nell’editor
+
+**Vista desktop e mobile**
+
+Select l’icona per dispositivi mobili o desktop per vedere come verrà riprodotto il messaggio e-mail in ogni formato e apportare le modifiche necessarie.
+
+**Cronologia versioni**
+
+Fai clic sull’icona Cronologia versioni per esaminare tutte le versioni precedenti dell’e-mail e, se necessario, ripristinarne una.
+
+**Genera immagini e testo**
+
+Select un’immagine o un corpo di testo e fai clic sull’icona IA per generare o rigenerare il contenuto.
+
+Immagini: immetti un messaggio per richiedere la creazione o la modifica di un’immagine.
+
+Testo: riduci o allunga la lunghezza del testo, aggiorna il tono o riscrivilo completamente. È inoltre possibile immettere istruzioni personalizzate.
+
+**Modifica immagini in Adobe Express**
+
+Utilizza Adobe Express per modificare le immagini in Collaborator for teams. È possibile utilizzarlo con o senza una licenza.
+
+Utenti con una licenza: hai accesso completo all’editor web di Adobe Express, che ti consente di regolare le impostazioni delle risorse, generare contenuti con Firefly, aggiungere testo e applicare ulteriori personalizzazioni. Per informazioni dettagliate, consulta [Documentazione di Adobe Express](https://helpx.adobe.com/express/web.html).
+
+Utenti senza una licenza: puoi utilizzare uno qualsiasi dei seguenti strumenti:
+
+* Ridimensiona immagine
+* Rimuovi sfondo
+* Ritaglia immagine
+* Converti in JPEG o PNG
 
 ## Passaggio 5: inviare un messaggio e-mail di test
 
@@ -161,3 +192,7 @@ Assicurati che il file CSV non contenga caratteri nascosti &quot;rich&quot;.
 **Come posso condividere una bozza di campagna con un compagno di squadra per la revisione?**
 
 Al momento non è presente alcun pulsante &quot;condividi&quot;. Tuttavia, puoi scaricare il contenuto come HTML o esportarlo come documento PDF o Word.
+
+**Adobe conserva le credenziali nelle immagini?**
+
+Sì, l’esportazione o il download mantiene le credenziali del contenuto e tutte le e-mail che vengono consegnate nella casella in entrata dell’utente finale (inviando un’e-mail di test o avviando una campagna) conservano le credenziali del contenuto. [Ulteriori informazioni](/help/coworker-for-teams/c2pa-metadata.md)
