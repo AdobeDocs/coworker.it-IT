@@ -4,16 +4,20 @@ description: Vedi gli articoli e i video nuovi e aggiornati nella documentazione
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # Aggiornamenti alla documentazione {#documentation-updates}
 
 Utilizza questa pagina per trovare contenuti nuovi e sostanzialmente aggiornati nella documentazione di CX Enterprise Coworker. Gli aggiornamenti sono elencati per mese, a partire da quello più recente. Per le modifiche al prodotto in Collaboratore per team, consulta le [note sulla versione di Collaboratore per team](../coworker-for-teams/release-notes.md).
 
 ## Dicembre 2026 {#dec-2026}
+
+**10 dicembre 2026**
+
+* Nuovo: [Gestione crediti in Collaborator](../administration/manage-credits.md). Gli amministratori possono visualizzare l’utilizzo del credito dell’organizzazione e dell’utente, impostare limiti di credito mensili e comprendere gli avvisi e l’applicazione quando vengono raggiunti i limiti.
 
 **8 dicembre 2026**
 
