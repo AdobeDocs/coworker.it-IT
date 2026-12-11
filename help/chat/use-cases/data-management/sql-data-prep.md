@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # Preparare e gestire i dati con SQL
 
-Prepara e gestisci i dati Adobe Experience Platform con SQL utilizzando i prompt in linguaggio naturale in Adobe CX Enterprise Coworker. Utilizzare Preparazione dati SQL per generare, visualizzare in anteprima, ottimizzare, risolvere i problemi e pianificare [query di Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) in una conversazione.
+Prepara e gestisci i dati Adobe Experience Platform con SQL utilizzando i prompt in linguaggio naturale in Adobe CX Enterprise Coworker. Utilizzare Preparazione dati SQL per generare, visualizzare in anteprima, ottimizzare, risolvere i problemi e pianificare [query di Data Distiller](https://experienceleague.adobe.com/it/docs/experience-platform/query/data-distiller/overview) in una conversazione.
 
 >[!AVAILABILITY]
 >
@@ -31,7 +31,7 @@ Puoi identificare i set di dati che desideri utilizzare nella richiesta. Se sono
 
 Dopo la generazione o l&#39;aggiornamento dell&#39;istruzione SQL, è possibile continuare la conversazione per visualizzare in anteprima i risultati, perfezionare la query, salvarla o pianificarla per l&#39;esecuzione ricorrente.
 
-Per istruzioni sull&#39;utilizzo dell&#39;interfaccia di Coworker, consulta la [Guida dell&#39;interfaccia utente di Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Per istruzioni sull&#39;utilizzo dell&#39;interfaccia di Coworker, consulta la [Guida dell&#39;interfaccia utente di Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide).
 
 ## Funzionalità supportate {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Sarà possibile, ad esempio:
 
 Il collaboratore può porre domande di follow-up quando sono necessarie informazioni aggiuntive, ad esempio per identificare il set di dati appropriato o confermare il fuso orario per una pianificazione.
 
-L’anteprima di una query restituisce fino a cinque righe. Per eseguire e utilizzare le query direttamente in Experience Platform, consulta la [Guida dell&#39;interfaccia utente di Query Editor](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
+L’anteprima di una query restituisce fino a cinque righe. Per eseguire e utilizzare le query direttamente in Experience Platform, consulta la [Guida dell&#39;interfaccia utente di Query Editor](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/user-guide).
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Se la query fornita è già ottimizzata, Collaboratore può determinare che non 
 
 SQL generato tramite la funzionalità di authoring SQL è già ottimizzato. Non è necessario inviare separatamente le istruzioni SQL appena generate per l&#39;ottimizzazione.
 
-Per la sintassi SQL e i comandi supportati, vedere il riferimento SQL [Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview).
+Per la sintassi SQL e i comandi supportati, vedere il riferimento SQL [Query Service](https://experienceleague.adobe.com/it/docs/experience-platform/query/sql/overview).
 
 ### Diagnosticare e correggere gli errori SQL {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Dopo aver confermato i dettagli di pianificazione richiesti, Collaboratore resti
 
 ![Risposta del collaboratore che conferma una query SQL pianificata, inclusi il modello salvato, la pianificazione, il fuso orario, la data di fine, lo stato della pianificazione e l&#39;avviso di errore.](../../assets/sql-data-prep/schedule-query.png)
 
-Per informazioni dettagliate sulle pianificazioni delle query, le impostazioni di ricorrenza, i set di dati di output e gli avvisi, vedere [Pianificazioni query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules).
+Per informazioni dettagliate sulle pianificazioni delle query, le impostazioni di ricorrenza, i set di dati di output e gli avvisi, vedere [Pianificazioni query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/query-schedules).
 
 ## Passaggi successivi {#next-steps}
 
@@ -170,7 +170,7 @@ Per informazioni dettagliate sulle pianificazioni delle query, le impostazioni d
 
 Per ulteriori informazioni sulle funzionalità sottostanti di Data Distiller e Query Service, consulta le seguenti guide:
 
-- [Panoramica di Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
-- [Guida dell’interfaccia utente di Query Editor](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [Pianificazioni query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [Riferimento SQL di Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [Panoramica di Data Distiller](https://experienceleague.adobe.com/it/docs/experience-platform/query/data-distiller/overview)
+- [Guida dell’interfaccia utente di Query Editor](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/user-guide)
+- [Pianificazioni query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/query-schedules)
+- [Riferimento SQL di Query Service](https://experienceleague.adobe.com/it/docs/experience-platform/query/sql/overview)
