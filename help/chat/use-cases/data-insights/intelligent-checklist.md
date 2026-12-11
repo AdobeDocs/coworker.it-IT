@@ -1,9 +1,29 @@
 ---
 title: Generare un elenco di controllo dell’implementazione nei progetti di collaborazione
 description: Scopri in che modo Progetti coorker genera un elenco di controllo per l’implementazione precompilato dal piano Guide all’implementazione, con passaggi da assegnare e tracciare.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Utilizzare questo elenco di controllo per:
 
 * Introdurre i gate di approvazione per i passaggi che richiedono l’approvazione prima che il team possa procedere.
 
+## Pianificare un&#39;implementazione di Customer Journey Analytics: piano dettagliato
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Prima di iniziare
 
@@ -59,9 +82,9 @@ Prima di utilizzare questa funzione, tieni presente quanto segue:
 
 1. Accedi a Collaboratore.
 
-1. Seleziona [!UICONTROL **Progetti**] nella barra di navigazione.
+1. [!UICONTROL **Progetti**] Select nella barra di navigazione.
 
-1. Seleziona [!UICONTROL **Nuovo progetto**], quindi seleziona il playbook predefinito che corrisponde al piano della guida all&#39;implementazione.
+1. Select [!UICONTROL **Nuovo progetto**], quindi seleziona il playbook predefinito che corrisponde al piano della guida all&#39;implementazione.
 
    Collaboratore trasforma il piano in un progetto precompilato con i passaggi ordinati per il percorso.
 
