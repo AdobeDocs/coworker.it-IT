@@ -6,10 +6,10 @@ description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. 
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
-ht-degree: 20%
+source-wordcount: '426'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -57,6 +57,7 @@ ht-degree: 20%
     - Onboarding dei dati {#data-onboarding}
       - {hide-from-toc}[Dati onboarding con Collaboratore](./agents/data-onboarding-skill.md)
     - Gestione dati {#data-management}
+      - [Preparare e gestire i dati con SQL](./chat/use-cases/data-management/sql-data-prep.md)
       - [Gestire la conservazione del data lake](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Tipi di pubblico {#audiences}
       - [Valutare lo stato della piattaforma e creare tipi di pubblico](./chat/use-cases/audiences/create-audience-from-natural-language.md)
