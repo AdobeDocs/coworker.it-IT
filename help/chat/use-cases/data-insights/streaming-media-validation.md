@@ -64,7 +64,7 @@ Utilizza questa abilità per:
 
 ## Pianificare, implementare e convalidare un’implementazione di Streaming Media
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510449/?captions=ita&learn=on&enablevpops)
 
 ## Prima di iniziare
 

@@ -54,7 +54,7 @@ Utilizzare questo elenco di controllo per:
 
 ## Pianificare un&#39;implementazione di Customer Journey Analytics: piano dettagliato
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510426/?captions=ita&learn=on&enablevpops)
 
 ## Prima di iniziare
 
