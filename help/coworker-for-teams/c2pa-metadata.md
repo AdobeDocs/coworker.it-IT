@@ -40,4 +40,4 @@ Collaboratore per team mantiene i metadati C2PA associati alle risorse immagine 
 
 * [Trasparenza dei contenuti di IA generativa](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency){target="_blank"}
 * [Linee guida utente per l’intelligenza artificiale generativa di Adobe Experience Cloud](https://www.adobe.com/it/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}
-* [Guardrail e limitazioni](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}
+* [Guardrail e limitazioni](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}
