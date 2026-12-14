@@ -1,6 +1,6 @@
 ---
-title: Connettore esterno Genio database
-description: Scopri come impostare il connettore esterno Genio banche dati in CX Enterprise Coworker con un’entità servizio o un accesso per persona per eseguire query sui dati dei blocchi dati.
+title: Connettore esterno Genie One per Databricks
+description: Scopri come configurare il connettore esterno Genie One di Databricks in CX Enterprise Coworker con l’accesso OAuth per persona e gli ambiti richiesti per l’accesso ai dati.
 role: Admin, User
 level: Beginner
 badgeBeta: label="Beta" type="Informative" tooltip="Questo connettore è in versione beta."
@@ -8,35 +8,30 @@ product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: CX Enterprise Coworker
 hide: true
-source-git-commit: 4f03df081c098fb1dc1044cb022663ce4d9b3d86
+source-git-commit: 9c24cd8766626644c0f4bdd55935bef29f838878
 workflow-type: tm+mt
-source-wordcount: '1551'
+source-wordcount: '1105'
 ht-degree: 1%
 ---
 
-# Connettore esterno Genie Databricks {#databricks-genie}
+# Connettore esterno Genie One Databricks {#databricks-genie}
 
-Utilizza il connettore esterno [!DNL Databricks Genie] per porre domande sui dati di [!DNL Databricks] in linguaggio semplice in Adobe CX Enterprise Coworker. [!DNL Genie] scrive il codice SQL e restituisce le risposte in chat. Il connettore collega Collaboratore al server MCP (Model Context Protocol) [!DNL Genie One] nell&#39;area di lavoro [!DNL Databricks].
+Utilizza il connettore esterno [!DNL Databricks Genie One] per porre domande sui dati di [!DNL Databricks] in linguaggio semplice in Adobe CX Enterprise Coworker. [!DNL Genie One] scrive il codice SQL e restituisce le risposte in chat. Il connettore collega Collaboratore al server MCP (Model Context Protocol) [!DNL Genie One] nell&#39;area di lavoro [!DNL Databricks].
 
 >[!AVAILABILITY]
 >
->Il connettore esterno [!DNL Databricks Genie] è in versione beta. La documentazione e le funzionalità sono soggette a modifiche.
+>Il connettore esterno [!DNL Databricks Genie One] è in versione beta. La documentazione e le funzionalità sono soggette a modifiche.
 
 ## Configurazione del connettore {#connector-configuration}
 
 Il processo di configurazione del connettore è costituito da due parti separate:
 
-* **Configurazione dell&#39;organizzazione:** Un amministratore connette Coworker a un&#39;area di lavoro [!DNL Databricks], sceglie il modo in cui gli utenti accedono e seleziona gli strumenti che i membri possono utilizzare.
-* **Accesso membri:** I membri utilizzano la connessione con un&#39;identità dell&#39;organizzazione condivisa o con una propria identità [!DNL Databricks], a seconda dell&#39;opzione di accesso.
+* **Configurazione organizzazione:** Un amministratore connette Coworker a un&#39;area di lavoro [!DNL Databricks] e configura la connessione all&#39;app OAuth.
+* **Accesso membro:** ogni membro effettua l&#39;accesso con la propria identità [!DNL Databricks]. L&#39;accesso segue le autorizzazioni di tale persona.
 
-L&#39;amministratore sceglie una delle seguenti opzioni di accesso:
+Ogni persona effettua l’accesso con il proprio account. Il connettore utilizza l’autorizzazione utente-macchina (U2M) di OAuth. L&#39;accesso dell&#39;entità del servizio dell&#39;organizzazione non è supportato.
 
-| Opzione | Informazioni fornite dall&#39;amministratore | Funzionamento dell’accesso |
-| --- | --- | --- |
-| **[!UICONTROL Entità servizio organizzazione]** | ID client e segreto client di un&#39;entità servizio [!DNL Databricks]. | Tutti i membri utilizzano le autorizzazioni dell&#39;entità servizio. I membri non accedono a [!DNL Databricks]. |
-| **[!UICONTROL Ogni persona firma in]** | L&#39;ID client di una connessione all&#39;app OAuth [!DNL Databricks] e un segreto client facoltativo. | Ogni membro accede con la propria identità [!DNL Databricks] e l&#39;accesso segue le proprie autorizzazioni [!DNL Databricks]. |
-
-Nessuna delle due opzioni concede a [!DNL Databricks] le autorizzazioni che l&#39;identità selezionata non ha già. [!DNL Databricks] applica [!DNL Unity Catalog] autorizzazioni su ogni richiesta.
+Collaboratore non concede ulteriori autorizzazioni [!DNL Databricks]. [!DNL Databricks] applica le autorizzazioni [!DNL Unity Catalog] a ogni richiesta utilizzando l&#39;identità della persona connessa.
 
 ## Prerequisiti {#prerequisites}
 
@@ -45,10 +40,10 @@ Questo connettore funziona con [!DNL Databricks Genie One]. Non supporta gli URL
 Prima di iniziare, assicurati di disporre dei seguenti elementi:
 
 * **Per la configurazione dell&#39;organizzazione:** un account con l&#39;autorizzazione per gestire i connettori dell&#39;organizzazione in Coworker.
-* **Per l&#39;area di lavoro [!DNL Databricks]:** URL HTTPS di un&#39;area di lavoro in cui è disponibile [!DNL Genie One].
-* **Per l&#39;opzione dell&#39;entità servizio:** ID client e segreto client di un&#39;entità servizio [!DNL Databricks].
-* **Per l&#39;opzione di accesso per persona:** Una connessione all&#39;app OAuth [!DNL Databricks] e il relativo ID client. È inoltre necessario un amministratore [!DNL Databricks] che possa registrare l&#39;URL di reindirizzamento di Collaborator.
-* **Per l&#39;accesso [!DNL Databricks]:** autorizzazioni Workspace, [!DNL Genie] e dati per l&#39;identità che verrà utilizzata. Il collaboratore non concede queste autorizzazioni.
+* **Per l&#39;area di lavoro [!DNL Databricks]:** Il nome host di un&#39;area di lavoro in cui è disponibile [!DNL Genie One]. È inoltre necessario l’ID dell’area di lavoro per la connessione tramite un URL regionale personalizzato o legacy.
+* **Per l&#39;accesso per persona:** Una connessione all&#39;app OAuth [!DNL Databricks] e il relativo ID client. È inoltre necessario un amministratore [!DNL Databricks] che possa registrare l&#39;URL di reindirizzamento di Collaborator.
+* **Per gli ambiti OAuth:** L&#39;ambito `ai-gateway` per l&#39;accesso [!DNL Genie One] e `offline_access` per i token di aggiornamento.
+* **Per l&#39;accesso [!DNL Databricks]:** Workspace, [!DNL Genie] e autorizzazioni dati per ogni membro. Il collaboratore non concede queste autorizzazioni.
 
 >[!IMPORTANT]
 >
@@ -58,69 +53,50 @@ Per istruzioni, vedere la seguente documentazione di [!DNL Databricks]:
 
 * [Genie One MCP](https://docs.databricks.com/aws/en/agents/mcp-tools/genie-mcp){target="_blank"}
 * [Abilitare o disabilitare le applicazioni OAuth partner](https://docs.databricks.com/aws/en/integrations/enable-disable-oauth){target="_blank"}
-* [Autorizzare l’accesso dell’entità servizio alle banche dati con OAuth](https://docs.databricks.com/aws/en/dev-tools/auth/oauth-m2m){target="_blank"}
+* [Autorizzare l’accesso degli utenti alle banche dati con OAuth](https://docs.databricks.com/aws/en/dev-tools/auth/oauth-u2m){target="_blank"}
 
 ## Configurare il connettore per l’organizzazione {#configure-organization}
 
-Gli amministratori rendono il connettore [!DNL Databricks Genie] disponibile a tutti gli utenti dell&#39;organizzazione. Le modifiche apportate alla pagina dell’organizzazione vengono applicate a tutti gli utenti dell’organizzazione. Solo un amministratore organizzazione può aggiungere questa connessione. I membri non possono configurarlo dalla visualizzazione **[!UICONTROL Utente]**.
+Gli amministratori rendono il connettore [!DNL Databricks Genie One] disponibile a tutti gli utenti dell&#39;organizzazione. Le modifiche apportate alla pagina dell’organizzazione vengono applicate a tutti gli utenti dell’organizzazione. Solo un amministratore organizzazione può aggiungere questa connessione. I membri non possono configurarlo dalla visualizzazione **[!UICONTROL Utente]**.
 
-1. Apri **[!UICONTROL Personalizzazioni]**, seleziona **[!UICONTROL Organizzazione]**, quindi seleziona **[!UICONTROL Connettori esterni]**. Nella scheda **[!UICONTROL Genio database]**, seleziona **[!UICONTROL Configura]**.
+1. Apri **[!UICONTROL Personalizzazioni]**, seleziona **[!UICONTROL Organizzazione]**, quindi seleziona **[!UICONTROL Connettori esterni]**. Nella scheda **[!UICONTROL Genie One]** di Databricks selezionare **[!UICONTROL Configura]**.
 
-1. Nella finestra di dialogo **[!UICONTROL Connetti Genie database]**, immetti l&#39;URL dell&#39;area di lavoro o l&#39;URL MCP [!DNL Genie One] in **[!UICONTROL URL server]**. Il collaboratore salva l’origine in questo formato:
+1. Nella finestra di dialogo **[!UICONTROL Configura Genie One]** di Databricks, completa le **[!UICONTROL impostazioni di connessione]**:
 
-   ```text
-   https://<workspace-host>/ai-gateway/mcp-services/system.ai.genie_one_mcp
-   ```
-
-   Utilizza l’URL per la tua area di lavoro. Il collaboratore rifiuta gli URL che non utilizzano HTTPS o che utilizzano percorsi non supportati. Gli URL legacy di [!DNL Genie] spazio, ad esempio `/api/2.0/mcp/genie/<space-id>`, non sono supportati.
-
-1. In **[!UICONTROL Chi effettua l&#39;accesso?]**, selezionare un&#39;opzione di accesso, quindi completare le impostazioni.
-
-   ![Connessione della finestra di dialogo Genio database con l&#39;entità servizio organizzazione selezionata, che mostra i campi ID client entità servizio e Segreto client entità servizio e la sezione Strumenti disponibili per gli utenti.](./assets/databricks-genie/org-service-principal.png){width="500" zoomable="yes"}
-
-   * **[!UICONTROL Entità servizio organizzazione]:** Le richieste utilizzano le autorizzazioni dell&#39;entità servizio. Utilizzare questa opzione per la gestione centralizzata o l&#39;accesso automatico. I membri non accedono a [!DNL Databricks].
-
-     | Impostazione | Descrizione |
-     | --- | --- |
-     | **[!UICONTROL ID client entità servizio]** | Obbligatorio. ID client dell&#39;entità servizio [!DNL Databricks]. Per impostare l&#39;entità servizio, selezionare **[!UICONTROL Come impostare l&#39;entità servizio OAuth]** nella finestra di dialogo. |
-     | **[!UICONTROL Segreto client entità servizio]** | Obbligatorio. Segreto client dell&#39;entità servizio. Il segreto viene archiviato in modo sicuro e utilizzato per l&#39;entità del servizio dell&#39;organizzazione. |
-
-   * **[!UICONTROL Ogni persona firma in]:** Le richieste utilizzano le autorizzazioni [!DNL Databricks] di ogni persona. Utilizza questa opzione per l’accesso gestito e guidato dall’utente. Ogni membro autorizza l&#39;app con la propria identità [!DNL Databricks].
-
-     | Impostazione | Descrizione |
-     | --- | --- |
-     | **[!UICONTROL URL di reindirizzamento]** | Sola lettura. Copia questo URL e aggiungilo quando registra Collaborator come connessione all&#39;app OAuth nella console dell&#39;account [!DNL Databricks]. Per istruzioni, seleziona **[!UICONTROL Come aggiungere una connessione all&#39;app OAuth]** nella finestra di dialogo. L’URL di reindirizzamento varia da un ambiente all’altro, quindi copialo sempre dalla finestra di dialogo. |
-     | **[!UICONTROL ID client app OAuth]** | Obbligatorio. L&#39;ID client visualizzato da [!DNL Databricks] dopo la creazione della connessione all&#39;app. Il collaboratore lo utilizza per inviare ogni persona alla pagina di accesso [!DNL Databricks]. |
-     | **[!UICONTROL Segreto client app OAuth]** | Facoltativo. Inserisci il segreto solo se hai creato la connessione all’app come client riservato. Senza un segreto client, l’app utilizza una configurazione client pubblica. |
-
-   Cooker deriva gli URL e gli ambiti OAuth dall’area di lavoro. Il tipo di autenticazione e il protocollo di connessione sono fissi e di sola lettura. Segui il processo di approvazione dell’organizzazione per l’app OAuth e le richieste di accesso.
-
-   >[!IMPORTANT]
-   >
-   >Con un&#39;entità servizio organizzazione, tutti gli utenti che utilizzano questa connessione agiscono con le autorizzazioni dell&#39;entità servizio.
-
-1. In **[!UICONTROL Strumenti disponibili per gli utenti]**, scegliere gli strumenti che i membri possono utilizzare. Il connettore fornisce i seguenti strumenti, tutti disponibili per impostazione predefinita:
-
-   | Strumento | Descrizione |
+   | Impostazione | Descrizione |
    | --- | --- |
-   | `genie_ask` | Fai una domanda a [!DNL Genie]. |
-   | `genie_poll_response` | Controlla lo stato di una risposta ancora in corso. |
-   | `genie_get_query_result` | Recupera i risultati della query. |
-   | `genie_cancel_response` | Annulla una risposta. |
+   | **[!UICONTROL Nome host Workspace]** | Obbligatorio. Il nome host dell&#39;area di lavoro, ad esempio `<workspace>.cloud.databricks.com`, `<workspace>.gcp.databricks.com` o `<workspace>.azuredatabricks.net`. |
+   | **[!UICONTROL ID Workspace]** | Facoltativo per gli URL per area di lavoro. Obbligatorio per la connessione tramite un URL regionale personalizzato o legacy di [!DNL Databricks]. |
 
-   Per bloccare uno strumento per tutti gli utenti dell’organizzazione, rimuovine il tag. Gli strumenti rimossi vengono salvati come esclusioni per la tua organizzazione. Almeno uno strumento deve rimanere abilitato. Dopo aver rimosso uno strumento, viene visualizzata l&#39;opzione **[!UICONTROL Ripristina tutti gli strumenti]**. Selezionala per cancellare le esclusioni e rendere nuovamente disponibili tutti gli strumenti.
+   Il collaboratore compila automaticamente **[!UICONTROL l&#39;URL del server]** dalle impostazioni dell&#39;area di lavoro. Non immettere un URL MCP dello spazio [!DNL Genie] legacy.
 
-   ![Finestra di dialogo Genio connessioni database che visualizza i quattro tag degli strumenti disponibili in Strumenti disponibili per gli utenti, l&#39;avviso di accesso e autorizzazioni e il riepilogo di autenticazione, connessione e timeout dello strumento.](./assets/databricks-genie/org-tools.png){width="500" zoomable="yes"}
+1. In **[!UICONTROL Autenticazione]**, immetti le credenziali per l&#39;applicazione OAuth dell&#39;area di lavoro. Ogni membro autorizza l&#39;app con la propria identità [!DNL Databricks].
 
-   I membri possono visualizzare e utilizzare solo gli strumenti che lasciano attivati e non possono modificare la selezione degli strumenti. L&#39;attivazione di uno strumento non concede ai membri ulteriori autorizzazioni [!DNL Databricks]. Il timeout dello strumento è fissato a 300 secondi.
+   | Impostazione | Descrizione |
+   | --- | --- |
+   | **[!UICONTROL ID client]** | Obbligatorio. L&#39;ID client visualizzato da [!DNL Databricks] dopo la creazione della connessione all&#39;app. Il collaboratore lo utilizza per inviare ogni persona alla pagina di accesso [!DNL Databricks]. |
+   | **[!UICONTROL Segreto client]** | Facoltativo. Inserisci il segreto solo se hai creato la connessione all’app come client riservato. Senza un segreto client, l’app utilizza una configurazione client pubblica. |
 
-1. Rivedi **[!UICONTROL Accesso e autorizzazioni]**, quindi seleziona **[!UICONTROL Salva connessione]**. La scheda **[!UICONTROL Genio database]** mostra **[!UICONTROL Configurazione salvata]**.
+   Il connettore richiede l&#39;ambito `ai-gateway` per l&#39;accesso [!DNL Genie One] e `offline_access` per i token di aggiornamento. Un token con ambito `genie` restituisce HTTP 403 da [!DNL Genie One]. Non utilizzare `genie` al posto di `ai-gateway`.
 
-   Selezionare **[!UICONTROL Visualizza configurazione]** per esaminare l&#39;area di lavoro, l&#39;autenticazione, gli strumenti abilitati e il timeout dello strumento. Quindi seleziona **[!UICONTROL Test]** per verificare la connessione.
+   Per le istruzioni di registrazione, seleziona **[!UICONTROL Configurazione app Workspace OAuth]**. Segui il processo di approvazione dell’organizzazione per l’app OAuth e le richieste di accesso.
 
-   ![Dettagli del connettore dei database salvati che mostrano l&#39;origine, l&#39;autenticazione, il criterio dello strumento con quattro strumenti consentiti, il timeout dello strumento e l&#39;elenco degli strumenti.](./assets/databricks-genie/org-details.png){width="700" zoomable="yes"}
+   ![Configura la finestra di dialogo Genie One dei databrick con un URL del server generato automaticamente, campi del nome host dell&#39;area di lavoro e dell&#39;ID dell&#39;area di lavoro, credenziali client OAuth per persona, protocollo MCP e un timeout di lettura di 300 secondi.](./assets/databricks-genie/databricks-genie-one-org.png){width="594" zoomable="yes"}
 
-Un test riuscito non conferma che l&#39;identità selezionata dispone delle autorizzazioni [!DNL Databricks] necessarie.
+1. Rivedi **[!UICONTROL Dettagli connessione]**, quindi seleziona **[!UICONTROL Salva connessione]**. Il protocollo è MCP e il timeout di lettura è di 300 secondi.
+
+1. Apri la configurazione di connessione salvata per accedere e testare i relativi strumenti.
+
+Il connettore fornisce i seguenti strumenti:
+
+| Strumento | Descrizione |
+| --- | --- |
+| `genie_ask` | Fai una domanda a [!DNL Genie]. |
+| `genie_poll_response` | Controlla lo stato di una risposta ancora in corso. |
+| `genie_get_query_result` | Recupera i risultati della query. |
+| `genie_cancel_response` | Annulla una risposta. |
+
+Un test riuscito non conferma che ogni membro dispone delle autorizzazioni [!DNL Databricks] richieste.
 
 ## Utilizza il connettore come membro {#use-as-member}
 
@@ -128,17 +104,13 @@ Dopo che un amministratore ha configurato il connettore, aprirlo dalla vista **[
 
 1. Apri **[!UICONTROL Personalizzazioni]**, seleziona **[!UICONTROL Utente]**, quindi seleziona **[!UICONTROL Connettori esterni]**.
 
-1. Trova la scheda **[!UICONTROL Genio database]**. Se la tua organizzazione non ha configurato il connettore, nella scheda vengono visualizzati **[!UICONTROL Non configurato]** e **[!UICONTROL Non ancora disponibile. L&#39;amministratore deve configurarlo.]** Nessun pulsante **[!UICONTROL Configura]** per i membri, pertanto chiedere all&#39;amministratore di [configurare il connettore](#configure-organization).
+1. Trova la scheda **[!UICONTROL Genie One]** dei database. Se la tua organizzazione non ha configurato il connettore, nella scheda vengono visualizzati **[!UICONTROL Non configurato]** e **[!UICONTROL Non ancora disponibile. L&#39;amministratore deve configurarlo.]** Nessun pulsante **[!UICONTROL Configura]** per i membri, pertanto chiedere all&#39;amministratore di [configurare il connettore](#configure-organization).
 
-1. Se la tua organizzazione utilizza un&#39;entità servizio, nella scheda viene visualizzato **[!UICONTROL Disponibile tramite la tua organizzazione]**. Non è necessario effettuare l&#39;accesso. Per verificare la connessione, aprire i dettagli del connettore e selezionare **[!UICONTROL Verifica connessione]**.
-
-   Un test riuscito mostra **[!UICONTROL Connessione riuscita]** e il numero di strumenti disponibili.
-
-   ![Dettagli del connettore Genie Databricks che mostrano un messaggio di connessione riuscita con quattro strumenti disponibili, un avviso che l&#39;amministratore dell&#39;organizzazione gestisce la connessione e l&#39;URL del server, l&#39;opzione di accesso, l&#39;autenticazione, la connessione e il timeout dello strumento.](./assets/databricks-genie/member-details.png){width="700" zoomable="yes"}
-
-1. Se l&#39;organizzazione utilizza l&#39;accesso per persona, nella scheda viene visualizzato **[!UICONTROL Accesso richiesto]**. Aprire il connettore, avviare l&#39;accesso e accedere a [!DNL Databricks] con l&#39;account desiderato. Completa tutti i passaggi Single Sign-On (SSO) o Multi-Factor Authentication (MFA) richiesti.
+1. Quando nella scheda viene visualizzato **[!UICONTROL Accesso richiesto]**, aprire il connettore, avviare l&#39;accesso e accedere a [!DNL Databricks] con l&#39;account desiderato. Completa tutti i passaggi Single Sign-On (SSO) o Multi-Factor Authentication (MFA) richiesti.
 
 1. Dopo essere tornato in Collaborator, verificare che nel connettore sia visualizzato **[!UICONTROL Connesso]**. Rivedi gli strumenti abilitati dall&#39;amministratore e seleziona **[!UICONTROL Verifica connessione]** se necessario.
+
+   Un test riuscito mostra **[!UICONTROL Connessione riuscita]** e il numero di strumenti disponibili.
 
 La visualizzazione membri è di sola lettura. Mostra lo stato della connessione e gli strumenti abilitati dall’amministratore. Non inserire il segreto client OAuth dell’organizzazione né modificare la selezione dello strumento. Se la connessione non riesce, i dettagli del connettore mostrano un errore e dettagli tecnici. Copia i dettagli tecnici e condividili con l’amministratore.
 
@@ -150,8 +122,8 @@ Se la configurazione, l’accesso o l’accesso non riescono, verifica quanto se
 
 | Problema | Cosa controllare |
 | --- | --- |
-| L&#39;URL del server viene rifiutato | L&#39;URL utilizza HTTPS ed è l&#39;origine dell&#39;area di lavoro o l&#39;URL MCP esatto [!DNL Genie One]. Rimuovere i percorsi di spazio legacy [!DNL Genie] e altri percorsi non supportati. |
-| L’accesso OAuth non riesce o l’URL di reindirizzamento non corrisponde | La connessione all&#39;app OAuth [!DNL Databricks] ha l&#39;URL di reindirizzamento esatto dallo stesso ambiente di lavoro. L’ID client e, se utilizzato, il segreto client sono corretti. |
-| La connessione dell&#39;entità servizio non riesce | L&#39;ID client e il segreto client appartengono all&#39;entità servizio prevista, il segreto client è valido e l&#39;entità servizio ha accesso all&#39;area di lavoro. |
-| L&#39;accesso ha esito positivo, ma [!DNL Genie] richieste non riescono | Il membro o l&#39;entità servizio dispone delle autorizzazioni di area di lavoro, [!DNL Genie] e dati richieste. L’amministratore può esaminare i dettagli tecnici e gli strumenti abilitati. |
-| Un membro non può visualizzare o configurare il connettore | Un amministratore deve prima configurare [!DNL Databricks Genie] nella visualizzazione **[!UICONTROL Org]**. I membri non possono creare questa connessione. |
+| L’URL del server non viene risolto | Inserisci il nome host dell’area di lavoro corretto. Includi l’ID dell’area di lavoro quando utilizzi un URL regionale personalizzato o legacy. Il collaboratore genera l’URL del server da queste impostazioni. |
+| L’accesso OAuth non riesce o l’URL di reindirizzamento non corrisponde | La connessione all&#39;app OAuth [!DNL Databricks] ha l&#39;URL di reindirizzamento registrato per l&#39;ambiente di lavoro previsto. L’ID client e, se utilizzato, il segreto client sono corretti. |
+| [!DNL Genie One] restituisce HTTP 403 | Il token OAuth ha l&#39;ambito `ai-gateway`, non l&#39;ambito `genie`. Il connettore richiede anche `offline_access` per i token di aggiornamento. |
+| L&#39;accesso ha esito positivo, ma [!DNL Genie] richieste non riescono | Il membro connesso dispone delle autorizzazioni necessarie per l&#39;area di lavoro, [!DNL Genie] e i dati. L’amministratore può esaminare i dettagli tecnici e gli strumenti abilitati. |
+| Un membro non può visualizzare o configurare il connettore | Un amministratore deve prima configurare [!DNL Databricks Genie One] nella visualizzazione **[!UICONTROL Org]**. I membri non possono creare questa connessione. |
