@@ -6,16 +6,16 @@ description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. 
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
+source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 19%
+source-wordcount: '428'
+ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [Guida per i collaboratori](home.md)
-- [Preparazione globale](/help/global-readiness.md)
+- [Funzionalità di preparazione globale](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker per piattaforme AI](/help/ai-platforms.md)
 - Amministrazione {#administration}
   - [Controllo degli accessi per il collaboratore](./administration/access-control.md)
@@ -108,7 +108,7 @@ ht-degree: 19%
     - [Gestire i plug-in per l’organizzazione](./customizations/plugins/manage-plugins-for-your-org.md)
   - Connettori esterni {#external-connectors}
     - {hide-from-toc}[Amazon Ads](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[Genio database](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[Genio archivio dati uno](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google Ads](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Google Cloud Storage](./customizations/external-connectors/google-cloud-storage.md)
