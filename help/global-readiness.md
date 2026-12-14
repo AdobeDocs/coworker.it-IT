@@ -1,64 +1,64 @@
 ---
-title: Preparazione globale in CX Enterprise Coworker
-description: Scopri il supporto linguistico e la preparazione globale in Adobe CX Enterprise Coworker. Esplora le lingue supportate, il comportamento delle conversazioni e la localizzazione dei contenuti.
+title: Funzionalità di preparazione globale in CX Enterprise Coworker
+description: Scopri il supporto linguistico e le funzionalità di preparazione globale in Adobe CX Enterprise Coworker. Esplora le lingue supportate, il comportamento delle conversazioni e la localizzazione dei contenuti.
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
 source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1313'
-ht-degree: 2%
+ht-degree: 100%
 ---
 
-# Preparazione globale {#global-readiness}
+# Funzionalità di preparazione globale {#global-readiness}
 
-Utilizza Adobe CX Enterprise Coworker nella lingua supportata per interagire con la chat di lavoro e tradurre contenuti per i mercati di destinazione. La preparazione globale riguarda l’interfaccia del prodotto, le conversazioni multilingue e la localizzazione dei contenuti.
+Utilizza Adobe CX Enterprise Coworker in una delle lingue supportate per interagire con la chat di Coworker e tradurre contenuti per i mercati di destinazione. La disponibilità globale riguarda l’interfaccia del prodotto, le conversazioni in più lingue e la localizzazione dei contenuti.
 
-## Capacità di preparazione globale {#global-readiness-capabilities}
+## Funzionalità di preparazione globale {#global-readiness-capabilities}
 
 Utilizza le seguenti funzionalità per lavorare in più lingue e tradurre i contenuti per il tuo pubblico.
 
 | Funzionalità | Che cosa puoi fare |
 | --- | --- |
-| Esperienza di prodotto localizzata | Utilizza l’interfaccia di Collaboratore in una lingua supportata. |
-| Conversazioni multilingue | Interagisci con Chat con il collaboratore in una lingua supportata e cambia lingua durante una conversazione. |
-| Localizzazione dei contenuti | Traduzione di testo e testo RTF in lingue di destinazione supportate, facoltativamente utilizzando le linee guida e la terminologia del brand. |
+| Esperienza con il prodotto localizzato | Utilizza l’interfaccia di Coworker in una lingua supportata. |
+| Conversazioni multilingue | Interagisci con la chat di Coworker in una lingua supportata e cambia lingua durante una conversazione. |
+| Localizzazione dei contenuti | Traduci testi semplici e formattati nelle lingue di destinazione supportate utilizzando facoltativamente le linee guida del brand e la terminologia. |
 
 ### Esempi di interfaccia localizzata {#localized-interface-examples}
 
 Utilizza i seguenti esempi in francese per distinguere le etichette dell’interfaccia dai prompt e dal contenuto del progetto.
 
-La pagina Home include un saluto in francese ed etichette di interfaccia. In questo esempio alcuni prompt suggeriti rimangono in lingua inglese.
+La pagina Home include un saluto in francese ed etichette dell’interfaccia. In questo esempio alcuni prompt suggeriti rimangono in inglese.
 
-![La home page visualizza un messaggio di saluto in francese e le etichette dell&#39;interfaccia insieme alle richieste suggerite in inglese.](./assets/global-readiness/welcome-home-page.png){zoomable="yes"}
+![La pagina Home mostra un messaggio di saluto in francese e le etichette dell’interfaccia insieme ai prompt suggeriti in inglese.](./assets/global-readiness/welcome-home-page.png){zoomable="yes"}
 
 Nella pagina [!UICONTROL Progetti] sono visualizzati la navigazione in francese, i controlli e le etichette di stato. In questo esempio, i nomi dei progetti e dei modelli rimangono in inglese.
 
-![Nella pagina Progetti vengono visualizzati i controlli francesi e le etichette di stato insieme ai nomi dei modelli e dei progetti inglesi.](./assets/global-readiness/projects-in-french.png){zoomable="yes"}
+![Nella pagina Progetti vengono visualizzati i controlli e le etichette di stato in francese insieme ai nomi dei modelli e dei progetti in inglese.](./assets/global-readiness/projects-in-french.png){zoomable="yes"}
 
-All’interno di un progetto, alcune etichette di interfaccia vengono visualizzate in francese, mentre i nomi dei passaggi del flusso di lavoro rimangono in inglese.
+All’interno di un progetto, alcune etichette dell’interfaccia vengono visualizzate in francese, mentre i nomi dei passaggi del flusso di lavoro rimangono in inglese.
 
-![Un flusso di lavoro del progetto visualizza le etichette di stato francesi e i nomi dei passaggi del flusso di lavoro in inglese.](./assets/global-readiness/projects-workflow-in-french.png){zoomable="yes"}
+![Un flusso di lavoro del progetto mostra le etichette di stato in francese e i nomi dei passaggi del flusso di lavoro in inglese.](./assets/global-readiness/projects-workflow-in-french.png){zoomable="yes"}
 
-### Utilizza un prompt localizzato {#use-localized-prompt}
+### Utilizzare un prompt localizzato {#use-localized-prompt}
 
-Per avviare una conversazione, invia una richiesta nella lingua supportata.
+Per iniziare una conversazione, utilizza un prompt nella tua lingua supportata.
 
 1. Trova un prompt nella tua lingua.
 
-   Questo esempio in francese include un prompt per creare un pubblico di membri fedeltà di alto valore in California.
+   Questo esempio in francese include un prompt per creare un pubblico di membri fedeli di alto valore in California.
 
-   ![L&#39;elenco dei prompt include un prompt di creazione del pubblico francese insieme a prompt in inglese.](./assets/global-readiness/prompt-in-french.png){zoomable="yes"}
+   ![L’elenco dei prompt include un prompt per la creazione di un pubblico in francese insieme a prompt in inglese.](./assets/global-readiness/prompt-in-french.png){zoomable="yes"}
 
-1. Select la richiesta e rivedi la risposta.
+1. Seleziona il prompt e rivedi la risposta.
 
-   In questo esempio, Chat con i collaboratori risponde in francese e identifica i tipi di pubblico riutilizzabili.
+   In questo esempio, la chat di Coworker risponde in francese e identifica i tipi di pubblico riutilizzabili.
 
-   ![La chat collaboratrice risponde in francese al prompt di creazione del pubblico selezionato e segnala sette tipi di pubblico corrispondenti.](./assets/global-readiness/prompt-response-in-french.png){zoomable="yes"}
+   ![La chat di Coworker risponde in francese al prompt per la creazione di un pubblico selezionato e segnala sette tipi di pubblico corrispondenti.](./assets/global-readiness/prompt-response-in-french.png){zoomable="yes"}
 
 ## Lingue supportate {#supported-languages}
 
-Utilizza l’interfaccia e conversa con Chat collaboratore nelle seguenti 10 lingue.
+Utilizza l’interfaccia e conversa con la chat di Coworker nelle seguenti 10 lingue.
 
 - Inglese
 - Spagnolo
@@ -71,49 +71,49 @@ Utilizza l’interfaccia e conversa con Chat collaboratore nelle seguenti 10 lin
 - Giapponese
 - Coreano
 
-La localizzazione dei contenuti dispone di un [elenco di lingue supportate](#supported-translation-languages) separato. Quando richiedi una traduzione, il collaboratore controlla le coppie di traduzione supportate e le varianti di lingua.
+La localizzazione dei contenuti dispone di un [elenco di lingue supportate](#supported-translation-languages) separato. Quando richiedi una traduzione, Coworker controlla le coppie linguistiche supportate e le varianti locali.
 
-## Comportamento lingua di conversazione {#conversation-language-behavior}
+## Comportamento linguistico nella conversazione {#conversation-language-behavior}
 
-Chat con i collaboratori utilizza come impostazione predefinita iniziale la preferenza relativa alla lingua dell’account Adobe prima di avviare una conversazione. Mentre si interagisce, Chat con i collaboratori si adatta alla lingua supportata in cui si scrive. La lingua di conversazione ha la precedenza sulla preferenza iniziale dell&#39;account.
+La chat di Coworker utilizza come impostazione predefinita iniziale la preferenza relativa alla lingua del tuo account Adobe prima di iniziare una conversazione. Mentre interagisci, la chat di Coworker si adatta alla lingua supportata in cui scrivi. La tua lingua di conversazione ha la precedenza sulla preferenza iniziale dell’account.
 
-Per cambiare lingua durante una conversazione, scrivere il messaggio successivo in un&#39;altra lingua supportata.
+Per cambiare lingua durante una conversazione, scrivi il messaggio successivo in un’altra lingua supportata.
 
-### Avvia una conversazione francese {#start-french-conversation}
+### Iniziare una conversazione in francese {#start-french-conversation}
 
-Scrivi in francese per interagire con Chat di lavoro in francese.
+Scrivi in francese per interagire con la chat di Coworker in francese.
 
-- Invia `Bonjour!` per avviare la conversazione.
+- Scrivi `Bonjour!` per iniziare la conversazione.
 
-  ![La chat del collega risponde in francese al saluto di Bonjour.](./assets/global-readiness/french-conversation.png){zoomable="yes"}
+  ![La chat di Coworker risponde in francese al saluto Bonjour.](./assets/global-readiness/french-conversation.png){zoomable="yes"}
 
-### Cambia lingue di conversazione {#switch-conversation-languages}
+### Cambiare le lingue di conversazione {#switch-conversation-languages}
 
 Continua la stessa conversazione in un’altra lingua supportata senza modificare la lingua dell’interfaccia.
 
-1. Chiedi in francese tre vantaggi della personalizzazione per i clienti.
+1. Chiedi in francese i tre vantaggi della personalizzazione per la clientela.
 
-   ![Chat con il collaboratore risponde a una domanda in francese con tre vantaggi della personalizzazione per i clienti.](./assets/global-readiness/continue-conversation-in-french.png){zoomable="yes"}
+   ![La chat di Coworker risponde a una domanda in francese specificando i tre vantaggi della personalizzazione per la clientela.](./assets/global-readiness/continue-conversation-in-french.png){zoomable="yes"}
 
-1. Chiedi in spagnolo di trasformare questi tre punti in un breve paragrafo per un team di marketing.
+1. Chiedi in spagnolo di trasformare questi tre punti in un breve paragrafo per un team addetto al marketing.
 
-   La risposta passa allo spagnolo, mentre l’etichetta del campo di input rimane in francese.
+   La risposta viene visualizzata in spagnolo, mentre l’etichetta del campo di input rimane in francese.
 
-   ![La chat del collaboratore risponde in spagnolo a una richiesta di follow-up mentre l&#39;etichetta del campo di input rimane in francese.](./assets/global-readiness/switch-to-spanish.png){zoomable="yes"}
+   ![La chat di Coworker risponde in spagnolo a una richiesta di follow-up mentre l’etichetta del campo di input rimane in francese.](./assets/global-readiness/switch-to-spanish.png){zoomable="yes"}
 
 ### Lingue non supportate {#unsupported-languages}
 
-Utilizza una lingua dell’elenco delle lingue supportate quando interagisci con Chat con i collaboratori.
+Utilizza una lingua presente nell’elenco di quelle supportate quando interagisci con la chat di Coworker.
 
 ## Traduzione dei contenuti {#content-translation}
 
-Utilizza la localizzazione dei contenuti per tradurre il testo e il testo RTF in una o più lingue chiedendo nella lingua di tutti i giorni. Le traduzioni possono riflettere la voce, il tono e la terminologia approvata del tuo marchio. Ogni traduzione include un punteggio di qualità per aiutarti a rivederla. Le traduzioni non sono definitive finché non le accetti.
+Utilizza la localizzazione dei contenuti per tradurre i testi semplici e formattati in una o più lingue, formulando le richieste con un linguaggio semplice e quotidiano. Le traduzioni possono riflettere la voce, il tono e la terminologia approvata del tuo brand. Ogni traduzione include un punteggio di qualità per aiutarti a rivederla. Le traduzioni non sono definitive finché non le accetti.
 
-È possibile richiedere più lingue di destinazione in una conversazione. Collaboratore controlla le coppie di lingue e chiede chiarimenti quando una lingua di destinazione ha diverse varianti.
+Puoi richiedere più lingue di destinazione in una conversazione. Coworker controlla le coppie linguistiche e chiede chiarimenti quando una lingua di destinazione ha diverse varianti.
 
 ### Lingue di traduzione supportate {#supported-translation-languages}
 
-L’abilità di localizzazione dei contenuti supporta le seguenti 21 lingue.
+La funzionalità di localizzazione dei contenuti supporta le seguenti 21 lingue.
 
 - Arabo
 - Portoghese brasiliano
@@ -137,67 +137,67 @@ L’abilità di localizzazione dei contenuti supporta le seguenti 21 lingue.
 - Turco
 - Ucraino
 
-Questo elenco si applica alla localizzazione dei contenuti, non all’interfaccia di prodotto o alle conversazioni chat di lavoro. Collaboratore controlla se le coppie di lingue richieste sono supportate prima della traduzione.
+Questo elenco si applica alla localizzazione dei contenuti, non all’interfaccia del prodotto o alle conversazioni nella chat di Coworker. Prima di procedere alla traduzione, Coworker controlla se le coppie linguistiche richieste sono supportate.
 
 ### Profili di localizzazione {#localization-profiles}
 
-Utilizza un [!UICONTROL profilo di localizzazione] per applicare le linee guida e la terminologia di traduzione della tua organizzazione. Un profilo contiene [!UICONTROL Linee guida per gli stili] per le singole lingue e un glossario [!UICONTROL Terminologia] condiviso.
+Utilizza un [!UICONTROL profilo di localizzazione] per applicare le linee guida e la terminologia di traduzione della tua organizzazione. Un profilo contiene [!UICONTROL linee guida relative allo stile] per le singole lingue e un glossario [!UICONTROL terminologico] condiviso.
 
-Scegli se applicare un profilo o tradurre senza uno. Un profilo è facoltativo e in Collaboratore viene chiesto quale profilo utilizzare anziché selezionarne uno.
+Scegli se applicare un profilo o tradurre senza. Il profilo è facoltativo e Coworker chiede quale profilo utilizzare, anziché selezionarne uno automaticamente.
 
-Affinché i termini vengano applicati, il glossario deve contenere le lingue di origine e di destinazione. Anche le varianti locali hanno importanza. Una voce del glossario per il francese generale non stabilisce la copertura per il francese per la Francia.
+Affinché i termini vengano applicati, il glossario deve contenere le lingue di origine e di destinazione. Anche le varianti locali hanno importanza. Una voce del glossario relativa al francese generale non implica che sia coperto anche il francese parlato in Francia.
 
 Non sono necessarie autorizzazioni aggiuntive per gestire i profili.
 
 ### Configurare un profilo {#set-up-localization-profile}
 
-Chiedere a Collaboratore di creare un [!UICONTROL profilo di localizzazione] o di aggiungere linee guida a un profilo esistente.
+Chiedi a Coworker di creare un [!UICONTROL profilo di localizzazione] o di aggiungere linee guida a un profilo esistente.
 
-1. Allegare una guida allo stile di PDF e specificarne la lingua.
+1. Allega una guida di stile in PDF e specificane la lingua.
 
-   Fornisci una guida di stile per lingua. Puoi anche fare riferimento a una guida di stile che hai caricato in precedenza.
+   Fornisci una guida di stile per ogni lingua. Puoi anche fare riferimento a una guida di stile che hai caricato in precedenza.
 
-1. Specifica un profilo esistente o controlla il nome suggerito per un nuovo profilo.
+1. Specifica un profilo esistente o rivedi il nome suggerito per un nuovo profilo.
 
-1. Conferma il nome del profilo e imposta quando richiesto da Collaboratore.
+1. Conferma il nome del profilo e configuralo quando richiesto da Coworker.
 
-   Collaboratore elabora la guida allo stile e attiva le **[!UICONTROL Linee guida per lo stile]** risultanti. Puoi continuare a lavorare e richiedere lo stato di importazione.
+   Coworker elabora la guida di stile e attiva le **[!UICONTROL linee guida relative allo stile]** che ne derivano. Puoi continuare a lavorare e richiedere lo stato dell’importazione.
 
-1. Allegare un glossario quando richiesto oppure saltarlo e aggiungerne uno in un secondo momento.
+1. Allega un glossario quando richiesto oppure salta questo passaggio e aggiungine uno in un secondo momento.
 
-È inoltre possibile avviare un profilo con un solo glossario. Il caricamento di un’altra guida di stile per una lingua sostituisce le linee guida di tale lingua dopo la conferma.
+Puoi anche avviare un profilo con un solo glossario. Il caricamento di un’altra guida di stile per una lingua sostituisce le linee guida di tale lingua dopo la conferma.
 
 ### Importare un glossario {#import-glossary}
 
-Prepara un glossario completo con ogni lingua di origine, lingua di destinazione e variante locale necessaria. Utilizzare un&#39;esportazione TBX o [!DNL MultiTerm] salvata con l&#39;estensione `.xml`, fino a 100 MB. Rinominare un file `.tbx` in `.xml` prima di allegarlo.
+Prepara un glossario completo con ogni lingua di origine, di destinazione e variante locale necessaria. Utilizza un’esportazione TBX o [!DNL MultiTerm] salvata con l’estensione `.xml`, di dimensioni non superiori a 100 MB. Rinomina un file `.tbx` in `.xml` prima di allegarlo.
 
 >[!IMPORTANT]
 >
->Ogni importazione sostituisce l’intero glossario del profilo anziché aggiungere termini. Unire glossari separati in un unico file completo prima di eseguire l&#39;importazione.
+>Ogni importazione sostituisce l’intero glossario del profilo anziché aggiungere termini. Unisci glossari separati in un unico file completo prima di eseguire l’importazione.
 
-1. Allegare il glossario alla conversazione e specificare il **[!UICONTROL profilo di localizzazione]** da aggiornare.
+1. Allega il glossario alla tua conversazione e specifica il **[!UICONTROL profilo di localizzazione]** da aggiornare.
 
-1. Esaminare il glossario corrente e le relative lingue quando viene identificato l&#39;elemento che verrà sostituito dall&#39;importazione.
+1. Rivedi il glossario corrente e le relative lingue quando Coworker identifica ciò che l’importazione andrà a sostituire.
 
-1. Rivedi il **[!UICONTROL Rivedi il modulo di importazione della terminologia]** e correggi eventuali campi in base alle esigenze.
+1. Controlla il modulo **[!UICONTROL Rivedi l’importazione della terminologia]** e correggi eventuali campi in base alle esigenze.
 
-1. Select **[!UICONTROL Approva e importa]** per avviare l&#39;importazione.
+1. Seleziona **[!UICONTROL Approva e importa]** per avviare l’importazione.
 
-   Il glossario corrente rimane in uso fino a quando la sostituzione non è pronta. Puoi continuare a lavorare e richiedere lo stato di importazione.
+   Il tuo glossario corrente rimane in uso finché la sostituzione non è pronta. Puoi continuare a lavorare e richiedere lo stato dell’importazione.
 
-1. Verifica la conferma da parte di Collaboratore delle lingue importate, dei conteggi dei concetti e dei termini e del glossario sostituito.
+1. Rivedi la conferma di Coworker in merito alle lingue importate, al numero di concetti e termini e al glossario sostituito.
 
-### Linee guida per l’aggiornamento dello stile {#update-style-guidelines}
+### Aggiornare le linee guida relative allo stile {#update-style-guidelines}
 
-Chiedi a Collaboratore di mostrare o aggiornare le [!UICONTROL Linee guida per gli stili] di un profilo per una lingua specifica.
+Chiedi a Coworker di mostrare o aggiornare le [!UICONTROL linee guida relative allo stile] di un profilo per una lingua specifica.
 
 - Aggiungi una regola descrivendola e specificando il profilo e la lingua.
-- Regola il tono descrivendo la modifica, quindi conferma la regola proposta.
-- Per cancellare una categoria, assegna un nome e conferma la modifica.
+- Adatta il tono descrivendo la modifica, quindi conferma la regola proposta.
+- Per cancellare una categoria, assegnale un nome e conferma la modifica.
 
-### Traduci contenuto {#translate-content}
+### Tradurre i contenuti {#translate-content}
 
-Fornisci il contenuto sorgente e le lingue di destinazione, quindi scegli come tradurre e rivedere il risultato.
+Fornisci il testo di origine e le lingue di destinazione, quindi scegli come tradurre e rivedere il risultato.
 
 1. Condividi il contenuto che desideri tradurre e specifica le lingue di destinazione.
 
@@ -205,25 +205,25 @@ Fornisci il contenuto sorgente e le lingue di destinazione, quindi scegli come t
 
 1. Rivedi la lingua di origine e le varianti di destinazione e rispondi a eventuali domande.
 
-   Collaboratore controlla se le coppie di lingue sono supportate prima della traduzione.
+   Prima di procedere alla traduzione, Coworker controlla se le coppie linguistiche sono supportate.
 
-1. Indica al collaboratore se applicare un **[!UICONTROL profilo di localizzazione]** o tradurre senza.
+1. Specifica a Coworker se applicare un **[!UICONTROL profilo di localizzazione]** o tradurre senza.
 
 1. Scegli un profilo che copra le tue lingue se hai richiesto linee guida e terminologia personalizzate.
 
 1. Rivedi ogni traduzione e il relativo **[!UICONTROL punteggio di qualità della traduzione]**.
 
-   Il risultato identifica la lingua di destinazione, la lingua di origine e il profilo utilizzati. Il punteggio include il feedback di categoria, se applicabile. Se il punteggio è ancora in sospeso, chiedi al collega di fornirlo in un secondo momento.
+   Il risultato identifica la lingua di destinazione, la lingua di origine e il profilo utilizzati. Il punteggio include il feedback di categoria, se applicabile. Se il punteggio è ancora in sospeso, chiedi a Coworker fornirlo in un secondo momento.
 
-1. Select **[!UICONTROL Accetta]** per utilizzare la traduzione oppure **[!UICONTROL Traduci di nuovo]** per richiedere un&#39;altra versione.
+1. Seleziona **[!UICONTROL Accetta]** per utilizzare la traduzione o **[!UICONTROL Traduci di nuovo]** per richiedere un’altra versione.
 
-## Disponibilità lingua {#language-availability}
+## Disponibilità delle lingue {#language-availability}
 
-Per informazioni sull&#39;accesso a Coworker, vedere [Abilitare Chat di Coworker](/help/home.md#enable-coworker-chat). L’accesso a Collaborator non stabilisce quali funzionalità di localizzazione sono abilitate per la tua organizzazione.
+Per informazioni sull’accesso a Coworker, consulta [Abilitare la chat di Coworker](/help/home.md#enable-coworker-chat). L’accesso a Coworker non stabilisce quali funzionalità di localizzazione sono abilitate per la tua organizzazione.
 
 ## Limitazioni note {#known-limitations}
 
 Tieni presenti le seguenti limitazioni durante la traduzione dei contenuti:
 
 - La traduzione di immagini e video non è supportata.
-- I punteggi di qualità della traduzione sono disponibili solo per le traduzioni generate dalla localizzazione dei contenuti, non per le traduzioni create altrove.
+- I punteggi di qualità della traduzione sono disponibili solo per le traduzioni generate tramite la localizzazione dei contenuti, non per quelle create in altri modi.
