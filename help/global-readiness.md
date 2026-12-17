@@ -4,10 +4,10 @@ description: Scopri il supporto linguistico e le funzionalità di preparazione g
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: ht
-source-wordcount: '1313'
-ht-degree: 100%
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
+workflow-type: tm+mt
+source-wordcount: '1325'
+ht-degree: 95%
 ---
 
 # Funzionalità di preparazione globale {#global-readiness}
@@ -71,7 +71,7 @@ Utilizza l’interfaccia e conversa con la chat di Coworker nelle seguenti 10 li
 - Giapponese
 - Coreano
 
-La localizzazione dei contenuti dispone di un [elenco di lingue supportate](#supported-translation-languages) separato. Quando richiedi una traduzione, Coworker controlla le coppie linguistiche supportate e le varianti locali.
+La localizzazione dei contenuti dispone di un [elenco di lingue supportate](#supported-translation-languages) separato. Quando si richiede una traduzione, il collaboratore controlla le coppie di lingue di origine e di destinazione supportate e le varianti di lingua.
 
 ## Comportamento linguistico nella conversazione {#conversation-language-behavior}
 
@@ -109,7 +109,7 @@ Utilizza una lingua presente nell’elenco di quelle supportate quando interagis
 
 Utilizza la localizzazione dei contenuti per tradurre i testi semplici e formattati in una o più lingue, formulando le richieste con un linguaggio semplice e quotidiano. Le traduzioni possono riflettere la voce, il tono e la terminologia approvata del tuo brand. Ogni traduzione include un punteggio di qualità per aiutarti a rivederla. Le traduzioni non sono definitive finché non le accetti.
 
-Puoi richiedere più lingue di destinazione in una conversazione. Coworker controlla le coppie linguistiche e chiede chiarimenti quando una lingua di destinazione ha diverse varianti.
+Puoi richiedere più lingue di destinazione in una conversazione. Collaboratore controlla le coppie di lingue di origine e di destinazione e chiede chiarimenti quando una lingua di destinazione ha diverse varianti.
 
 ### Lingue di traduzione supportate {#supported-translation-languages}
 
@@ -137,7 +137,7 @@ La funzionalità di localizzazione dei contenuti supporta le seguenti 21 lingue.
 - Turco
 - Ucraino
 
-Questo elenco si applica alla localizzazione dei contenuti, non all’interfaccia del prodotto o alle conversazioni nella chat di Coworker. Prima di procedere alla traduzione, Coworker controlla se le coppie linguistiche richieste sono supportate.
+Questo elenco si applica alla localizzazione dei contenuti, non all’interfaccia del prodotto o alle conversazioni nella chat di Coworker. Collaboratore controlla se le coppie di lingue di origine e di destinazione richieste sono supportate prima della traduzione.
 
 ### Profili di localizzazione {#localization-profiles}
 
@@ -205,7 +205,7 @@ Fornisci il testo di origine e le lingue di destinazione, quindi scegli come tra
 
 1. Rivedi la lingua di origine e le varianti di destinazione e rispondi a eventuali domande.
 
-   Prima di procedere alla traduzione, Coworker controlla se le coppie linguistiche sono supportate.
+   Collaboratore controlla se le coppie della lingua di origine e di destinazione sono supportate prima della traduzione.
 
 1. Specifica a Coworker se applicare un **[!UICONTROL profilo di localizzazione]** o tradurre senza.
 
