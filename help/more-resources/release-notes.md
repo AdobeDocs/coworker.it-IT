@@ -4,10 +4,10 @@ description: Scopri le versioni e gli aggiornamenti delle funzioni di Adobe CX E
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 79%
+source-wordcount: '226'
+ht-degree: 75%
 ---
 # Note sulla versione {#release-notes}
 
@@ -29,7 +29,7 @@ Utilizza Coworker nella tua lingua supportata e traduci i contenuti per i mercat
 
 | Funzione | Descrizione |
 | --- | --- |
-| Funzionalità di preparazione globale | Utilizza un’esperienza con il prodotto localizzato, conversa con la chat di Coworker nelle lingue supportate e traduci testi semplici e formattati. Le lingue disponibili per l’interfaccia e le conversazioni includono inglese, spagnolo, francese, tedesco, italiano, portoghese brasiliano, cinese semplificato, cinese tradizionale, giapponese e coreano. La funzionalità di localizzazione dei contenuti supporta 21 lingue, elencate in [lingue di traduzione supportate](/help/global-readiness.md#supported-translation-languages). Prima di procedere alla traduzione, Coworker controlla le coppie linguistiche supportate. Per informazioni dettagliate sull’accesso, rivedi la [disponibilità delle lingue](/help/global-readiness.md#language-availability). Scopri di più sulle [funzionalità di preparazione globale](/help/global-readiness.md). |
+| Funzionalità di preparazione globale | Utilizza un’esperienza con il prodotto localizzato, conversa con la chat di Coworker nelle lingue supportate e traduci testi semplici e formattati. Le lingue disponibili per l’interfaccia e le conversazioni includono inglese, spagnolo, francese, tedesco, italiano, portoghese brasiliano, cinese semplificato, cinese tradizionale, giapponese e coreano. La funzionalità di localizzazione dei contenuti supporta 21 lingue, elencate in [lingue di traduzione supportate](/help/global-readiness.md#supported-translation-languages). Il collaboratore controlla le coppie di lingue di origine e di destinazione supportate prima della traduzione. Per informazioni dettagliate sull’accesso, rivedi la [disponibilità delle lingue](/help/global-readiness.md#language-availability). Scopri di più sulle [funzionalità di preparazione globale](/help/global-readiness.md). |
 
 ## CX Enterprise - Note sulla versione centralizzate {#cx-enterprise-release-notes}
 
