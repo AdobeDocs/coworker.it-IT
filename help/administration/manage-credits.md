@@ -1,7 +1,7 @@
 ---
 title: Gestire i crediti in Collaboratore
 description: Scopri come visualizzare l’utilizzo del credito, impostare limiti di credito mensili per gli utenti e comprendere gli avvisi in Adobe CX Enterprise Coworker. Monitora il consumo e controlla la spesa per la tua organizzazione.
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
-source-wordcount: '1462'
+source-wordcount: '1436'
 ht-degree: 0%
 ---
 <!--
@@ -35,8 +35,6 @@ Utilizza Gestione crediti in Adobe CX Enterprise Coworker per vedere quanti cred
 >
 >La gestione del credito si sta sviluppando gradualmente. Se non trovi **[!UICONTROL Crediti]** nelle **[!UICONTROL Impostazioni amministratore]**, la tua organizzazione non ne dispone ancora.
 
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
-
 ## Prima di iniziare {#before-you-begin}
 
 Per visualizzare l’utilizzo del credito o impostare i limiti di credito, è necessario essere un amministratore del Collaboratore. Non è necessaria una licenza Adobe Experience Platform per utilizzare la gestione del credito.
@@ -48,7 +46,7 @@ Gli utenti che non sono amministratori non visualizzano **[!UICONTROL Impostazio
 
 ## Funzionamento della gestione del credito {#how-credits-work}
 
-Ogni organizzazione dispone di un numero totale di crediti di licenza per il periodo di contratto. I crediti vengono utilizzati dai collaboratori. Gestione crediti offre agli amministratori i seguenti controlli:
+Ogni organizzazione dispone di un numero totale di crediti di licenza per il proprio periodo di licenza annuale. I crediti vengono utilizzati dai collaboratori. Gestione crediti offre agli amministratori i seguenti controlli:
 
 * **Visibilità:** Visualizza i crediti concessi in licenza, utilizzati e disponibili per l&#39;organizzazione, l&#39;utilizzo nel tempo e l&#39;utilizzo per ogni utente.
 * **Limiti:** Imposta un limite di credito mensile per ogni utente.
@@ -63,35 +61,35 @@ I limiti sono disattivati per impostazione predefinita. Fino a quando non impost
 1. Apri il menu del profilo e fai clic su **[!UICONTROL Impostazioni amministratore]**.
 1. Fare clic su **[!UICONTROL Crediti]**.
 
-   La pagina **[!UICONTROL Crediti]** si apre con due schede: **[!UICONTROL Panoramica]** e **[!UICONTROL Utilizzo credito]**.
-
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   La pagina **[!UICONTROL Crediti]** si apre con due schede: **[!UICONTROL Panoramica]** e **[!UICONTROL Allocazioni]**.
 
 ## Visualizza utilizzo credito {#view-credit-usage}
 
-Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzazione e per ogni utente. I dati di utilizzo si aggiornano entro quattro ore, pertanto è possibile che l’attività recente non venga ancora visualizzata.
+Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzazione e per ogni utente. I dati di utilizzo vengono aggiornati entro due ore, pertanto l’attività recente potrebbe non essere ancora visualizzata.
 
 1. [Apri Gestione crediti](#open-credit-management).
 
-   ![Pagina Crediti che mostra l&#39;utilizzo del contratto, l&#39;utilizzo per il periodo selezionato e i grafici di utilizzo.](./assets/credits-overview.png)
+   ![Pagina Crediti che mostra i crediti utilizzati per il periodo selezionato, l&#39;utilizzo per il periodo selezionato e i grafici di utilizzo.](./assets/credits-overview.png)
 
-1. Fare clic su **[!UICONTROL Panoramica]**.
+1. Nella pagina [!UICONTROL Crediti] fare clic su **[!UICONTROL Panoramica]**.
 1. Select un tipo di periodo dal primo menu a discesa, ad esempio **[!UICONTROL Mese]**.
 1. Select un punto utilizzando le frecce o il secondo menu a discesa.
 
    Tutte le date sono in UTC. La pagina mostra la data di esecuzione dei dati.
 
-1. Rivedi **[!UICONTROL Utilizzo contratto]**, che mostra l&#39;utilizzo per l&#39;intero periodo del contratto.
+1. Rivedi **[!UICONTROL Crediti utilizzati]** e l&#39;intervallo di date visualizzato accanto o sotto di esso, che mostra l&#39;utilizzo per il periodo selezionato. Ad esempio, **[!UICONTROL Crediti utilizzati · 1 dicembre - 18]** dicembre.
 
-   * Una barra di avanzamento mostra i crediti utilizzati sul totale dei crediti contrattuali, ad esempio 3.297 su 40.000 crediti utilizzati (8%) e i crediti rimanenti.
+   * Una barra di avanzamento mostra i crediti utilizzati sul totale dei crediti di licenza annuali e i crediti rimanenti.
    * Un indicatore di stato indica se sei entro il limite, ad esempio **[!UICONTROL Entro il limite]**.
    * L&#39;origine dati (**[!UICONTROL Utilizzo licenze]**) e la data e l&#39;ora dell&#39;ultimo aggiornamento vengono visualizzate sotto la barra di avanzamento.
 
 1. Rivedi le schede di riepilogo per il periodo selezionato.
 
-   * **[!UICONTROL I crediti del contratto]** mostrano i crediti inclusi nel contratto, con le date di inizio e di fine del periodo del contratto.
-   * **[!UICONTROL Usato]** mostra i crediti utilizzati nel periodo selezionato, con un confronto con il periodo precedente.
-   * **[!UICONTROL Rimanenti]** mostra i crediti che rimangono nel contratto, con l&#39;utilizzo medio giornaliero per il periodo selezionato.
+   * Nella visualizzazione **[!UICONTROL Mese]**, la seconda scheda è **[!UICONTROL Divisione mensile pari]**. Mostra l&#39;importo mensile pari suggerito derivato dai crediti di licenza annuali. Questo importo è un suggerimento, non un limite.
+   * **[!UICONTROL Usato]** mostra i crediti utilizzati nel periodo selezionato, con un confronto con il periodo precedente. Nella visualizzazione **[!UICONTROL Anno]**, questa scheda mostra anche l&#39;utilizzo medio giornaliero.
+   * Nella visualizzazione **[!UICONTROL Mese]**, **[!UICONTROL Mese rimanente]** mostra i crediti rimanenti nel mese selezionato.
+
+   I crediti sono concessi in licenza annualmente. Nelle visualizzazioni **[!UICONTROL Mese]** e **[!UICONTROL Trimestre]**, un banner spiega che l&#39;importo mensile è una suddivisione pari ed è solo un suggerimento, non un limite. Utilizza il banner per interpretare l&#39;importo rimanente per il periodo selezionato. Non rappresenta un limite di credito.
 
    I crediti consumati vengono reimpostati nel giorno dell’anniversario della data di inizio della licenza. I crediti inutilizzati non vengono riportati.
 
@@ -99,11 +97,11 @@ Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzaz
 
    * **[!UICONTROL Utilizzo cumulativo]** mostra il totale parziale dei crediti utilizzati nel periodo selezionato.
    * **[!UICONTROL Utilizzo giornaliero]** mostra i crediti utilizzati ogni giorno nel periodo selezionato. Una linea tratteggiata mostra la media giornaliera.
-   * **[!UICONTROL I totali mensili]** mostrano i crediti utilizzati in ogni mese del periodo di contratto. Select un mese per visualizzarlo. Il primo mese può coprire solo una parte del mese se il periodo di contratto inizia in parte attraverso di esso.
+   * **[!UICONTROL I totali mensili]** mostrano i crediti utilizzati in ogni mese del periodo di licenza annuale. Select un mese per visualizzarlo. Il primo mese può coprire solo una parte del mese se il periodo di licenza inizia in parte.
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. Fare clic su **[!UICONTROL Utilizzo credito]**.
+1. Fai clic su **[!UICONTROL Allocazioni]**.
 1. Rivedi la tabella degli utenti.
 
    La pagina mostra la data di ripristino dell’utilizzo e la data e l’ora dell’ultimo aggiornamento dei limiti. La tabella contiene le colonne riportate di seguito.
@@ -130,12 +128,12 @@ Per passare alle impostazioni del limite, fare clic su **[!UICONTROL Gestisci li
 
 ## Imposta limiti di credito mensili {#set-credit-limits}
 
-Imposta un limite di credito mensile per controllare quanti crediti può spendere ogni utente. Puoi impostare i limiti per un utente, una selezione di utenti o tutti gli utenti. Limiti ripristinati all’inizio di ogni mese di calendario (UTC), indipendentemente dal periodo contrattuale. La scheda **[!UICONTROL Utilizzo credito]** mostra la data della reimpostazione successiva.
+Imposta un limite di credito mensile per controllare quanti crediti può spendere ogni utente. Puoi impostare i limiti per un utente, una selezione di utenti o tutti gli utenti. Limiti ripristinati all’inizio di ogni mese di calendario (UTC), indipendentemente dal periodo di licenza annuale. La scheda **[!UICONTROL Allocazioni]** mostra la data della reimpostazione successiva.
 
 1. [Apri Gestione crediti](#open-credit-management).
-1. Fare clic su **[!UICONTROL Utilizzo credito]**.
+1. Fai clic su **[!UICONTROL Allocazioni]**.
 
-   ![Scheda Utilizzo credito che mostra la tabella degli utenti con i relativi limiti mensili e il pulsante Imposta limite per tutti gli utenti.](./assets/credit-usage.png)
+   ![Scheda Allocazioni che mostra la tabella degli utenti con i relativi limiti mensili e il pulsante Imposta limite per tutti gli utenti.](./assets/credits-allocation.png)
 
    Nella tabella sono elencati gli utenti e gli account tecnici (di servizio) che hanno accesso a Collaboratore. Gli utenti che non possono accedere a Collaboratore non sono idonei e non ricevono crediti.
 
@@ -151,24 +149,13 @@ Imposta un limite di credito mensile per controllare quanti crediti può spender
 
 1. Scegliete una delle seguenti opzioni.
 
-   * **[!UICONTROL Limite consigliato]:** Collaboratore calcola un limite mensile per ogni utente. Per ulteriori dettagli, vedere [Calcolo del limite suggerito](#suggested-limit).
    * **[!UICONTROL Limite personalizzato]:** Immetti il numero di crediti che gli utenti selezionati possono spendere ogni mese. Ad esempio, immettere 100 per limitare il numero di utenti selezionati a 100 crediti al mese ciascuno. Inserisci 0 per consentire a un utente di aprire Collaboratore, ma impedirgli di inviare le richieste.
    * **[!UICONTROL Nessun limite]:** Escludi dal limite gli utenti selezionati. Il loro utilizzo è ancora monitorato. Utilizza questa opzione per gli utenti che devono esplorare le funzionalità di Coworker, ad esempio dirigenti o amministratori.
-
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Rivedi il riepilogo della selezione.
 1. Fare clic su **[!UICONTROL Applica]**.
 
-   L’elenco degli utenti ora mostra il limite mensile per ogni utente selezionato. I nuovi utenti ricevono il limite predefinito dal primo utilizzo, se lo imposti.
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### Come viene calcolato il limite suggerito {#suggested-limit}
-
-Il limite suggerito divide i crediti disponibili ogni mese per il numero di utenti idonei e arrotonda il risultato ai 100 crediti più vicini. I crediti disponibili ogni mese sono i crediti rimanenti per il periodo di contratto corrente divisi per i mesi rimasti nel contratto. Gli utenti idonei sono quelli che hanno accesso a Collaborator e non sono esenti. Il collaboratore ricalcola il suggerimento al rinnovo del contratto.
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+   L’elenco degli utenti ora mostra il limite mensile per ogni utente selezionato.
 
 ## Comprendere gli avvisi e i limiti {#alerts-and-enforcement}
 
@@ -186,8 +173,6 @@ Considera quanto segue:
 * Il riepilogo settimanale viene inviato lunedì alle 09:00 UTC. Mostra il numero di utenti all’80% o più del loro limite e il numero al 100%, senza nomi singoli. Non puoi cambiare il giorno o l&#39;ora.
 * Le notifiche vanno ai canali selezionati da ogni persona nelle preferenze per le notifiche. Utenti e amministratori non ricevono un’e-mail dedicata.
 * Gli avvisi a livello di organizzazione, ad esempio quando l’intera organizzazione raggiunge l’80% dei crediti concessi in licenza, non sono ancora disponibili.
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 Quando un utente viene bloccato, può aprire una finestra di dialogo in cui sono elencati gli amministratori dell’organizzazione con i relativi nomi e indirizzi e-mail. Per consentire all&#39;utente di continuare, [aumentare o rimuovere il limite mensile](#set-credit-limits).
 
