@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 0%
@@ -34,8 +34,6 @@ Utilizza Gestione crediti in Adobe CX Enterprise Coworker per vedere quanti cred
 >[!NOTE]
 >
 >La gestione del credito si sta sviluppando gradualmente. Se non trovi **[!UICONTROL Crediti]** nelle **[!UICONTROL Impostazioni amministratore]**, la tua organizzazione non ne dispone ancora.
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## Prima di iniziare {#before-you-begin}
 
@@ -65,8 +63,6 @@ I limiti sono disattivati per impostazione predefinita. Fino a quando non impost
 
    La pagina **[!UICONTROL Crediti]** si apre con due schede: **[!UICONTROL Panoramica]** e **[!UICONTROL Allocazioni]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## Visualizza utilizzo credito {#view-credit-usage}
 
 Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzazione e per ogni utente. I dati di utilizzo vengono aggiornati entro due ore, pertanto l’attività recente potrebbe non essere ancora visualizzata.
@@ -93,7 +89,7 @@ Utilizzare la visualizzazione Uso per monitorare il consumo per l&#39;organizzaz
    * **[!UICONTROL Usato]** mostra i crediti utilizzati nel periodo selezionato, con un confronto con il periodo precedente. Nella visualizzazione **[!UICONTROL Anno]**, questa scheda mostra anche l&#39;utilizzo medio giornaliero.
    * Nella visualizzazione **[!UICONTROL Mese]**, **[!UICONTROL Mese rimanente]** mostra i crediti rimanenti nel mese selezionato.
 
-   I crediti sono concessi in licenza annualmente. Nelle visualizzazioni **[!UICONTROL Mese]** e **[!UICONTROL Trimestre]**, un banner spiega che l&#39;importo mensile è una suddivisione pari ed è solo un suggerimento, non un limite. Utilizza il banner per interpretare l&#39;importo rimanente per il periodo selezionato; non rappresenta un limite di credito.
+   I crediti sono concessi in licenza annualmente. Nelle visualizzazioni **[!UICONTROL Mese]** e **[!UICONTROL Trimestre]**, un banner spiega che l&#39;importo mensile è una suddivisione pari ed è solo un suggerimento, non un limite. Utilizza il banner per interpretare l&#39;importo rimanente per il periodo selezionato. Non rappresenta un limite di credito.
 
    I crediti consumati vengono reimpostati nel giorno dell’anniversario della data di inizio della licenza. I crediti inutilizzati non vengono riportati.
 
@@ -156,14 +152,10 @@ Imposta un limite di credito mensile per controllare quanti crediti può spender
    * **[!UICONTROL Limite personalizzato]:** Immetti il numero di crediti che gli utenti selezionati possono spendere ogni mese. Ad esempio, immettere 100 per limitare il numero di utenti selezionati a 100 crediti al mese ciascuno. Inserisci 0 per consentire a un utente di aprire Collaboratore, ma impedirgli di inviare le richieste.
    * **[!UICONTROL Nessun limite]:** Escludi dal limite gli utenti selezionati. Il loro utilizzo è ancora monitorato. Utilizza questa opzione per gli utenti che devono esplorare le funzionalità di Coworker, ad esempio dirigenti o amministratori.
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. Rivedi il riepilogo della selezione.
 1. Fare clic su **[!UICONTROL Applica]**.
 
    L’elenco degli utenti ora mostra il limite mensile per ogni utente selezionato.
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## Comprendere gli avvisi e i limiti {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ Considera quanto segue:
 * Il riepilogo settimanale viene inviato lunedì alle 09:00 UTC. Mostra il numero di utenti all’80% o più del loro limite e il numero al 100%, senza nomi singoli. Non puoi cambiare il giorno o l&#39;ora.
 * Le notifiche vanno ai canali selezionati da ogni persona nelle preferenze per le notifiche. Utenti e amministratori non ricevono un’e-mail dedicata.
 * Gli avvisi a livello di organizzazione, ad esempio quando l’intera organizzazione raggiunge l’80% dei crediti concessi in licenza, non sono ancora disponibili.
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 Quando un utente viene bloccato, può aprire una finestra di dialogo in cui sono elencati gli amministratori dell’organizzazione con i relativi nomi e indirizzi e-mail. Per consentire all&#39;utente di continuare, [aumentare o rimuovere il limite mensile](#set-credit-limits).
 
