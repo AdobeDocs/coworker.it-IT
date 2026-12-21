@@ -32,7 +32,7 @@ Execute Query accetta una singola istruzione `SELECT` o `WITH ... SELECT` per ri
 | Altre istruzioni che scrivono o modificano dati | No |
 | Più istruzioni in una richiesta | No |
 
-Esegui query non supporta operazioni di scrittura o esportazioni di grandi dimensioni. Per salvare i risultati della query come set di dati di Experience Platform, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Esegui query non supporta operazioni di scrittura o esportazioni di grandi dimensioni. Per salvare i risultati della query come set di dati di Experience Platform, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/create-datasets).
 
 ## Limiti {#limits}
 
@@ -48,7 +48,7 @@ Esegui query viene eseguito su un cluster interattivo caldo di Query Service a u
 
 ### Dimensione risultato {#result-size}
 
-Mentre si perfeziona una query, [SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) può visualizzare in anteprima fino a cinque righe. Quando si esegue la query con Esegui query, al risultato si applicano i seguenti limiti.
+Mentre si perfeziona una query, [SQL Data Preparation](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) può visualizzare in anteprima fino a cinque righe. Quando si esegue la query con Esegui query, al risultato si applicano i seguenti limiti.
 
 | Impostazione | Valore |
 | --- | --- |
@@ -57,7 +57,7 @@ Mentre si perfeziona una query, [SQL Data Preparation](https://experienceleague.
 
 Se la query produce un numero di righe di risultati superiore a quello consentito dal limite, Collaboratore restituisce solo le righe fino a tale limite. Un risultato con un numero di righe pari al limite può ancora essere completato.
 
-Se hai bisogno del numero totale di record corrispondenti, chiedi a Collaboratore di eseguire una query `COUNT(*)` con gli stessi filtri. Per visualizzare i totali per categoria, aggregare i dati con `GROUP BY`. Per esaminare singoli record, restringere la query con un filtro. Per salvare i risultati della query come set di dati, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Se hai bisogno del numero totale di record corrispondenti, chiedi a Collaboratore di eseguire una query `COUNT(*)` con gli stessi filtri. Per visualizzare i totali per categoria, aggregare i dati con `GROUP BY`. Per esaminare singoli record, restringere la query con un filtro. Per salvare i risultati della query come set di dati, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/create-datasets).
 
 ### Concorrenza {#concurrency}
 
@@ -84,5 +84,5 @@ Utilizzare questa tabella se la query ha esito negativo o restituisce un numero 
 
 Per i relativi flussi di lavoro di Collaboratore, consulta le seguenti guide:
 
-- [Preparazione dei dati SQL in Collaboratore](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [Preparazione dei dati SQL in Collaboratore](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
 - [Creare un pubblico con SQL in Collaborator](../audiences/create-audience.md)

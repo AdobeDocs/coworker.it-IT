@@ -132,5 +132,5 @@ Utilizzare questa tabella per identificare e risolvere i problemi più comuni re
 
 Utilizza queste guide per preparare e controllare la query che definisce il pubblico:
 
-- [SQL Data Preparation in Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra come scrivere, visualizzare in anteprima e perfezionare il codice SQL.
+- [SQL Data Preparation in Coworker](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra come scrivere, visualizzare in anteprima e perfezionare il codice SQL.
 - [Esegui query in Coworker](../data-insights/sql-execution.md) mostra come eseguire una query di sola lettura e controllare i risultati prima di creare il pubblico.
