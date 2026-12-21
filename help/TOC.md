@@ -6,10 +6,10 @@ description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. 
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
+source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 20%
+source-wordcount: '435'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -30,6 +30,7 @@ ht-degree: 20%
     - Approfondimenti dati {#data-insights}
       - [Informazioni sull’analisi dei dati](./chat/use-cases/data-insights/analytics-overview.md)
       - [Introduzione all’analisi dei dati](./chat/use-cases/data-insights/analytics-chat.md)
+      - [Eseguire query](./chat/use-cases/data-insights/sql-execution.md)
       - Implementazione e amministrazione intelligenti {#intelligent-implementation-and-administration}
         - [Panoramica](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Pianificare l’implementazione](./chat/use-cases/data-insights/implementation-guide.md)
@@ -62,6 +63,7 @@ ht-degree: 20%
     - Tipi di pubblico {#audiences}
       - [Valutare lo stato della piattaforma e creare tipi di pubblico](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [Dall&#39;idea al pubblico pronto per l&#39;attivazione](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [Creare un pubblico con SQL](./chat/use-cases/audiences/create-audience.md)
       - [Perché il mio pubblico è salito o sceso?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
       - [Creare e convalidare tipi di pubblico di Adobe Campaign v8](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Percorsi {#journeys}
