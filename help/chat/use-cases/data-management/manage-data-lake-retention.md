@@ -1,5 +1,5 @@
 ---
-title: Gestire la conservazione del data lake
+title: Gestire la conservazione dei data lake con competenze di gestione dei dati
 description: Scopri come utilizzare CX Coworker per identificare i dati di Experience Event che meritano di essere ottimizzati, analizzare l’impatto sull’utilizzo e la conservazione dei set di dati e gestire i criteri di conservazione dei data lake.
 role: Developer
 level: Beginner, Intermediate
@@ -7,20 +7,20 @@ doc-type: Feature Video
 duration: 160
 last-substantial-update: 2026-10-09
 jira: KT-22762
-source-git-commit: 0ef1f562174f53393bab97a0d0c91c666810aa20
+source-git-commit: e8dc630f0e39e274676bc3dc8340cd7c0a1b0f34
 workflow-type: tm+mt
-source-wordcount: '1316'
+source-wordcount: '1329'
 ht-degree: 1%
 ---
-# Gestire la conservazione del data lake
+# Gestire la conservazione dei data lake con competenze di gestione dei dati {#manage-data-lake-retention}
 
-Utilizza CX Coworker per comprendere il valore dei dati Experience Event nella sandbox e identificare i dati che possono beneficiare dell’ottimizzazione. Puoi iniziare con un’ampia richiesta, ad esempio chiedere a Collaboratore di ottimizzare i dati sandbox o di pulire i set di dati. Co-worker utilizza Data Management Agent per creare set di dati che meritano di essere esaminati, analizzare il modo in cui viene utilizzato un set di dati, modellare l’impatto di un periodo di conservazione e, quando appropriato, aiutare a gestire i criteri di conservazione del data lake.
+Utilizza CX Coworker per comprendere il valore dei dati Experience Event nella sandbox e identificare i dati che possono beneficiare dell’ottimizzazione. Puoi iniziare con un’ampia richiesta, ad esempio chiedere a Collaboratore di ottimizzare i dati sandbox o di pulire i set di dati. Il collaboratore utilizza le competenze degli agenti di gestione dati per acquisire set di dati che è opportuno esaminare, analizzare il modo in cui viene utilizzato attivamente un set di dati, modellare l’impatto di un periodo di conservazione e, quando appropriato, aiutare a gestire i criteri di conservazione del data lake.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504102?captions=ita&learn=on)
 
 ## Prima di iniziare {#before-you-begin}
 
-Assicurati di lavorare nella sandbox che contiene i set di dati da rivedere. È inoltre necessario accedere a Data Management Agent e alle autorizzazioni Adobe Experience Platform richieste. Consulta [Prerequisiti per Data Management Agent](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
+Assicurati di lavorare nella sandbox che contiene i set di dati da rivedere. È inoltre necessario accedere alle competenze dell’agente di gestione dati e alle autorizzazioni Adobe Experience Platform richieste. Consulta [Prerequisiti per le competenze dell&#39;agente di gestione dati](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
 
 ## Ottimizzare i dati nella sandbox {#optimize-data-in-your-sandbox}
 
@@ -99,7 +99,7 @@ Esempio di prompt:
 
 ## Best practice {#best-practices}
 
-Quando si utilizza l’agente di gestione dati, è necessario tenere presenti le seguenti procedure:
+Quando utilizzi le abilità degli agenti di gestione dati, tieni presenti le seguenti procedure:
 
 - **Inizia con un obiettivo ampio.** Se non sai quale set di dati richiede attenzione, chiedi a Collaboratore di aiutarti a comprendere il valore dei tuoi dati o a ottimizzarli nella sandbox. Prima di analizzare un singolo set di dati, utilizza l’abilità Elenca set di dati per identificare i set di dati con segnali che suggeriscono un utilizzo recente basso o assente.
 - **Rivedi l&#39;anteprima dell&#39;impatto prima di confermare.** Prima di approvare una modifica di conservazione, controlla cosa viene mantenuto e rimosso.
@@ -107,4 +107,4 @@ Quando si utilizza l’agente di gestione dati, è necessario tenere presenti le
 
 ## Passaggi successivi {#next-steps}
 
-Per ulteriori informazioni sulle competenze, l&#39;ambito, il comportamento e le limitazioni dell&#39;agente di gestione dati, vedere la [panoramica dell&#39;agente di gestione dati](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Per ulteriori informazioni sul funzionamento dei criteri di conservazione del data lake in Adobe Experience Platform, consulta la [guida alla conservazione dei set di dati di Experience Event (TTL)](https://experienceleague.adobe.com/it/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
+Per ulteriori informazioni sull&#39;ambito, sul comportamento e sulle limitazioni delle competenze degli agenti di gestione dati, consulta la [Panoramica sulle competenze degli agenti di gestione dati](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Per ulteriori informazioni sul funzionamento dei criteri di conservazione del data lake in Adobe Experience Platform, consulta la [guida alla conservazione dei set di dati di Experience Event (TTL)](https://experienceleague.adobe.com/it/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
