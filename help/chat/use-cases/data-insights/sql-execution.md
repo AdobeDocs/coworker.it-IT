@@ -32,7 +32,7 @@ Esegui query SQL Distiller accetta una singola istruzione `SELECT` o `WITH ... S
 | Altre istruzioni che scrivono o modificano dati | No |
 | Più istruzioni in una richiesta | No |
 
-L&#39;esecuzione di query SQL di Distiller non supporta operazioni di scrittura o esportazioni di grandi dimensioni. Per salvare i risultati della query come set di dati di Experience Platform, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+L&#39;esecuzione di query SQL di Distiller non supporta operazioni di scrittura o esportazioni di grandi dimensioni. Per salvare i risultati della query come set di dati di Experience Platform, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/create-datasets).
 
 ## Limiti {#limits}
 
@@ -57,7 +57,7 @@ Quando si perfeziona una query, l&#39;abilità [Preparazione dati SQL](../data-m
 
 Se la query produce un numero di righe di risultati superiore a quello consentito dal limite, Collaboratore restituisce solo le righe fino a tale limite. Un risultato con un numero di righe pari al limite può ancora essere completato.
 
-Se hai bisogno del numero totale di record corrispondenti, chiedi a Collaboratore di eseguire una query `COUNT(*)` con gli stessi filtri. Per visualizzare i totali per categoria, aggregare i dati con `GROUP BY`. Per esaminare singoli record, restringere la query con un filtro. Per salvare i risultati della query come set di dati, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Se hai bisogno del numero totale di record corrispondenti, chiedi a Collaboratore di eseguire una query `COUNT(*)` con gli stessi filtri. Per visualizzare i totali per categoria, aggregare i dati con `GROUP BY`. Per esaminare singoli record, restringere la query con un filtro. Per salvare i risultati della query come set di dati, vedere [Generare set di dati di output dai risultati della query](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/create-datasets).
 
 ### Concorrenza {#concurrency}
 
