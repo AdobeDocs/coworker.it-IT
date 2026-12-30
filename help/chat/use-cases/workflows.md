@@ -4,7 +4,7 @@ title: Flussi di lavoro per chat del collaboratore
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
+source-git-commit: ddbc7bef9c57eb74ee031677ee56de685d50881c
 workflow-type: tm+mt
 source-wordcount: '9613'
 ht-degree: 6%
@@ -368,7 +368,7 @@ Utilizza Chat con collaboratori per sfogliare, analizzare e pianificare esperime
 | --- | --- | --- | --- | --- |
 | [Trovare dati da ottimizzare o pulire](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Scopri se i dati di Experience Event possono essere ottimizzati presentando i set di dati più grandi, meno utilizzati o dimenticati come candidati per la pulizia o per i criteri di conservazione di un data lake | `List datasets` | Adobe Experience Platform | &quot;Ho la sensazione che i miei dati possano essere ottimizzati&quot; <br> &quot;Aiutami a comprendere il valore dei miei dati&quot; <br> &quot;Ottimizzare i miei dati sandbox&quot; <br> &quot;Pulire i miei set di dati sandbox&quot; |
 | [Verificare l&#39;utilizzo e gestire la conservazione per un set di dati](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Dopo aver individuato un set di dati che merita una visione più approfondita, scopri come viene utilizzato attivamente, modella l’impatto di un potenziale criterio di conservazione di un data lake e imposta, modifica o rimuovi tale criterio quando sei pronto, con la tua revisione e approvazione prima di qualsiasi modifica | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;Quanto attivamente viene utilizzato il set di dati degli eventi Web?&quot; <br> &quot;Quale sarebbe l’impatto se impostassi un periodo di conservazione di 60 giorni su questo set di dati?&quot; |
-| [Preparare e gestire i dati con SQL](./data-management/sql-data-prep.md) | Genera SQL dal linguaggio naturale, visualizza in anteprima i risultati delle query, ottimizza le query esistenti, diagnostica e correggi gli errori SQL e pianifica query ricorrenti con avvisi | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;Scrivere una query SQL per riepilogare il coinvolgimento del cliente in base al tipo di evento&quot; <br> &quot;Ottimizzare la query senza modificarne i risultati&quot; <br> &quot;Diagnosticare e correggere questo errore SQL&quot; <br> &quot;Pianificare l&#39;esecuzione giornaliera della query e inviare un avviso in caso di errore&quot; |
+| [Preparare e gestire i dati con SQL](./data-management/sql-data-prep.md) | Genera SQL dal linguaggio naturale, visualizza in anteprima i risultati delle query, ottimizza le query esistenti, diagnostica e correggi gli errori SQL e pianifica query ricorrenti con avvisi | `SQL Data Prep` | Adobe Experience Platform | &quot;Scrivere una query SQL per riepilogare il coinvolgimento del cliente in base al tipo di evento&quot; <br> &quot;Ottimizzare la query senza modificarne i risultati&quot; <br> &quot;Diagnosticare e correggere questo errore SQL&quot; <br> &quot;Pianificare l&#39;esecuzione giornaliera della query e inviare un avviso in caso di errore&quot; |
 
 ## Strumenti sandbox
 

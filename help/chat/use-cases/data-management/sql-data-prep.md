@@ -3,29 +3,30 @@ title: Preparare e gestire i dati con SQL
 description: Scopri come generare, visualizzare in anteprima, ottimizzare, risolvere i problemi e pianificare le query SQL in Collaboratore utilizzando Data Distiller.
 keywords: Collaboratore, SQL, Data Distiller, Query Service, preparazione dati SQL, pianificazione query
 solution: Experience Platform,CX Enterprise
-source-git-commit: dbf7fcb4bef28ceee19b5e30feef5ff50ecb0988
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1379'
 ht-degree: 1%
 ---
 # Preparare e gestire i dati con SQL
 
-Prepara e gestisci i dati Adobe Experience Platform con SQL utilizzando i prompt in linguaggio naturale in Adobe CX Enterprise Coworker. Utilizzare Preparazione dati SQL per generare, visualizzare in anteprima, ottimizzare, risolvere i problemi e pianificare [query di Data Distiller](https://experienceleague.adobe.com/it/docs/experience-platform/query/data-distiller/overview) in una conversazione.
+Prepara e gestisci i dati Adobe Experience Platform con SQL utilizzando i prompt in linguaggio naturale in Adobe CX Enterprise Coworker. Utilizza l&#39;abilità Preparazione dati SQL per generare, visualizzare in anteprima, ottimizzare, risolvere i problemi e pianificare [query di Data Distiller](https://experienceleague.adobe.com/it/docs/experience-platform/query/data-distiller/overview) in una conversazione.
 
 >[!AVAILABILITY]
 >
->La preparazione dei dati SQL in Collaboratore è disponibile in Disponibilità limitata.
+>La preparazione dati SQL in Collaboratore è disponibile in Disponibilità limitata.
 
 ## Prerequisiti {#prerequisites}
 
-Prima di utilizzare Preparazione dati SQL in Collaboratore, verificare di disporre dei seguenti elementi:
+Prima di utilizzare la preparazione dati SQL in Collaborator, verificare di disporre dei seguenti elementi:
 
 - Adesione a Data Distiller.
 - Accesso a Collaboratore.
+- Accedere ai set di dati, alle query o ai modelli che si desidera utilizzare.
 
 ## Introduzione {#get-started}
 
-Per iniziare, aprire Collaboratore e immettere una richiesta in linguaggio naturale che descriva l&#39;attività o il risultato SQL che si desidera ottenere.
+Per iniziare, aprire Collaboratore e immettere una richiesta in linguaggio naturale che descriva l&#39;attività o il risultato SQL che si desidera ottenere. Puoi anche avviare una conversazione con il tuo collega direttamente dall&#39;[interfaccia utente di Query Service](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/overview).
 
 Puoi identificare i set di dati che desideri utilizzare nella richiesta. Se sono necessarie ulteriori informazioni per completare l&#39;attività, Collaboratore può porre domande di follow-up prima di continuare.
 
@@ -35,7 +36,7 @@ Per istruzioni sull&#39;utilizzo dell&#39;interfaccia di Coworker, consulta la [
 
 ## Funzionalità supportate {#supported-capabilities}
 
-È possibile utilizzare Preparazione dati SQL per le attività seguenti:
+È possibile utilizzare la preparazione dati SQL per le seguenti attività:
 
 | Funzionalità | Descrizione |
 | --- | --- |
@@ -46,7 +47,7 @@ Per istruzioni sull&#39;utilizzo dell&#39;interfaccia di Coworker, consulta la [
 
 ## Preparare e gestire le query SQL {#work-with-sql-data-preparation}
 
-Combina le funzionalità di preparazione dei dati SQL nella stessa conversazione di Collaboratore per perfezionare una query e pianificarla per l’esecuzione ricorrente.
+Combina le funzionalità di preparazione dati SQL nella stessa conversazione di Collaboratore per perfezionare una query e pianificarla per l’esecuzione ricorrente.
 
 Sarà possibile, ad esempio:
 
@@ -60,7 +61,7 @@ Il collaboratore può porre domande di follow-up quando sono necessarie informaz
 
 L’anteprima di una query restituisce fino a cinque righe. Per eseguire e utilizzare le query direttamente in Experience Platform, consulta la [Guida dell&#39;interfaccia utente di Query Editor](https://experienceleague.adobe.com/it/docs/experience-platform/query/ui/user-guide).
 
-<!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
+Per eseguire una query di sola lettura e recuperare i risultati oltre il limite di anteprima in Coworker, vedere [Eseguire query SQL di Distiller](../data-insights/sql-execution.md).
 
 ![La risposta del collaboratore mostra un&#39;anteprima a cinque righe dei risultati della query SQL e le opzioni per salvare la query come modello o pianificarla per l&#39;esecuzione ricorrente.](../../assets/sql-data-prep/query-preview.png)
 
@@ -78,10 +79,25 @@ Collaboratore restituisce l’SQL generato e può eseguire la query per visualiz
 
 ![Risposta del collaboratore che mostra SQL generato per il riepilogo del coinvolgimento del cliente per tipo di evento, seguita da un&#39;anteprima della tabella degli eventi totali e dei clienti univoci e da un&#39;analisi dei risultati.](../../assets/sql-data-prep/authoring-result.png)
 
+#### Rispondere al questionario di generazione SQL {#sql-questionnaire}
+
+Quando si avvia la generazione di SQL da Query Service, Collaboratore può presentare un pannello **[!UICONTROL Domande]** per raccogliere i requisiti della query prima di generare SQL.
+
+Le schede di input sono opzionali. Select **[!UICONTROL Avanti]** per spostarsi tra le schede oppure selezionare **[!UICONTROL Ignora questionario]** per continuare la conversazione senza completare il questionario.
+
+| Scheda | Cosa fornire |
+| --- | --- |
+| **[!UICONTROL Obiettivo]** | Scegli il tipo di query da generare: **[!UICONTROL Aggrega / report]** per riepilogare i dati; **[!UICONTROL Crea un pubblico]** per preparare SQL per un pubblico di Data Distiller; **[!UICONTROL Trasforma / prepara dati]** per pulire, unire o rimodellare i dati; oppure **[!UICONTROL Esplora / ad hoc]** per analizzare o campionare i dati. |
+| **[!UICONTROL Dati Source]** | Immetti uno o più nomi di set di dati o tabelle. |
+| **[!UICONTROL Dettagli]** | Descrivi la logica richiesta, i filtri, l’intervallo di tempo o l’output in linguaggio semplice. |
+
+Nella scheda **[!UICONTROL Rivedi]**, controlla le risposte prima di inviarle. Collaboratore riepiloga i requisiti e continua a lavorare sulla query. È possibile perfezionare l&#39;istruzione SQL fornendo ulteriori istruzioni nella conversazione.
 
 ### Ottimizza SQL esistente {#optimize-sql}
 
-Per migliorare le prestazioni di una query esistente di Data Distiller senza modificarne i risultati previsti, chiedere a Collaboratore di ottimizzare l&#39;istruzione SQL.
+Per migliorare le prestazioni di una query esistente di Data Distiller senza modificarne i risultati previsti, chiedere a Collaboratore di ottimizzare l&#39;istruzione SQL. I miglioramenti delle prestazioni possono inoltre ridurre il consumo di elaborazione di Data Distiller.
+
+Quando si avvia l’ottimizzazione da Query Service, Collaboratore risolve e convalida la query, controlla i criteri di sorveglianza applicabili e valuta l’SQL per potenziali miglioramenti delle prestazioni.
 
 È possibile chiedere al Collaboratore di spiegare le modifiche, confrontare il linguaggio SQL originale e quello ottimizzato e fornire informazioni di convalida o di piano di query.
 
@@ -163,10 +179,10 @@ Per informazioni dettagliate sulle pianificazioni delle query, le impostazioni d
 
 ## Passaggi successivi {#next-steps}
 
-<!-- To use your SQL queries in other Coworker workflows, see the following guides: -->
+Per utilizzare le query SQL in altri flussi di lavoro di Collaborator, consulta le seguenti guide:
 
-<!-- - [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results. -->
-<!-- - [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets. -->
+- [Eseguire la query SQL di Distiller in Coworker](../data-insights/sql-execution.md) per eseguire query SQL di sola lettura e verificare i risultati.
+- [Crea un pubblico con SQL in Coworker](../audiences/create-audience.md) per definire, creare e aggiornare i tipi di pubblico utilizzando i set di dati del data lake.
 
 Per ulteriori informazioni sulle funzionalità sottostanti di Data Distiller e Query Service, consulta le seguenti guide:
 
