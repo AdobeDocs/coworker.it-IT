@@ -3,9 +3,9 @@ title: Creare un pubblico con SQL in Collaborator
 description: Scopri come definire e ridimensionare un pubblico SQL in Collaborator, confermare la creazione di una build di Data Distiller e pianificare gli aggiornamenti del pubblico.
 keywords: Collaboratore, Crea pubblico, SQL, Data Distiller, aggiornamento pubblico
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: 69cece8cc09f3233b13d8ece6227f7777f98f473
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1699'
+source-wordcount: '1688'
 ht-degree: 1%
 ---
 # Creare un pubblico con SQL in Collaborator
@@ -132,5 +132,5 @@ Utilizzare questa tabella per identificare e risolvere i problemi più comuni re
 
 Utilizza queste guide per preparare e controllare la query che definisce il pubblico:
 
-- [SQL Data Preparation in Coworker](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra come scrivere, visualizzare in anteprima e perfezionare il codice SQL.
-- [Esegui query in Coworker](../data-insights/sql-execution.md) mostra come eseguire una query di sola lettura e controllare i risultati prima di creare il pubblico.
+- [Preparare e gestire i dati con SQL](../data-management/sql-data-prep.md) mostra come scrivere, visualizzare in anteprima e perfezionare il codice SQL.
+- [Eseguire una query SQL di Distiller in Coworker](../data-insights/sql-execution.md) mostra come eseguire una query di sola lettura e controllare i risultati prima di creare il pubblico.
